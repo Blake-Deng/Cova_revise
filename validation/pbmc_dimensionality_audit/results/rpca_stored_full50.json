@@ -1,0 +1,12 @@
+{
+  "method": "rpca",
+  "condition": "stored_full50",
+  "dimensions": 50,
+  "metrics": {
+    "asw_batch": 0.45003262390805798,
+    "asw_celltype": 0.60918455029192342,
+    "lisi_batch": 3.3305372079584732,
+    "lisi_celltype": 1.2009378019336083
+  },
+  "elapsed_seconds": 26.082999999999998
+}

@@ -24,7 +24,7 @@ Table identifiers beginning with D refer to this repository. The current Supplem
 | [D14](complete/D14.md) | All 224 population-specific results. | [D14_part1](complete/D14_part1.csv) |
 | [D15](complete/D15.md) | Complete 88-embedding L2 factorial grid. | [D15_part1](complete/D15_part1.csv) |
 | [D16](complete/D16.md) | All 110 per-weight factorial contrasts. | [D16_part1](complete/D16_part1.csv) |
-| [D17](complete/D17.md) | Benchmark protocol inventory (23 method/scenario entries). | [D17_part1](complete/D17_part1.csv) |
+| [D17](complete/D17.md) | Benchmark protocols and PBMC dimensionality / score-provenance audit. | [D17_part1](complete/D17_part1.csv), [D17_part2](complete/D17_part2.csv), [D17_part3](complete/D17_part3.csv), [D17_part4](complete/D17_part4.csv), [D17_part5](complete/D17_part5.csv), [D17_part6](complete/D17_part6.csv) |
 | [D18](complete/D18.md) | Fractional-count audit of the supplied pancreas layer. | [D18_part1](complete/D18_part1.csv) |
 | [D19](complete/D19.md) | Controlled-removal rules. | [D19_part1](complete/D19_part1.csv) |
 | [D20](complete/D20.md) | Prevalence, batch membership and isolated-label status. | [D20_part1](complete/D20_part1.csv), [D20_part2](complete/D20_part2.csv) |
@@ -55,3 +55,5 @@ CSV parts above preserve displayed evidence-table values. The files below retain
 | [rare_celltype_f1_all_methods_full.csv](numeric/rare_celltype_f1_all_methods_full.csv) | 5 | 11 |
 
 The machine-readable [catalog](catalog.json) records table-to-file mappings. Summary-table source mappings are in [retained_tables.json](../source/retained_tables.json); exact displayed summary-table cells are in [core_tables_10items.json](../source/core_tables_10items.json).
+
+D17 parts 2–6 extend the original protocol inventory without introducing new table identifiers. The [PBMC dimensionality audit](../validation/pbmc_dimensionality_audit/README.md) contains code, input provenance, environments and full-precision comparisons.

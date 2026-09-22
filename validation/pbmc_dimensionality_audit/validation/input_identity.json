@@ -1,0 +1,54 @@
+[
+  {
+    "method": "cca",
+    "reduction": "integrated.cca",
+    "cells": 10434,
+    "stored_dimensions": 50,
+    "current_dimensions": 30,
+    "same_cell_order": true,
+    "same_batch_labels": true,
+    "same_type_labels": true,
+    "max_abs_csv_vs_rds_first30": 4.9737991503207013e-14,
+    "rds_path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step02_allmethod_obj.rds",
+    "current_csv_path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/cca_embedding.csv"
+  },
+  {
+    "method": "rpca",
+    "reduction": "integrated.rpca",
+    "cells": 10434,
+    "stored_dimensions": 50,
+    "current_dimensions": 30,
+    "same_cell_order": true,
+    "same_batch_labels": true,
+    "same_type_labels": true,
+    "max_abs_csv_vs_rds_first30": 4.9737991503207013e-14,
+    "rds_path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step02_allmethod_obj.rds",
+    "current_csv_path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/rpca_embedding.csv"
+  },
+  {
+    "method": "harmony",
+    "reduction": "harmony",
+    "cells": 10434,
+    "stored_dimensions": 50,
+    "current_dimensions": 30,
+    "same_cell_order": true,
+    "same_batch_labels": true,
+    "same_type_labels": true,
+    "max_abs_csv_vs_rds_first30": 4.9737991503207013e-14,
+    "rds_path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step02_allmethod_obj.rds",
+    "current_csv_path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/harmony_embedding.csv"
+  },
+  {
+    "method": "mnn",
+    "reduction": "integrated.mnn",
+    "cells": 10434,
+    "stored_dimensions": 50,
+    "current_dimensions": 30,
+    "same_cell_order": true,
+    "same_batch_labels": true,
+    "same_type_labels": true,
+    "max_abs_csv_vs_rds_first30": 4.9960036108132044e-16,
+    "rds_path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step02_allmethod_obj.rds",
+    "current_csv_path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/mnn_embedding.csv"
+  }
+]

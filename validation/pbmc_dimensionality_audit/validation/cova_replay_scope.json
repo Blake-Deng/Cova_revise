@@ -1,0 +1,26 @@
+{
+  "weight": 0.5,
+  "dimensions": 30,
+  "cells": 10434,
+  "same_cell_set": true,
+  "original_cell_order_equal": false,
+  "labels_equal_after_cell_id_alignment": true,
+  "max_abs_revision_embedding_vs_20260905": 1.9342975868021755,
+  "root_mean_square_coordinate_difference": 0.33058461280814405,
+  "exact_revision_metric_replay": true,
+  "current_job": {
+    "id": "PBMC_pre1_post1_w05",
+    "embedding": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_2_l2_ablation/results/PBMC_pre1_post1_w05.emb.csv",
+    "metadata": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_2_l2_sweep_11/results/metadata/PBMC_metadata.csv",
+    "cells": 10434,
+    "dimensions": 30,
+    "subset": "all",
+    "batch_column": "Method",
+    "type_column": "CellType",
+    "embedding_sha256": "56a841dd535b2c8e8eb4904acedf24ea48b249b51388c31126afefc4d2297b67",
+    "metadata_sha256": "be773d9e7eae5f13eee382ed76b9920a18205f725f57d6ca4d57860c77635121",
+    "evaluator_sha256": "591b0859aaace9bb76c6508bae82cdd12db3c3eb02eede7df0058b981fa38671f757004e4ac534c2cf925eccfdbe1bde510ffe77d39a5453dbb67837810942b6",
+    "provenance": "5df034a7b7dd5e764b90b3a265a130a220b1681f95a4911435954b25494e8f64",
+    "output": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w05.json"
+  }
+}

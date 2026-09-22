@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "baseline_methods": 4,
+  "baseline_conditions": 3,
+  "baseline_metric_values": 48,
+  "all_16_full50_scores_match_saved_at_1e_12": true,
+  "all_16_full50_scores_match_first_display_truncation": true,
+  "all_16_exported30_scores_match_current_at_1e_12": true,
+  "max_full50_vs_saved_difference": 4.440892098500626e-15,
+  "max_exported30_vs_current_difference": 0.0,
+  "same_baseline_cells_order_and_labels": true,
+  "max_baseline_csv_coordinate_difference": 4.973799150320701e-14,
+  "evaluation_versions_unchanged": true,
+  "cova_replay_matches_revision_checkpoint_exactly": true,
+  "cova_revision_vs_september5_max_score_difference": 6.8341039760611e-07,
+  "author_historical_full_precision_outputs_available": false,
+  "scientific_values_overwritten": false
+}

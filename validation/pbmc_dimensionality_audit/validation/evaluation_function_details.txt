@@ -1,0 +1,133 @@
+$X
+
+
+$meta_data
+
+
+$label_colnames
+
+
+$perplexity
+[1] 30
+
+$nn_eps
+[1] 0
+
+function (X, meta_data, label_colnames, perplexity = 30, nn_eps = 0) 
+{
+    N <- nrow(meta_data)
+    dknn <- nn2(X, k = perplexity * 3, eps = nn_eps)
+    lisi_df <- data.frame(matrix(NA, N, length(label_colnames)))
+    lisi_df <- Reduce(cbind, lapply(label_colnames, function(label_colname) {
+        labels <- data.frame(meta_data)[, label_colname, drop = TRUE]
+        if (any(is.na(labels))) {
+            message("Cannot compute LISI on missing values")
+            return(rep(NA, N))
+        }
+        else {
+            dknn$nn.idx <- dknn$nn.idx[, 2:ncol(dknn$nn.idx)]
+            dknn$nn.dists <- dknn$nn.dists[, 2:ncol(dknn$nn.dists)]
+            labels <- as.integer(factor(labels)) - 1
+            n_batches <- length(unique(labels))
+            simpson <- compute_simpson_index(t(dknn$nn.dists), 
+                t(dknn$nn.idx) - 1, labels, n_batches, perplexity)
+            return(1/simpson)
+        }
+    }))
+    lisi_df <- as.data.frame(lisi_df)
+    colnames(lisi_df) <- label_colnames
+    row.names(lisi_df) <- row.names(meta_data)
+    return(lisi_df)
+}
+<bytecode: 0x12db70a8>
+<environment: namespace:lisi>
+function (object, cell.var, what, assay = NULL, metric = c("euclidean", 
+    "cosine", "angular", "manhattan", "hamming"), dist.package = c("distances", 
+    "Rfast", "parallelDist", "stats"), verbose = TRUE, ...) 
+{
+    metric <- tolower(metric)
+    metric <- match.arg(metric)
+    metric_ <- ifelse(metric %in% c("cosine", "angular"), "euclidean", 
+        metric)
+    dist.package <- match.arg(dist.package)
+    assay <- assay %||% DefaultAssay(object)
+    df.mtdt <- object[[]]
+    cell.var.in <- cell.var %in% colnames(df.mtdt)
+    msg <- "are absent from colnames of metadata"
+    if (sum(cell.var.in) == 0) {
+        abort(paste("All the provided cell.var", msg))
+    }
+    if (sum(cell.var.in) < length(cell.var)) {
+        warning(sprintf("%d out of %d cell.var %s (%s). Ignoring them", 
+            sum(!cell.var.in), length(cell.var), msg, paste(sQuote(cell.var[!cell.var.in]), 
+                collapse = ", ")), call. = F, immediate. = T)
+        cell.var <- cell.var[cell.var.in]
+    }
+    cell.var <- lapply(asplit(df.mtdt[, cell.var, drop = FALSE], 
+        MARGIN = 2), function(vec) as.integer(as.factor(vec)))
+    if (what %in% Reductions(object)) {
+        mat <- Embeddings(object, reduction = what)
+        message(sprintf("found %s in Seurat object's reductions\n", 
+            sQuote(what))[verbose], appendLF = FALSE)
+    }
+    else if (what %in% Layers(object)) {
+        mat <- t(LayerData(object, layer = what, assay = assay))
+        message(sprintf("found %s in Seurat object's layers\n", 
+            sQuote(what))[verbose], appendLF = FALSE)
+    }
+    else {
+        l <- Layers(object, search = what, assay = assay)
+        if (l %iff% TRUE %||% FALSE) {
+            if (inherits(sub.object[[assay]], "StdAssay")) {
+                mat <- t(GetAssayData(JoinLayers(object, assay = assay, 
+                  layers = what), assay = assay, layer = what))
+            }
+            else {
+                mat <- t(GetAssayData(object, assay = assay, 
+                  layer = what))
+            }
+            message(sprintf("found %s in Seurat object's layers after join\n", 
+                sQuote(what))[verbose], appendLF = FALSE)
+        }
+        else {
+            abort(paste(sQuote(what), "does not seem to be a reduction nor a layer"))
+        }
+    }
+    if (dist.package != "stats" && !is_installed(dist.package)) {
+        possible.pkg <- c("distances", "Rfast", "parallelDist", 
+            "stats")
+        installed.pkg <- sapply(possible.pkg, is_installed)
+        warning(sQuote(dist.package), " not installed, using ", 
+            sQuote(possible.pkg[installed.pkg][[1]]), " instead.", 
+            call. = F, immediate. = T)
+        dist.package <- possible.pkg[installed.pkg][[1]]
+    }
+    if (metric_ == "hamming" && dist.package != "parallelDist") {
+        abort("hamming distance is only supported by parallelDist")
+    }
+    else if (dist.package == "distances" && metric == "manhattan") {
+        abort("distances package does not support manhattan distances")
+    }
+    if (metric %in% c("cosine", "angular")) {
+        mat <- NormaliseL2(mat = mat, MARGIN = 1L)
+    }
+    mat <- as.matrix(mat)
+    message(sprintf("Computing %s distances using %s...", metric, 
+        sQuote(dist.package))[verbose], appendLF = FALSE)
+    dist.mat <- switch(dist.package, distances = distances::distance_matrix(distances::distances(mat), 
+        ...), Rfast = Rfast::Dist(mat, method = metric_, ...), 
+        parallelDist = parallelDist::parallelDist(mat, method = metric_, 
+            ...), stats = stats::dist(mat, method = metric_, 
+            ...))
+    if (metric == "cosine") {
+        dist.mat <- dist.mat^2/2
+    }
+    message("done\n"[verbose], appendLF = FALSE)
+    sils <- sapply(cell.var, function(vec) silhouette(x = vec, 
+        dist = dist.mat)[, "sil_width"], simplify = FALSE, USE.NAMES = TRUE)
+    scores <- sapply(sils, function(sil) (mean(sil) + 1)/2, simplify = TRUE, 
+        USE.NAMES = TRUE)
+    return(scores)
+}
+<bytecode: 0x2103e608>
+<environment: namespace:SeuratIntegrate>

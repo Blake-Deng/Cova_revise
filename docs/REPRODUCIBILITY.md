@@ -28,7 +28,7 @@ python code/plotting/update_metric_panels.py
 python code/assembly/rebuild_figure_decks.py
 ```
 
-The first command reconstructs the runtime panel from recorded measurements; it does not time new integration runs. The second recreates metric panels from CSVs. The third assembles artwork and four editable summary tables. The supplementary deck has 13 pages including its index; Word has 14 pages including Methods, so page numbers differ.
+The first command reconstructs the runtime panel from recorded measurements; it does not time new integration runs. The second recreates metric panels from CSVs. The third assembles artwork and four editable summary tables. The supplementary deck has 13 pages including its index; the accompanying Word Supplementary has 15 pages including Methods, so page numbers differ.
 
 PDF export requires `libreoffice` and `pdfimages` (Poppler) on PATH, plus PyMuPDF from requirements.txt:
 

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "main_figures": 5,
+  "supplementary_figure_groups": 9,
+  "supplementary_figure_pages": 13,
+  "supplementary_numbered_tables": 4,
+  "complete_repository_tables": 22,
+  "main_supplementary_no_duplicate_full_figures": true,
+  "reviewer_quotes_preserved": 22,
+  "response_images_unchanged": true,
+  "yellow_location_paragraphs": 9,
+  "all_retained_and_archived_table_cells_match": true,
+  "metric_panel_labels_regenerated": 678,
+  "author_R_curve_labels": 594,
+  "population_R_figures_rendered": 9,
+  "UMAP_layers_replotted": 32,
+  "main_pages": 26,
+  "response_pages": 12,
+  "purple_reference_spans": 27,
+  "supplementary_pages": 27
+}

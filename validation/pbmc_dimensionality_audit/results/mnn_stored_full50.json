@@ -1,0 +1,12 @@
+{
+  "method": "mnn",
+  "condition": "stored_full50",
+  "dimensions": 50,
+  "metrics": {
+    "asw_batch": 0.46222745032394813,
+    "asw_celltype": 0.61563617426867867,
+    "lisi_batch": 2.1696901989234942,
+    "lisi_celltype": 1.1531990361134536
+  },
+  "elapsed_seconds": 25.531000000000002
+}

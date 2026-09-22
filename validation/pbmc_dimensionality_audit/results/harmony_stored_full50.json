@@ -1,0 +1,12 @@
+{
+  "method": "harmony",
+  "condition": "stored_full50",
+  "dimensions": 50,
+  "metrics": {
+    "asw_batch": 0.47346230435789388,
+    "asw_celltype": 0.5969806948333819,
+    "lisi_batch": 2.7160146046394864,
+    "lisi_celltype": 1.1837050233805371
+  },
+  "elapsed_seconds": 27.321000000000002
+}

@@ -162,7 +162,7 @@
     "blocks": [
       [
         "text",
-        "Coverage denotes technology batches; acinar is retained in celseq, delta in celseq2, and gamma in celseq2 and inDrop1\u20134. Full counts follow below."
+        "Coverage denotes technology batches; acinar is retained in celseq, delta in celseq2, and gamma in celseq2 and inDrop1–4. Full counts follow below."
       ],
       [
         "table",
@@ -975,7 +975,7 @@
     "blocks": [
       [
         "text",
-        "Four decimals are shown here to retain small metric effects. At weight w, the pre effect is [(y11 \u2212 y01) + (y10 \u2212 y00)]/2, and the post effect is [(y11 \u2212 y10) + (y01 \u2212 y00)]/2, where the first/second index is pre/post L2. The absolute value is taken before averaging over weights. Magnitude denotes impact, not improvement. Weights are parameter settings, not biological replicates; no inferential p-values are assigned."
+        "Four decimals are shown here to retain small metric effects. At weight w, the pre effect is [(y11 − y01) + (y10 − y00)]/2, and the post effect is [(y11 − y10) + (y01 − y00)]/2, where the first/second index is pre/post L2. The absolute value is taken before averaging over weights. Magnitude denotes impact, not improvement. Weights are parameter settings, not biological replicates; no inferential p-values are assigned."
       ],
       [
         "table",
@@ -1342,11 +1342,11 @@
           "rows": [
             [
               "Reference embedding",
-              "160 cells \u00d7 10 dimensions; finite values"
+              "160 cells × 10 dimensions; finite values"
             ],
             [
               "Query embedding",
-              "80 cells \u00d7 10 dimensions; finite values"
+              "80 cells × 10 dimensions; finite values"
             ],
             [
               "Saved reference",
@@ -1375,7 +1375,7 @@
     "blocks": [
       [
         "text",
-        "Each scenario contains 14 cell types \u00d7 8 methods = 112 entries. ASW is scaled per-type ASW. Cross-type is the fraction of 30 nearest neighbors with a different cell type. Best res. is the Leiden resolution maximizing cluster-match F1. Counts, prevalence, exact batch membership and isolation flags are provided in Tables S3 and S20."
+        "Each scenario contains 14 cell types × 8 methods = 112 entries. ASW is scaled per-type ASW. Cross-type is the fraction of 30 nearest neighbors with a different cell type. Best res. is the Leiden resolution maximizing cluster-match F1. Counts, prevalence, exact batch membership and isolation flags are provided in Tables S3 and S20."
       ],
       [
         "table",
@@ -3453,8 +3453,8 @@
               "1.1593",
               "0.4550",
               "0.6168",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3465,8 +3465,8 @@
               "1.1623",
               "0.4590",
               "0.6163",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3477,8 +3477,8 @@
               "1.1660",
               "0.4632",
               "0.6156",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3489,8 +3489,8 @@
               "1.1703",
               "0.4673",
               "0.6146",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3501,8 +3501,8 @@
               "1.1751",
               "0.4708",
               "0.6135",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3513,8 +3513,8 @@
               "1.1802",
               "0.4738",
               "0.6121",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3525,8 +3525,8 @@
               "1.1855",
               "0.4766",
               "0.6106",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3537,8 +3537,8 @@
               "1.1907",
               "0.4792",
               "0.6088",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3549,8 +3549,8 @@
               "1.1955",
               "0.4817",
               "0.6069",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3561,8 +3561,8 @@
               "1.1998",
               "0.4839",
               "0.6048",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3573,8 +3573,8 @@
               "1.2037",
               "0.4856",
               "0.6025",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3585,8 +3585,8 @@
               "1.1596",
               "0.4807",
               "0.6266",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3597,8 +3597,8 @@
               "1.1644",
               "0.4802",
               "0.6255",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3609,8 +3609,8 @@
               "1.1701",
               "0.4798",
               "0.6242",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3621,8 +3621,8 @@
               "1.1762",
               "0.4794",
               "0.6226",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3633,8 +3633,8 @@
               "1.1832",
               "0.4791",
               "0.6208",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3645,8 +3645,8 @@
               "1.1907",
               "0.4788",
               "0.6189",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3657,8 +3657,8 @@
               "1.1983",
               "0.4786",
               "0.6168",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3669,8 +3669,8 @@
               "1.2056",
               "0.4784",
               "0.6145",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3681,8 +3681,8 @@
               "1.2123",
               "0.4783",
               "0.6120",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3693,8 +3693,8 @@
               "1.2188",
               "0.4783",
               "0.6094",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3705,8 +3705,8 @@
               "1.2249",
               "0.4783",
               "0.6067",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3717,8 +3717,8 @@
               "1.1596",
               "0.4807",
               "0.6266",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3729,8 +3729,8 @@
               "1.1620",
               "0.4804",
               "0.6256",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3741,8 +3741,8 @@
               "1.1647",
               "0.4803",
               "0.6242",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3753,8 +3753,8 @@
               "1.1681",
               "0.4801",
               "0.6223",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3765,8 +3765,8 @@
               "1.1725",
               "0.4801",
               "0.6201",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3777,8 +3777,8 @@
               "1.1772",
               "0.4801",
               "0.6175",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3789,8 +3789,8 @@
               "1.1817",
               "0.4800",
               "0.6146",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3801,8 +3801,8 @@
               "1.1855",
               "0.4799",
               "0.6114",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3813,8 +3813,8 @@
               "1.1888",
               "0.4798",
               "0.6080",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3825,8 +3825,8 @@
               "1.1920",
               "0.4799",
               "0.6043",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3837,8 +3837,8 @@
               "1.1952",
               "0.4801",
               "0.6004",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3849,8 +3849,8 @@
               "1.1596",
               "0.4807",
               "0.6266",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3861,8 +3861,8 @@
               "1.1658",
               "0.4800",
               "0.6257",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3873,8 +3873,8 @@
               "1.1733",
               "0.4793",
               "0.6245",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3885,8 +3885,8 @@
               "1.1819",
               "0.4787",
               "0.6229",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3897,8 +3897,8 @@
               "1.1910",
               "0.4782",
               "0.6211",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3909,8 +3909,8 @@
               "1.2002",
               "0.4778",
               "0.6190",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3921,8 +3921,8 @@
               "1.2090",
               "0.4775",
               "0.6166",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3933,8 +3933,8 @@
               "1.2167",
               "0.4772",
               "0.6139",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3945,8 +3945,8 @@
               "1.2238",
               "0.4770",
               "0.6111",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3957,8 +3957,8 @@
               "1.2307",
               "0.4767",
               "0.6080",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "PBMC",
@@ -3969,8 +3969,8 @@
               "1.2370",
               "0.4765",
               "0.6047",
-              "\u2014",
-              "\u2014"
+              "—",
+              "—"
             ],
             [
               "pancreas",
@@ -4523,7 +4523,7 @@
     "blocks": [
       [
         "text",
-        "Signed effects follow the formulas in Supplementary Methods; positive values mean a higher score, not necessarily improvement. Four PBMC metrics and six pancreas metrics \u00d7 11 weights = 110 rows. All belong to the 30-dimensional within-Cova protocol."
+        "Signed effects follow the formulas in Supplementary Methods; positive values mean a higher score, not necessarily improvement. Four PBMC metrics and six pancreas metrics × 11 weights = 110 rows. All belong to the 30-dimensional within-Cova protocol."
       ],
       [
         "table",
@@ -5691,7 +5691,7 @@
               "9",
               "2000",
               "30",
-              "\u2014"
+              "—"
             ],
             [
               "PBMC / original",
@@ -5700,7 +5700,7 @@
               "9",
               "2000",
               "30",
-              "\u2014"
+              "—"
             ],
             [
               "PBMC / original",
@@ -5709,7 +5709,7 @@
               "9",
               "2000",
               "30",
-              "\u2014"
+              "—"
             ],
             [
               "PBMC / original",
@@ -5718,7 +5718,7 @@
               "9",
               "2000",
               "30",
-              "\u2014"
+              "—"
             ],
             [
               "PBMC / original",
@@ -5727,7 +5727,7 @@
               "9",
               "2000",
               "30",
-              "\u2014"
+              "—"
             ],
             [
               "PBMC / original",
@@ -5736,7 +5736,7 @@
               "9",
               "2000",
               "30",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / full",
@@ -5754,7 +5754,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / full",
@@ -5763,7 +5763,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / full",
@@ -5772,7 +5772,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / full",
@@ -5781,7 +5781,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / full",
@@ -5790,7 +5790,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / full",
@@ -5799,7 +5799,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / full",
@@ -5808,7 +5808,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / controlled",
@@ -5826,7 +5826,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / controlled",
@@ -5835,7 +5835,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / controlled",
@@ -5844,7 +5844,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / controlled",
@@ -5853,7 +5853,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / controlled",
@@ -5862,7 +5862,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / controlled",
@@ -5871,7 +5871,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ],
             [
               "pancreas / controlled",
@@ -5880,7 +5880,7 @@
               "9",
               "2000",
               "50",
-              "\u2014"
+              "—"
             ]
           ],
           "widths": [
@@ -6013,6 +6013,486 @@
       [
         "text",
         "PBMC/original/Cova, PBMC/original/CCA, PBMC/original/RPCA, PBMC/original/Harmony, PBMC/original/fastMNN, PBMC/original/scVI, PBMC/original/Scanorama, pancreas/full/Cova, pancreas/full/CCA, pancreas/full/RPCA, pancreas/full/Harmony, pancreas/full/fastMNN, pancreas/full/scVI, pancreas/full/Scanorama, pancreas/full/PCA, pancreas/controlled/Cova, pancreas/controlled/CCA, pancreas/controlled/RPCA, pancreas/controlled/Harmony, pancreas/controlled/fastMNN, pancreas/controlled/scVI, pancreas/controlled/Scanorama, pancreas/controlled/PCA: Original manuscript: lisi 1.0 mean; SeuratIntegrate ScoreASW/Rfast Euclidean"
+      ],
+      [
+        "text",
+        "PBMC evaluation-dimensionality and score-provenance audit. Historical displayed values use truncation; recomputed values retain full precision. See validation/pbmc_dimensionality_audit/README.md."
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "Method",
+            "Original displayed LISI (batch)",
+            "Recomputed: all 50 dimensions",
+            "Recomputed: first 30 dimensions"
+          ],
+          "rows": [
+            [
+              "CCA",
+              "3.294",
+              3.29419464789735,
+              3.4001650126943654
+            ],
+            [
+              "RPCA",
+              "3.330",
+              3.330537207958473,
+              3.341614226941553
+            ],
+            [
+              "Harmony",
+              "2.716",
+              2.7160146046394864,
+              2.774970355348241
+            ],
+            [
+              "fastMNN",
+              "2.169",
+              2.1696901989234942,
+              2.3172731415164285
+            ]
+          ]
+        }
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "method",
+            "metric",
+            "first_version_display",
+            "saved_20260905_full50",
+            "audit_full50",
+            "audit_first30",
+            "audit_exported_csv30",
+            "current_table_full_precision",
+            "change_30_minus_50",
+            "replay50_minus_saved",
+            "replay30_minus_current"
+          ],
+          "rows": [
+            [
+              "CCA",
+              "LISI (batch)",
+              "3.294",
+              "3.29419464789735",
+              "3.29419464789735",
+              "3.4001650126943654",
+              "3.4001650126943654",
+              "3.4001650126943654",
+              "0.10597036479701538",
+              "0.0",
+              "0.0"
+            ],
+            [
+              "CCA",
+              "LISI (cell type)",
+              "1.246",
+              "1.2461277622378",
+              "1.246127762237801",
+              "1.223733385919573",
+              "1.223733385919573",
+              "1.223733385919573",
+              "-0.02239437631822816",
+              "1.1102230246251565e-15",
+              "0.0"
+            ],
+            [
+              "CCA",
+              "ASW (batch)",
+              "0.4505",
+              "0.450554758022765",
+              "0.45055475802276507",
+              "0.44838658906171647",
+              "0.44838658906171647",
+              "0.44838658906171647",
+              "-0.0021681689610486",
+              "5.551115123125783e-17",
+              "0.0"
+            ],
+            [
+              "CCA",
+              "ASW (cell type)",
+              "0.614",
+              "0.61490328143068",
+              "0.6149032814306796",
+              "0.6375082319819491",
+              "0.6375082319819491",
+              "0.6375082319819491",
+              "0.02260495055126943",
+              "-3.3306690738754696e-16",
+              "0.0"
+            ],
+            [
+              "RPCA",
+              "LISI (batch)",
+              "3.33",
+              "3.33053720795847",
+              "3.330537207958473",
+              "3.341614226941553",
+              "3.341614226941553",
+              "3.341614226941553",
+              "0.011077018983079778",
+              "3.1086244689504383e-15",
+              "0.0"
+            ],
+            [
+              "RPCA",
+              "LISI (cell type)",
+              "1.2",
+              "1.20093780193361",
+              "1.2009378019336083",
+              "1.2011857070354215",
+              "1.2011857070354215",
+              "1.2011857070354215",
+              "0.0002479051018131617",
+              "-1.7763568394002505e-15",
+              "0.0"
+            ],
+            [
+              "RPCA",
+              "ASW (batch)",
+              "0.45",
+              "0.450032623908058",
+              "0.450032623908058",
+              "0.4430295778168258",
+              "0.4430295778168258",
+              "0.4430295778168258",
+              "-0.007003046091232201",
+              "0.0",
+              "0.0"
+            ],
+            [
+              "RPCA",
+              "ASW (cell type)",
+              "0.609",
+              "0.609184550291923",
+              "0.6091845502919234",
+              "0.6345839491234089",
+              "0.6345839491234089",
+              "0.6345839491234089",
+              "0.025399398831485454",
+              "4.440892098500626e-16",
+              "0.0"
+            ],
+            [
+              "Harmony",
+              "LISI (batch)",
+              "2.716",
+              "2.71601460463949",
+              "2.7160146046394864",
+              "2.774970355348241",
+              "2.774970355348241",
+              "2.774970355348241",
+              "0.058955750708754806",
+              "-3.552713678800501e-15",
+              "0.0"
+            ],
+            [
+              "Harmony",
+              "LISI (cell type)",
+              "1.183",
+              "1.18370502338054",
+              "1.183705023380537",
+              "1.183439493916476",
+              "1.183439493916476",
+              "1.183439493916476",
+              "-0.0002655294640609984",
+              "-2.886579864025407e-15",
+              "0.0"
+            ],
+            [
+              "Harmony",
+              "ASW (batch)",
+              "0.473",
+              "0.473462304357894",
+              "0.4734623043578939",
+              "0.46500904493823775",
+              "0.46500904493823775",
+              "0.46500904493823775",
+              "-0.008453259419656134",
+              "-1.1102230246251565e-16",
+              "0.0"
+            ],
+            [
+              "Harmony",
+              "ASW (cell type)",
+              "0.596",
+              "0.596980694833382",
+              "0.5969806948333819",
+              "0.625741996765117",
+              "0.625741996765117",
+              "0.625741996765117",
+              "0.028761301931735095",
+              "-1.1102230246251565e-16",
+              "0.0"
+            ],
+            [
+              "fastMNN",
+              "LISI (batch)",
+              "2.169",
+              "2.16969019892349",
+              "2.1696901989234942",
+              "2.3172731415164285",
+              "2.3172731415164285",
+              "2.3172731415164285",
+              "0.14758294259293425",
+              "4.440892098500626e-15",
+              "0.0"
+            ],
+            [
+              "fastMNN",
+              "LISI (cell type)",
+              "1.153",
+              "1.15319903611345",
+              "1.1531990361134536",
+              "1.1521227256907594",
+              "1.1521227256907594",
+              "1.1521227256907594",
+              "-0.0010763104226942932",
+              "3.552713678800501e-15",
+              "0.0"
+            ],
+            [
+              "fastMNN",
+              "ASW (batch)",
+              "0.462",
+              "0.462227450323948",
+              "0.46222745032394813",
+              "0.45819472826260965",
+              "0.45819472826260965",
+              "0.45819472826260965",
+              "-0.0040327220613384784",
+              "1.1102230246251565e-16",
+              "0.0"
+            ],
+            [
+              "fastMNN",
+              "ASW (cell type)",
+              "0.615",
+              "0.615636174268679",
+              "0.6156361742686787",
+              "0.6390648025197473",
+              "0.6390648025197473",
+              "0.6390648025197473",
+              "0.023428628251068617",
+              "-3.3306690738754696e-16",
+              "0.0"
+            ]
+          ]
+        }
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "method",
+            "first_version_LISI_batch",
+            "full50_LISI_batch",
+            "first30_LISI_batch",
+            "current_R1_display",
+            "stored_dimensions",
+            "original_code_evaluated_dimensions",
+            "revision_evaluated_dimensions",
+            "cells",
+            "batches",
+            "reduction",
+            "embedding_rds",
+            "revision_embedding_csv",
+            "metadata_csv",
+            "cell_order_and_labels",
+            "max_abs_coordinate_export_difference",
+            "cause"
+          ],
+          "rows": [
+            [
+              "CCA",
+              "3.294",
+              "3.29419464789735",
+              "3.4001650126943654",
+              "3.400",
+              "50",
+              "50",
+              "30",
+              "10434",
+              "9",
+              "integrated.cca",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step02_allmethod_obj.rds",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/cca_embedding.csv",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/metadata.csv",
+              "identical",
+              "4.973799150320701e-14",
+              "The same fitted embedding was evaluated in all 50 versus its first 30 dimensions."
+            ],
+            [
+              "RPCA",
+              "3.33",
+              "3.330537207958473",
+              "3.341614226941553",
+              "3.342",
+              "50",
+              "50",
+              "30",
+              "10434",
+              "9",
+              "integrated.rpca",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step02_allmethod_obj.rds",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/rpca_embedding.csv",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/metadata.csv",
+              "identical",
+              "4.973799150320701e-14",
+              "The same fitted embedding was evaluated in all 50 versus its first 30 dimensions."
+            ],
+            [
+              "Harmony",
+              "2.716",
+              "2.7160146046394864",
+              "2.774970355348241",
+              "2.775",
+              "50",
+              "50",
+              "30",
+              "10434",
+              "9",
+              "harmony",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step02_allmethod_obj.rds",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/harmony_embedding.csv",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/metadata.csv",
+              "identical",
+              "4.973799150320701e-14",
+              "The same fitted embedding was evaluated in all 50 versus its first 30 dimensions."
+            ],
+            [
+              "fastMNN",
+              "2.169",
+              "2.1696901989234942",
+              "2.3172731415164285",
+              "2.317",
+              "50",
+              "50",
+              "30",
+              "10434",
+              "9",
+              "integrated.mnn",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step02_allmethod_obj.rds",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/mnn_embedding.csv",
+              "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/metadata.csv",
+              "identical",
+              "4.996003610813204e-16",
+              "The same fitted embedding was evaluated in all 50 versus its first 30 dimensions."
+            ]
+          ]
+        }
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "package",
+            "reproduction_20260905",
+            "revision_20260920",
+            "audit_20260922"
+          ],
+          "rows": [
+            [
+              "R",
+              "4.2.0",
+              "4.2.0",
+              "4.2.0"
+            ],
+            [
+              "Seurat",
+              "5.2.1",
+              "5.2.1",
+              "5.2.1"
+            ],
+            [
+              "SeuratObject",
+              "5.0.2",
+              "5.0.2",
+              "5.0.2"
+            ],
+            [
+              "lisi",
+              "1.0",
+              "1.0",
+              "1.0"
+            ],
+            [
+              "SeuratIntegrate",
+              "0.4.1",
+              "0.4.1",
+              "0.4.1"
+            ],
+            [
+              "Rfast",
+              "2.1.5.2",
+              "2.1.5.2",
+              "2.1.5.2"
+            ],
+            [
+              "RANN",
+              "2.6.2",
+              "2.6.2",
+              "2.6.2"
+            ],
+            [
+              "cluster",
+              "2.1.3",
+              "2.1.3",
+              "2.1.3"
+            ],
+            [
+              "Matrix",
+              "1.6-4",
+              "1.6-4",
+              "1.6.4"
+            ]
+          ]
+        }
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "metric",
+            "saved_20260905",
+            "current_20260920",
+            "packaged_replay",
+            "revision_minus_saved"
+          ],
+          "rows": [
+            [
+              "LISI (batch)",
+              "3.03850501526081",
+              "3.03850569867121",
+              "3.03850569867121",
+              "6.8341039760611e-07"
+            ],
+            [
+              "LISI (cell type)",
+              "1.20015715544939",
+              "1.20015712064424",
+              "1.20015712064424",
+              "-3.48051445442366e-08"
+            ],
+            [
+              "ASW (batch)",
+              "0.477799091734228",
+              "0.477799093078787",
+              "0.477799093078787",
+              "1.34455951927848e-09"
+            ],
+            [
+              "ASW (cell type)",
+              "0.618953005091101",
+              "0.618952999941261",
+              "0.618952999941261",
+              "-5.14983999888585e-09"
+            ]
+          ]
+        }
       ]
     ]
   },

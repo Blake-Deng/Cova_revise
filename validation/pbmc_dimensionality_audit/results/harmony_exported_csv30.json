@@ -1,0 +1,12 @@
+{
+  "method": "harmony",
+  "condition": "exported_csv30",
+  "dimensions": 30,
+  "metrics": {
+    "asw_batch": 0.46500904493823775,
+    "asw_celltype": 0.62574199676511699,
+    "lisi_batch": 2.7749703553482412,
+    "lisi_celltype": 1.1834394939164761
+  },
+  "elapsed_seconds": 18.747
+}

@@ -15,6 +15,7 @@ This repository accompanies the September 2026 revision. The Supplementary Infor
 | Run a small Cova example | [Minimal workflow](code/minimal_example/README.md) |
 | Locate source code and scripts | [Code guide](code/README.md) |
 | Reproduce figures from supplied results | [Reproduction instructions](docs/REPRODUCIBILITY.md) |
+| Inspect the PBMC 30/50-dimensional audit | [Audit records](validation/pbmc_dimensionality_audit/README.md) |
 | Match main, response, and supplementary figures | [Figure correspondence](figure_correspondence.csv) |
 
 ## Find detailed results behind the Supplementary
@@ -31,6 +32,12 @@ This repository accompanies the September 2026 revision. The Supplementary Infor
 | Table S4: normalization effects | [D10](tables/complete/D10.md), [D15](tables/complete/D15.md), [D16](tables/complete/D16.md), [D21](tables/complete/D21.md) |
 
 PBMC benchmark results are in [D01](tables/complete/D01.md); the seven-method runtime record for main Figure 2C is [pbmc_runtime_7methods.csv](tables/numeric/pbmc_runtime_7methods.csv). Protocols and metric definitions are in [D02](tables/complete/D02.md), [D17](tables/complete/D17.md), and [D22](tables/complete/D22.md).
+
+## PBMC evaluation dimensionality
+
+The expanded comparison evaluates all seven methods in 30 dimensions. For CCA, RPCA, Harmony and fastMNN, the first 30 coordinates of the stored 50-dimensional embeddings are scored without refitting. [D17](tables/complete/D17.md) now includes six table parts covering the protocol inventory, dimensionality provenance, all four metrics, evaluation environment and Cova replay scope. The [audit directory](validation/pbmc_dimensionality_audit/README.md) supplies the author’s code, input identities, environments and execution records.
+
+The audit compares historical baseline scores at their displayed precision because the original pre-submission full-precision outputs were unavailable. The Cova replay comparator is the 20 September revision checkpoint. Reported benchmark scores and scientific figure artwork are retained.
 
 ## Download and use
 

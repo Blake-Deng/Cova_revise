@@ -1,0 +1,12 @@
+{
+  "method": "cca",
+  "condition": "stored_first30",
+  "dimensions": 30,
+  "metrics": {
+    "asw_batch": 0.44838658906171647,
+    "asw_celltype": 0.63750823198194906,
+    "lisi_batch": 3.4001650126943654,
+    "lisi_celltype": 1.2237333859195729
+  },
+  "elapsed_seconds": 18.035000000000004
+}

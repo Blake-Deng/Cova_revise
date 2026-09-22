@@ -1,0 +1,132 @@
+[
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step02_allmethod_obj.rds",
+    "bytes": 308986351,
+    "sha256": "683ec677354a58f128f5a63bfcbc3d26176477cb8ec0469959c62a2fbeb11b1e"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step03_evaluate_all_list.rds",
+    "bytes": 746,
+    "sha256": "d6568289c415ac8dcfe7ff5205259339c53cb2a4e7ae01e533b34bbf18cb0b80"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step03_coval_result_list.rds",
+    "bytes": 59061482,
+    "sha256": "e5405f3f600a7f41ef9688644927e730dce58485290ac702114925822423286b"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step03_coval_map.rds",
+    "bytes": 49117,
+    "sha256": "afde4cb304479ad6c660fe74b65cf5d74a9691d3dbe8e66485fcb8dd4182e665"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/rds/step03_evaluate_coval_list.rds",
+    "bytes": 569,
+    "sha256": "8464c219c37a9424b8bac6bf86cb9068be150959327fd7fae866c4dfda0ebb6c"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/src/step03_pbmcsca_coval.R",
+    "bytes": 9394,
+    "sha256": "f757004e4ac534c2cf925eccfdbe1bde510ffe77d39a5453dbb67837810942b6"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/export_pbmc_benchmark.R",
+    "bytes": 1621,
+    "sha256": "7d86dc78bb54cfc5dfe913f7624fae26fbf8e83455273623f1b35206ccfb302f"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/metadata.csv",
+    "bytes": 669387,
+    "sha256": "6afb40cad7e26e559df6b4ef3957a701569e365337e3032240bffdb1ae9d135c"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/draft/response_letter_20260920_original_metrics/validation/packaged_replay_PBMC_cova.json",
+    "bytes": 177,
+    "sha256": "4904337a576c96246248a6db7157c8c5c5550d1024bd4a0b94b2f16fc4a68277"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/audit_release.py",
+    "bytes": 8292,
+    "sha256": "a431b1c06638daa11c655d4a83dbdf7013b3743e9be32e150219b7d2e50db76b"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/submission_minimal_20260920/code/package_code.py",
+    "bytes": 8126,
+    "sha256": "4ff52815bcc52602afdc073b1a1dd7f97cb3c9bec2a1f25723588a304bed4ea8"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/cca_embedding.csv",
+    "bytes": 5941544,
+    "sha256": "d8eb91d073f2d42190db81ab98a98d14cf9916c97ccc982c9dfd977f7b2a6801"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/PBMC_cca.json",
+    "bytes": 965,
+    "sha256": "65fa20e151aaec4bda0fcbd5e4f1ab86817ba3dddce2a1f125b78579034a1572"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_cca.json",
+    "bytes": 341,
+    "sha256": "08612496a27697274d9a30e52e163d0bfbfa53eb92268b513fe3652e26401ce4"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/rpca_embedding.csv",
+    "bytes": 5926876,
+    "sha256": "7ec0ee5ee9d93ffa293eb962a0168c97aed37f735352d5a0a1a73ccd9dcf33cf"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/PBMC_rpca.json",
+    "bytes": 968,
+    "sha256": "78137a13c17ed99eaf0229aac976edc7a939816fd855b5a25fb7d6b16bc1304a"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_rpca.json",
+    "bytes": 341,
+    "sha256": "27278697c4701350cc8129fc9980585bee6633f53181c93ee096f816b5eddfe5"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/harmony_embedding.csv",
+    "bytes": 5935705,
+    "sha256": "a5614083f5567a781de1336f2bd978c2db5abd1f0ff478f8d2e1ea1a8902f3fd"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/PBMC_harmony.json",
+    "bytes": 977,
+    "sha256": "05dbc9a3e4b5f17a696ac4531487e352d7111dc5a6e23e3dae8874cda1528611"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_harmony.json",
+    "bytes": 333,
+    "sha256": "23cb1892a60e7dbfc7066176bcba576a72c39110203cd7dc91e38c27b8b66909"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/mnn_embedding.csv",
+    "bytes": 6409949,
+    "sha256": "c4617695173fe0e7455e4d36762870dbd907e29287775ef2b0d2be5120657fa9"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/PBMC_mnn.json",
+    "bytes": 965,
+    "sha256": "44295490efcc50d97df98c579810f09818397e4cf9c54b16f2d6b2747aea33e2"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_mnn.json",
+    "bytes": 341,
+    "sha256": "ef698eec357a8a35d0d90fceb4cb734f9121f17ab81317cdb11252ee018cf72b"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_2_l2_ablation/results/PBMC_pre1_post1_w05.emb.csv",
+    "bytes": 6338479,
+    "sha256": "56a841dd535b2c8e8eb4904acedf24ea48b249b51388c31126afefc4d2297b67"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_2_l2_sweep_11/results/metadata/PBMC_metadata.csv",
+    "bytes": 606777,
+    "sha256": "be773d9e7eae5f13eee382ed76b9920a18205f725f57d6ca4d57860c77635121"
+  },
+  {
+    "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w05.json",
+    "bytes": 351,
+    "sha256": "1330d5c6375924978dc39376b5309d7effbef36ddff8ca2a8a8426ec3a33d6bf"
+  }
+]

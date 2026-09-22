@@ -1,0 +1,10 @@
+{
+  "Seurat": "5.2.1",
+  "SeuratObject": "5.0.2",
+  "lisi": "1.0",
+  "SeuratIntegrate": "0.4.1",
+  "Rfast": "2.1.5.2",
+  "RANN": "2.6.2",
+  "cluster": "2.1.3",
+  "Matrix": "1.6.4"
+}

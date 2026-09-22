@@ -1,0 +1,12 @@
+{
+  "method": "mnn",
+  "condition": "exported_csv30",
+  "dimensions": 30,
+  "metrics": {
+    "asw_batch": 0.45819472826260965,
+    "asw_celltype": 0.63906480251974729,
+    "lisi_batch": 2.3172731415164285,
+    "lisi_celltype": 1.1521227256907594
+  },
+  "elapsed_seconds": 18.933000000000007
+}

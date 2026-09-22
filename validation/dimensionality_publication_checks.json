@@ -1,0 +1,59 @@
+{
+  "date": "2026-09-22",
+  "status": "passed",
+  "scope": "Integrity and documentation checks for the supplied dimensionality update; no biological integration or evaluation rerun.",
+  "repository_tables": 22,
+  "workbook_sheets": [
+    "D01_1",
+    "D02_1",
+    "D03_1",
+    "D03_2",
+    "D04_1",
+    "D05_1",
+    "D06_1",
+    "D07_1",
+    "D08_1",
+    "D09_1",
+    "D10_1",
+    "D11_1",
+    "D12_1",
+    "D13_1",
+    "D14_1",
+    "D15_1",
+    "D16_1",
+    "D17_1",
+    "D18_1",
+    "D19_1",
+    "D20_1",
+    "D20_2",
+    "D21_1",
+    "D22_1",
+    "D17_2",
+    "D17_3",
+    "D17_4",
+    "D17_5",
+    "D17_6"
+  ],
+  "D17_parts": 6,
+  "markdown_links": "all local targets exist",
+  "python_syntax": "passed",
+  "byte_identical_to_dimensionality_source": {
+    "tables/numeric": 16,
+    "code/author_original": 12,
+    "code/minimal_example": 14,
+    "source/umap_coordinates": 16,
+    "source/metadata": 2
+  },
+  "author_audit": "pbmc_dimensionality_audit/validation/final_audit.json",
+  "scientific_benchmark_values_changed": false,
+  "manuscript_text_changes": [
+    "Neutral Harmony description and cross-dataset/metric assessment",
+    "Mathematically explicit whitening-and-recoloring procedure",
+    "Figure 1 legend includes cell-wise L2 normalization"
+  ],
+  "not_rerun": [
+    "Full biological benchmarks",
+    "Author dimensionality rescoring",
+    "Original runtime measurements"
+  ]
+}

@@ -129,7 +129,7 @@
       "tables/complete/D14_part1.csv"
     ],
     "readable_table": "tables/complete/D14.md",
-    "supplementary_summary": "Tables S2\u2013S3 retain all 224 F1 values; per-type ASW, cross-type-neighbor fractions and resolutions remain here."
+    "supplementary_summary": "Tables S2–S3 retain all 224 F1 values; per-type ASW, cross-type-neighbor fractions and resolutions remain here."
   },
   {
     "id": "D15",
@@ -154,9 +154,16 @@
     "original_table": "S17",
     "title": "Benchmark protocol inventory (23 method/scenario entries).",
     "csv_files": [
-      "tables/complete/D17_part1.csv"
+      "tables/complete/D17_part1.csv",
+      "tables/complete/D17_part2.csv",
+      "tables/complete/D17_part3.csv",
+      "tables/complete/D17_part4.csv",
+      "tables/complete/D17_part5.csv",
+      "tables/complete/D17_part6.csv"
     ],
-    "readable_table": "tables/complete/D17.md"
+    "readable_table": "tables/complete/D17.md",
+    "audit_directory": "validation/pbmc_dimensionality_audit",
+    "audit_workbook": "validation/pbmc_dimensionality_audit/tables/D17_PBMC_score_provenance.xlsx"
   },
   {
     "id": "D18",

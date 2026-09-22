@@ -1,0 +1,53 @@
+Warning message:
+In is.call(e) && as.character(e[[1]]) %in% c("<-", "=") :
+  'length(x) = 3 > 1' in coercion to 'logical(1)'
+found 'dr' in Seurat object's reductions
+found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...Computing euclidean distances using 'Rfast'...Computing euclidean distances using 'Rfast'...done
+done
+done
+done
+found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...done
+done
+done
+done
+found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...done
+done
+done
+done
+found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...done
+done
+done
+done
+found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...done
+done
+done
+done
+found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...done
+found 'dr' in Seurat object's reductions
+Computing euclidean distances using 'Rfast'...done
+done
+done
+Error: identical(rownames(csv), colnames(obj)) is not TRUE
+Execution halted
