@@ -1,0 +1,6 @@
+Check,Observed result
+Reference embedding,160 cells × 10 dimensions; finite values
+Query embedding,80 cells × 10 dimensions; finite values
+Saved reference,Unchanged after query projection
+Reference/query UMAP,Finite coordinates using the saved UMAP model
+Execution,MINIMAL_WORKFLOW_PASS; 15 September 2026

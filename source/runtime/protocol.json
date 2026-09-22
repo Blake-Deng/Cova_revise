@@ -1,0 +1,15 @@
+{
+  "cells": 10434,
+  "HVGs": 2000,
+  "dimensions": 30,
+  "seed": 123,
+  "scvi": "1.2.0 (existing Python 3.10 environment)",
+  "scanorama": "1.7.4",
+  "scvi_epochs": 200,
+  "scvi_input": "raw counts on original Seurat HVGs",
+  "scanorama_input": "original Seurat log-normalized data on the same HVGs",
+  "baselines": "reuse original embeddings, first 30 dimensions",
+  "cova_weight": 0.5,
+  "weight_selection": "existing PBMC example, fixed before scoring",
+  "scope": "matched cells, labels, HVGs and evaluated dimensions; method-specific transforms retained"
+}

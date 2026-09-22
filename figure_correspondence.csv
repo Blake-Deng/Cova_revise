@@ -1,0 +1,15 @@
+old_supp,new_supp,main,response,source_slide,label,previous_compact_id,destination_kind,source_note
+S1,,Figure 2,R1,2,PBMC comparison,,main,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S2,S1,,R2,3,Pancreas overview; moved from main Figure 3,S1,figure,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S3,S2A,,R3,4,L2 ablation: PBMC,S2A,figure,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S4,S2B,,R4,5,L2 ablation: pancreas,S2B,figure,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S5,S3,,R5,6,Weight sensitivity,S3,figure,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S6,S4A,,,7,Complete pancreas UMAP,S4A,figure,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S7,S4B,,,8,Controlled pancreas UMAP,S4B,figure,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S8,S2,,,9,Complete per-type F1,S5A,table,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S10,S3,,,11,Controlled per-type F1,S5B,table,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S9,,,,10,Complete per-type ASW,S6A,repository table D14,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S11,,,,12,Controlled per-type ASW,S6B,repository table D14,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S12,S5,,,13,Rare-population F1,S7,figure,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S13,S1,,,14,Population coverage,S8,table,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.
+S14,S6,,,15,Exclusive-population diagnostics,S9,figure,Historical indexed master slide; current deck assembled from source/compact_13items.pptx.

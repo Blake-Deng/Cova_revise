@@ -1,0 +1,6762 @@
+[
+  {
+    "shape": "score|2|PBMC|iLISI|0|0",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.2560298295778796,
+    "display": "2.256",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|iLISI|0|0.1",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.412859317045812,
+    "display": "2.413",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|iLISI|0|0.2",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.5741528237365383,
+    "display": "2.574",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|iLISI|0|0.3",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.7359369364587716,
+    "display": "2.736",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|iLISI|0|0.4",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.892891320509969,
+    "display": "2.893",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|iLISI|0|0.5",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.038505698671205,
+    "display": "3.039",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|iLISI|0|0.6",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.1648719825391423,
+    "display": "3.165",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|iLISI|0|0.7",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.264876426778589,
+    "display": "3.265",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|iLISI|0|0.8",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.335666757908418,
+    "display": "3.336",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|iLISI|0|0.9",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.376140072364002,
+    "display": "3.376",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|iLISI|0|1",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.3863969333540473,
+    "display": "3.386",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|0",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1595672157629608,
+    "display": "1.160",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|0.1",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1657613379646405,
+    "display": "1.166",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|0.2",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1732587898042544,
+    "display": "1.173",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|0.3",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1818622799883676,
+    "display": "1.182",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|0.4",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.191029693767193,
+    "display": "1.191",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|0.5",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.200157120644243,
+    "display": "1.200",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|0.6",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2090177867592051,
+    "display": "1.209",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|0.7",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2167476652471172,
+    "display": "1.217",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|0.8",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2237564160633734,
+    "display": "1.224",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|0.9",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2306875094682557,
+    "display": "1.231",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|cLISI|0|1",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2369712780284687,
+    "display": "1.237",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|0",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4806972113499346,
+    "display": "0.481",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|0.1",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4799739406607911,
+    "display": "0.480",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|0.2",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4793181040726707,
+    "display": "0.479",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|0.3",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47873653180127157,
+    "display": "0.479",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|0.4",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4782281344505309,
+    "display": "0.478",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|0.5",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4777990930787875,
+    "display": "0.478",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|0.6",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47745264456188385,
+    "display": "0.477",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|0.7",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47717947970622066,
+    "display": "0.477",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|0.8",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4769519435776252,
+    "display": "0.477",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|0.9",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47672898073282394,
+    "display": "0.477",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_batch|0|1",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4764875391143033,
+    "display": "0.476",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|0",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6266201342674819,
+    "display": "0.627",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|0.1",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6256926015117563,
+    "display": "0.626",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|0.2",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6244527907387952,
+    "display": "0.624",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|0.3",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6229087373379727,
+    "display": "0.623",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|0.4",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6210702686352473,
+    "display": "0.621",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|0.5",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6189529999412614,
+    "display": "0.619",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|0.6",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6165733469018062,
+    "display": "0.617",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|0.7",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6139459147754747,
+    "display": "0.614",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|0.8",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6110864425328508,
+    "display": "0.611",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|0.9",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6080134982284732,
+    "display": "0.608",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|2|PBMC|ASW_celltype|0|1",
+    "slide": 2,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6047344321268545,
+    "display": "0.605",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|3|full|iLISI|cova",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.2298201862593,
+    "display": "2.230",
+    "scenario": "full",
+    "method": "cova"
+  },
+  {
+    "shape": "score|3|full|iLISI|cca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 3.0673110783753574,
+    "display": "3.067",
+    "scenario": "full",
+    "method": "cca"
+  },
+  {
+    "shape": "score|3|full|iLISI|rpca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.967132556880143,
+    "display": "2.967",
+    "scenario": "full",
+    "method": "rpca"
+  },
+  {
+    "shape": "score|3|full|iLISI|harmony",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.6074717233341214,
+    "display": "2.607",
+    "scenario": "full",
+    "method": "harmony"
+  },
+  {
+    "shape": "score|3|full|iLISI|mnn",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.738458428184088,
+    "display": "2.738",
+    "scenario": "full",
+    "method": "mnn"
+  },
+  {
+    "shape": "score|3|full|iLISI|scvi",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.1953668122105383,
+    "display": "2.195",
+    "scenario": "full",
+    "method": "scvi"
+  },
+  {
+    "shape": "score|3|full|iLISI|scanorama",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.0406349224290383,
+    "display": "2.041",
+    "scenario": "full",
+    "method": "scanorama"
+  },
+  {
+    "shape": "score|3|full|iLISI|pca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.2936053625124833,
+    "display": "1.294",
+    "scenario": "full",
+    "method": "pca"
+  },
+  {
+    "shape": "score|3|full|cLISI|cova",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0505539084575017,
+    "display": "1.051",
+    "scenario": "full",
+    "method": "cova"
+  },
+  {
+    "shape": "score|3|full|cLISI|cca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0577680015516493,
+    "display": "1.058",
+    "scenario": "full",
+    "method": "cca"
+  },
+  {
+    "shape": "score|3|full|cLISI|rpca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0448824092277376,
+    "display": "1.045",
+    "scenario": "full",
+    "method": "rpca"
+  },
+  {
+    "shape": "score|3|full|cLISI|harmony",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0423347114126,
+    "display": "1.042",
+    "scenario": "full",
+    "method": "harmony"
+  },
+  {
+    "shape": "score|3|full|cLISI|mnn",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0461143740649135,
+    "display": "1.046",
+    "scenario": "full",
+    "method": "mnn"
+  },
+  {
+    "shape": "score|3|full|cLISI|scvi",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.052691202535022,
+    "display": "1.053",
+    "scenario": "full",
+    "method": "scvi"
+  },
+  {
+    "shape": "score|3|full|cLISI|scanorama",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0394753368044767,
+    "display": "1.039",
+    "scenario": "full",
+    "method": "scanorama"
+  },
+  {
+    "shape": "score|3|full|cLISI|pca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.037560386270518,
+    "display": "1.038",
+    "scenario": "full",
+    "method": "pca"
+  },
+  {
+    "shape": "score|3|full|ASW_batch|cova",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.48276531910497095,
+    "display": "0.483",
+    "scenario": "full",
+    "method": "cova"
+  },
+  {
+    "shape": "score|3|full|ASW_batch|cca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.37524903760284045,
+    "display": "0.375",
+    "scenario": "full",
+    "method": "cca"
+  },
+  {
+    "shape": "score|3|full|ASW_batch|rpca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.39770996488195837,
+    "display": "0.398",
+    "scenario": "full",
+    "method": "rpca"
+  },
+  {
+    "shape": "score|3|full|ASW_batch|harmony",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.3966180678448136,
+    "display": "0.397",
+    "scenario": "full",
+    "method": "harmony"
+  },
+  {
+    "shape": "score|3|full|ASW_batch|mnn",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.45098650391924633,
+    "display": "0.451",
+    "scenario": "full",
+    "method": "mnn"
+  },
+  {
+    "shape": "score|3|full|ASW_batch|scvi",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4711078699081523,
+    "display": "0.471",
+    "scenario": "full",
+    "method": "scvi"
+  },
+  {
+    "shape": "score|3|full|ASW_batch|scanorama",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.44942594480250436,
+    "display": "0.449",
+    "scenario": "full",
+    "method": "scanorama"
+  },
+  {
+    "shape": "score|3|full|ASW_batch|pca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4536769624871417,
+    "display": "0.454",
+    "scenario": "full",
+    "method": "pca"
+  },
+  {
+    "shape": "score|3|full|ASW_celltype|cova",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6580922559118147,
+    "display": "0.658",
+    "scenario": "full",
+    "method": "cova"
+  },
+  {
+    "shape": "score|3|full|ASW_celltype|cca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6496859670289707,
+    "display": "0.650",
+    "scenario": "full",
+    "method": "cca"
+  },
+  {
+    "shape": "score|3|full|ASW_celltype|rpca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6827942856654006,
+    "display": "0.683",
+    "scenario": "full",
+    "method": "rpca"
+  },
+  {
+    "shape": "score|3|full|ASW_celltype|harmony",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6550482234816248,
+    "display": "0.655",
+    "scenario": "full",
+    "method": "harmony"
+  },
+  {
+    "shape": "score|3|full|ASW_celltype|mnn",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6334407820309487,
+    "display": "0.633",
+    "scenario": "full",
+    "method": "mnn"
+  },
+  {
+    "shape": "score|3|full|ASW_celltype|scvi",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.5656846283036391,
+    "display": "0.566",
+    "scenario": "full",
+    "method": "scvi"
+  },
+  {
+    "shape": "score|3|full|ASW_celltype|scanorama",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.631211062174715,
+    "display": "0.631",
+    "scenario": "full",
+    "method": "scanorama"
+  },
+  {
+    "shape": "score|3|full|ASW_celltype|pca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.5854096729858395,
+    "display": "0.585",
+    "scenario": "full",
+    "method": "pca"
+  },
+  {
+    "shape": "score|3|controlled|iLISI|cova",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.235885440866578,
+    "display": "2.236",
+    "scenario": "controlled",
+    "method": "cova"
+  },
+  {
+    "shape": "score|3|controlled|iLISI|cca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 3.1835619593085434,
+    "display": "3.184",
+    "scenario": "controlled",
+    "method": "cca"
+  },
+  {
+    "shape": "score|3|controlled|iLISI|rpca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.949751443989153,
+    "display": "2.950",
+    "scenario": "controlled",
+    "method": "rpca"
+  },
+  {
+    "shape": "score|3|controlled|iLISI|harmony",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.627382359743714,
+    "display": "2.627",
+    "scenario": "controlled",
+    "method": "harmony"
+  },
+  {
+    "shape": "score|3|controlled|iLISI|mnn",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.7948212049217322,
+    "display": "2.795",
+    "scenario": "controlled",
+    "method": "mnn"
+  },
+  {
+    "shape": "score|3|controlled|iLISI|scvi",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.120015183877189,
+    "display": "2.120",
+    "scenario": "controlled",
+    "method": "scvi"
+  },
+  {
+    "shape": "score|3|controlled|iLISI|scanorama",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.017654027580174,
+    "display": "2.018",
+    "scenario": "controlled",
+    "method": "scanorama"
+  },
+  {
+    "shape": "score|3|controlled|iLISI|pca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.263801833315992,
+    "display": "1.264",
+    "scenario": "controlled",
+    "method": "pca"
+  },
+  {
+    "shape": "score|3|controlled|cLISI|cova",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0442699557573474,
+    "display": "1.044",
+    "scenario": "controlled",
+    "method": "cova"
+  },
+  {
+    "shape": "score|3|controlled|cLISI|cca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0898171750503984,
+    "display": "1.090",
+    "scenario": "controlled",
+    "method": "cca"
+  },
+  {
+    "shape": "score|3|controlled|cLISI|rpca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0694544813179592,
+    "display": "1.069",
+    "scenario": "controlled",
+    "method": "rpca"
+  },
+  {
+    "shape": "score|3|controlled|cLISI|harmony",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0645369506333038,
+    "display": "1.065",
+    "scenario": "controlled",
+    "method": "harmony"
+  },
+  {
+    "shape": "score|3|controlled|cLISI|mnn",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0507123691788738,
+    "display": "1.051",
+    "scenario": "controlled",
+    "method": "mnn"
+  },
+  {
+    "shape": "score|3|controlled|cLISI|scvi",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0462280243130644,
+    "display": "1.046",
+    "scenario": "controlled",
+    "method": "scvi"
+  },
+  {
+    "shape": "score|3|controlled|cLISI|scanorama",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0361764816195582,
+    "display": "1.036",
+    "scenario": "controlled",
+    "method": "scanorama"
+  },
+  {
+    "shape": "score|3|controlled|cLISI|pca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0294507162570188,
+    "display": "1.029",
+    "scenario": "controlled",
+    "method": "pca"
+  },
+  {
+    "shape": "score|3|controlled|ASW_batch|cova",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.48249180065275526,
+    "display": "0.482",
+    "scenario": "controlled",
+    "method": "cova"
+  },
+  {
+    "shape": "score|3|controlled|ASW_batch|cca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.3758799374231738,
+    "display": "0.376",
+    "scenario": "controlled",
+    "method": "cca"
+  },
+  {
+    "shape": "score|3|controlled|ASW_batch|rpca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.3883089213417449,
+    "display": "0.388",
+    "scenario": "controlled",
+    "method": "rpca"
+  },
+  {
+    "shape": "score|3|controlled|ASW_batch|harmony",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.39111381967776676,
+    "display": "0.391",
+    "scenario": "controlled",
+    "method": "harmony"
+  },
+  {
+    "shape": "score|3|controlled|ASW_batch|mnn",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4520861628904139,
+    "display": "0.452",
+    "scenario": "controlled",
+    "method": "mnn"
+  },
+  {
+    "shape": "score|3|controlled|ASW_batch|scvi",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47507192055418096,
+    "display": "0.475",
+    "scenario": "controlled",
+    "method": "scvi"
+  },
+  {
+    "shape": "score|3|controlled|ASW_batch|scanorama",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.470177268233297,
+    "display": "0.470",
+    "scenario": "controlled",
+    "method": "scanorama"
+  },
+  {
+    "shape": "score|3|controlled|ASW_batch|pca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4581061288059282,
+    "display": "0.458",
+    "scenario": "controlled",
+    "method": "pca"
+  },
+  {
+    "shape": "score|3|controlled|ASW_celltype|cova",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.618671888926805,
+    "display": "0.619",
+    "scenario": "controlled",
+    "method": "cova"
+  },
+  {
+    "shape": "score|3|controlled|ASW_celltype|cca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6702496992725728,
+    "display": "0.670",
+    "scenario": "controlled",
+    "method": "cca"
+  },
+  {
+    "shape": "score|3|controlled|ASW_celltype|rpca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6215350007755699,
+    "display": "0.622",
+    "scenario": "controlled",
+    "method": "rpca"
+  },
+  {
+    "shape": "score|3|controlled|ASW_celltype|harmony",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6426773489455985,
+    "display": "0.643",
+    "scenario": "controlled",
+    "method": "harmony"
+  },
+  {
+    "shape": "score|3|controlled|ASW_celltype|mnn",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6251534176748208,
+    "display": "0.625",
+    "scenario": "controlled",
+    "method": "mnn"
+  },
+  {
+    "shape": "score|3|controlled|ASW_celltype|scvi",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.5563134899624602,
+    "display": "0.556",
+    "scenario": "controlled",
+    "method": "scvi"
+  },
+  {
+    "shape": "score|3|controlled|ASW_celltype|scanorama",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6083946891808091,
+    "display": "0.608",
+    "scenario": "controlled",
+    "method": "scanorama"
+  },
+  {
+    "shape": "score|3|controlled|ASW_celltype|pca",
+    "slide": 3,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.594188135645701,
+    "display": "0.594",
+    "scenario": "controlled",
+    "method": "pca"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|0",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.2560298295778796,
+    "display": "2.256",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|0.1",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.412859317045812,
+    "display": "2.413",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|0.2",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.5741528237365383,
+    "display": "2.574",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|0.3",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.7359369364587716,
+    "display": "2.736",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|0.4",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.892891320509969,
+    "display": "2.893",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|0.5",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.038505698671205,
+    "display": "3.039",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|0.6",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.1648719825391423,
+    "display": "3.165",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|0.7",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.264876426778589,
+    "display": "3.265",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|0.8",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.335666757908418,
+    "display": "3.336",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|0.9",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.376140072364002,
+    "display": "3.376",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|0|1",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.3863969333540473,
+    "display": "3.386",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|0",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1595672157629608,
+    "display": "1.160",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|0.1",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1657613379646405,
+    "display": "1.166",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|0.2",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1732587898042544,
+    "display": "1.173",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|0.3",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1818622799883676,
+    "display": "1.182",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|0.4",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.191029693767193,
+    "display": "1.191",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|0.5",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.200157120644243,
+    "display": "1.200",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|0.6",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2090177867592051,
+    "display": "1.209",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|0.7",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2167476652471172,
+    "display": "1.217",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|0.8",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2237564160633734,
+    "display": "1.224",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|0.9",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2306875094682557,
+    "display": "1.231",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|0|1",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2369712780284687,
+    "display": "1.237",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|0",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4806972113499346,
+    "display": "0.481",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|0.1",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4799739406607911,
+    "display": "0.480",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|0.2",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4793181040726707,
+    "display": "0.479",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|0.3",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47873653180127157,
+    "display": "0.479",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|0.4",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4782281344505309,
+    "display": "0.478",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|0.5",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4777990930787875,
+    "display": "0.478",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|0.6",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47745264456188385,
+    "display": "0.477",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|0.7",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47717947970622066,
+    "display": "0.477",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|0.8",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4769519435776252,
+    "display": "0.477",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|0.9",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47672898073282394,
+    "display": "0.477",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|0|1",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4764875391143033,
+    "display": "0.476",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|0",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6266201342674819,
+    "display": "0.627",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|0.1",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6256926015117563,
+    "display": "0.626",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|0.2",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6244527907387952,
+    "display": "0.624",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|0.3",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6229087373379727,
+    "display": "0.623",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|0.4",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6210702686352473,
+    "display": "0.621",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|0.5",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6189529999412614,
+    "display": "0.619",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|0.6",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6165733469018062,
+    "display": "0.617",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|0.7",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6139459147754747,
+    "display": "0.614",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|0.8",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6110864425328508,
+    "display": "0.611",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|0.9",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6080134982284732,
+    "display": "0.608",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|0|1",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6047344321268545,
+    "display": "0.605",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|0",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.9374822760144559,
+    "display": "1.937",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|0.1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.085077693557018,
+    "display": "2.085",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|0.2",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.243057220441074,
+    "display": "2.243",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|0.3",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.408290991154113,
+    "display": "2.408",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|0.4",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.5715103386796945,
+    "display": "2.572",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|0.5",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.7248657235612774,
+    "display": "2.725",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|0.6",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.855209233288679,
+    "display": "2.855",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|0.7",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.954271043301078,
+    "display": "2.954",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|0.8",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 3.0210861810148693,
+    "display": "3.021",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|0.9",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 3.053583003694082,
+    "display": "3.054",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|0|1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 3.055879587488836,
+    "display": "3.056",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|0",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0549191425054067,
+    "display": "1.055",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|0.1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0583333322983302,
+    "display": "1.058",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|0.2",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0619928360746311,
+    "display": "1.062",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|0.3",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0658646088616965,
+    "display": "1.066",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|0.4",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0697657995808767,
+    "display": "1.070",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|0.5",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0735984367191826,
+    "display": "1.074",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|0.6",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.07768604080517,
+    "display": "1.078",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|0.7",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.082100488555289,
+    "display": "1.082",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|0.8",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0865811853914804,
+    "display": "1.087",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|0.9",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0911935071835268,
+    "display": "1.091",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|0|1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.096180955080976,
+    "display": "1.096",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|0",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.48142909133652073,
+    "display": "0.481",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|0.1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4800906471624137,
+    "display": "0.480",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|0.2",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47883645324236684,
+    "display": "0.479",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|0.3",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47767048932082445,
+    "display": "0.478",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|0.4",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4765713126491336,
+    "display": "0.477",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|0.5",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4755049431381921,
+    "display": "0.476",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|0.6",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4744859767177971,
+    "display": "0.474",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|0.7",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47346204590155405,
+    "display": "0.473",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|0.8",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4722728962669698,
+    "display": "0.472",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|0.9",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4708357428084286,
+    "display": "0.471",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|0|1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.469388313599735,
+    "display": "0.469",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|0",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6908924670940164,
+    "display": "0.691",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|0.1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6908926154851031,
+    "display": "0.691",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|0.2",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6904954072818127,
+    "display": "0.690",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|0.3",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6896832004089585,
+    "display": "0.690",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|0.4",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6884403987503891,
+    "display": "0.688",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|0.5",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6867477538950013,
+    "display": "0.687",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|0.6",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6845919879939355,
+    "display": "0.685",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|0.7",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6819684600394195,
+    "display": "0.682",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|0.8",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6788751634742801,
+    "display": "0.679",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|0.9",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6753158058898204,
+    "display": "0.675",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|0|1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.671305064701354,
+    "display": "0.671",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|0",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|0.1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|0.2",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|0.3",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.17073170731707318,
+    "display": "0.171",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|0.4",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.17073170731707318,
+    "display": "0.171",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|0.5",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.17073170731707318,
+    "display": "0.171",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|0.6",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07734806629834254,
+    "display": "0.077",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|0.7",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07734806629834254,
+    "display": "0.077",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|0.8",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07865168539325842,
+    "display": "0.079",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|0.9",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07909604519774012,
+    "display": "0.079",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|0|1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07954545454545454,
+    "display": "0.080",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|0",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7916715424932842,
+    "display": "0.792",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|0.1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7886931618108712,
+    "display": "0.789",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|0.2",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7852038351142856,
+    "display": "0.785",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|0.3",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.781228733617204,
+    "display": "0.781",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|0.4",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7767625271082055,
+    "display": "0.777",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|0.5",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7714812215934357,
+    "display": "0.771",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|0.6",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7657229575414135,
+    "display": "0.766",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|0.7",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7595082898396959,
+    "display": "0.760",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|0.8",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7528575672422353,
+    "display": "0.753",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|0.9",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7457910219916211,
+    "display": "0.746",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|0|1",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7383289773715604,
+    "display": "0.738",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|pre_mean_absolute",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 0.36715288052315304,
+    "display": "0.367",
+    "effect": "pre_mean_absolute"
+  },
+  {
+    "shape": "score|6|PBMC|iLISI|post_mean_absolute",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 0.4611711533297207,
+    "display": "0.461",
+    "effect": "post_mean_absolute"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|pre_mean_absolute",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 0.001978613366549718,
+    "display": "0.002",
+    "effect": "pre_mean_absolute"
+  },
+  {
+    "shape": "score|6|PBMC|cLISI|post_mean_absolute",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 0.016238230900982885,
+    "display": "0.016",
+    "effect": "post_mean_absolute"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|pre_mean_absolute",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.0049300535368480836,
+    "display": "0.005",
+    "effect": "pre_mean_absolute"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_batch|post_mean_absolute",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.005096354622478743,
+    "display": "0.005",
+    "effect": "post_mean_absolute"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|pre_mean_absolute",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.0027471089276874198,
+    "display": "0.003",
+    "effect": "pre_mean_absolute"
+  },
+  {
+    "shape": "score|6|PBMC|ASW_celltype|post_mean_absolute",
+    "slide": 6,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.004305270179183907,
+    "display": "0.004",
+    "effect": "post_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|pre_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 0.2664280631934853,
+    "display": "0.266",
+    "effect": "pre_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|iLISI|post_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 0.46893955967990225,
+    "display": "0.469",
+    "effect": "post_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|pre_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 0.0022494251736088714,
+    "display": "0.002",
+    "effect": "pre_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|cLISI|post_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 0.016883257454830748,
+    "display": "0.017",
+    "effect": "post_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|pre_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.01707215042452198,
+    "display": "0.017",
+    "effect": "pre_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_batch|post_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.016664494540579857,
+    "display": "0.017",
+    "effect": "post_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|pre_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.01997586229040925,
+    "display": "0.020",
+    "effect": "pre_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|ASW_celltype|post_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.01903602828809336,
+    "display": "0.019",
+    "effect": "post_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|pre_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.04209023445757205,
+    "display": "0.042",
+    "effect": "pre_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_F1|post_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.020578006831399705,
+    "display": "0.021",
+    "effect": "post_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|pre_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.015954371518361984,
+    "display": "0.016",
+    "effect": "pre_mean_absolute"
+  },
+  {
+    "shape": "score|6|pancreas|isolated_ASW|post_mean_absolute",
+    "slide": 6,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.011837726646460217,
+    "display": "0.012",
+    "effect": "post_mean_absolute"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.2560298295778796,
+    "display": "2.256",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.412859317045812,
+    "display": "2.413",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.5741528237365383,
+    "display": "2.574",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.7359369364587716,
+    "display": "2.736",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.892891320509969,
+    "display": "2.893",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.038505698671205,
+    "display": "3.039",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.1648719825391423,
+    "display": "3.165",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.264876426778589,
+    "display": "3.265",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.335666757908418,
+    "display": "3.336",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.376140072364002,
+    "display": "3.376",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|0|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.3863969333540473,
+    "display": "3.386",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.2560298268723096,
+    "display": "2.256",
+    "weight": 0.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.362987204266959,
+    "display": "2.363",
+    "weight": 0.1,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.4688626299059226,
+    "display": "2.469",
+    "weight": 0.2,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.5696714857780005,
+    "display": "2.570",
+    "weight": 0.3,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.6630836060725414,
+    "display": "2.663",
+    "weight": 0.4,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.7503473434696546,
+    "display": "2.750",
+    "weight": 0.5,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.8297893987044156,
+    "display": "2.830",
+    "weight": 0.6,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.899765557599637,
+    "display": "2.900",
+    "weight": 0.7,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.9583152535676005,
+    "display": "2.958",
+    "weight": 0.8,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.004378920991629,
+    "display": "3.004",
+    "weight": 0.9,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|1|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 3.0375017633713157,
+    "display": "3.038",
+    "weight": 1.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.2560298268723096,
+    "display": "2.256",
+    "weight": 0.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.3720525402142085,
+    "display": "2.372",
+    "weight": 0.1,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.464693192742171,
+    "display": "2.465",
+    "weight": 0.2,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.543610725745174,
+    "display": "2.544",
+    "weight": 0.3,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.613159320735985,
+    "display": "2.613",
+    "weight": 0.4,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.675573845072827,
+    "display": "2.676",
+    "weight": 0.5,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.7257599355788247,
+    "display": "2.726",
+    "weight": 0.6,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.762680690335528,
+    "display": "2.763",
+    "weight": 0.7,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.7842293125270325,
+    "display": "2.784",
+    "weight": 0.8,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.7890509695842667,
+    "display": "2.789",
+    "weight": 0.9,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|2|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.7796916303194146,
+    "display": "2.780",
+    "weight": 1.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 1.884811891755727,
+    "display": "1.885",
+    "weight": 0.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 1.9419364279589988,
+    "display": "1.942",
+    "weight": 0.1,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 1.9991906026335835,
+    "display": "1.999",
+    "weight": 0.2,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.0536206134394015,
+    "display": "2.054",
+    "weight": 0.3,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.1037307229230655,
+    "display": "2.104",
+    "weight": 0.4,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.148249532585212,
+    "display": "2.148",
+    "weight": 0.5,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.1865717842942645,
+    "display": "2.187",
+    "weight": 0.6,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.219095411009318,
+    "display": "2.219",
+    "weight": 0.7,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.2459359076247214,
+    "display": "2.246",
+    "weight": 0.8,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.2656874005153087,
+    "display": "2.266",
+    "weight": 0.9,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|iLISI|3|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "iLISI",
+    "value": 2.2779334318231617,
+    "display": "2.278",
+    "weight": 1.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1595672157629608,
+    "display": "1.160",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1657613379646405,
+    "display": "1.166",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1732587898042544,
+    "display": "1.173",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1818622799883676,
+    "display": "1.182",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.191029693767193,
+    "display": "1.191",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.200157120644243,
+    "display": "1.200",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2090177867592051,
+    "display": "1.209",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2167476652471172,
+    "display": "1.217",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2237564160633734,
+    "display": "1.224",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2306875094682557,
+    "display": "1.231",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|0|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2369712780284687,
+    "display": "1.237",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.159567215749122,
+    "display": "1.160",
+    "weight": 0.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.164410624108232,
+    "display": "1.164",
+    "weight": 0.1,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1700679980937823,
+    "display": "1.170",
+    "weight": 0.2,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1762443305759727,
+    "display": "1.176",
+    "weight": 0.3,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1832205202655508,
+    "display": "1.183",
+    "weight": 0.4,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1907121444406117,
+    "display": "1.191",
+    "weight": 0.5,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1983011262712453,
+    "display": "1.198",
+    "weight": 0.6,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2055649245264408,
+    "display": "1.206",
+    "weight": 0.7,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2123442007136453,
+    "display": "1.212",
+    "weight": 0.8,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2187538903033934,
+    "display": "1.219",
+    "weight": 0.9,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|1|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.22491057396932,
+    "display": "1.225",
+    "weight": 1.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.159567215749122,
+    "display": "1.160",
+    "weight": 0.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1620057764374854,
+    "display": "1.162",
+    "weight": 0.1,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1647054021011987,
+    "display": "1.165",
+    "weight": 0.2,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1681001861084885,
+    "display": "1.168",
+    "weight": 0.3,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1724928224078073,
+    "display": "1.172",
+    "weight": 0.4,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1772138237452459,
+    "display": "1.177",
+    "weight": 0.5,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1816876255843156,
+    "display": "1.182",
+    "weight": 0.6,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.185458282746998,
+    "display": "1.185",
+    "weight": 0.7,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1888127578138514,
+    "display": "1.189",
+    "weight": 0.8,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.191983711072376,
+    "display": "1.192",
+    "weight": 0.9,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|2|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1952141523716626,
+    "display": "1.195",
+    "weight": 1.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1592937759178201,
+    "display": "1.159",
+    "weight": 0.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1623103013196585,
+    "display": "1.162",
+    "weight": 0.1,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.166014983411889,
+    "display": "1.166",
+    "weight": 0.2,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1703225786864377,
+    "display": "1.170",
+    "weight": 0.3,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1750547411971481,
+    "display": "1.175",
+    "weight": 0.4,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1801794211219088,
+    "display": "1.180",
+    "weight": 0.5,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1854727036995805,
+    "display": "1.185",
+    "weight": 0.6,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1907271046763621,
+    "display": "1.191",
+    "weight": 0.7,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1955031546787964,
+    "display": "1.196",
+    "weight": 0.8,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.1998058961887128,
+    "display": "1.200",
+    "weight": 0.9,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|cLISI|3|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "cLISI",
+    "value": 1.2037471456569067,
+    "display": "1.204",
+    "weight": 1.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4806972113499346,
+    "display": "0.481",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4799739406607911,
+    "display": "0.480",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4793181040726707,
+    "display": "0.479",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47873653180127157,
+    "display": "0.479",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4782281344505309,
+    "display": "0.478",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4777990930787875,
+    "display": "0.478",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47745264456188385,
+    "display": "0.477",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47717947970622066,
+    "display": "0.477",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4769519435776252,
+    "display": "0.477",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47672898073282394,
+    "display": "0.477",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|0|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4764875391143033,
+    "display": "0.476",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4806972113499369,
+    "display": "0.481",
+    "weight": 0.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.48022296806826,
+    "display": "0.480",
+    "weight": 0.1,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47978898092380917,
+    "display": "0.480",
+    "weight": 0.2,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47940194089714305,
+    "display": "0.479",
+    "weight": 0.3,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4790647987575563,
+    "display": "0.479",
+    "weight": 0.4,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47878469551239966,
+    "display": "0.479",
+    "weight": 0.5,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47856476685694876,
+    "display": "0.479",
+    "weight": 0.6,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47840727173530584,
+    "display": "0.478",
+    "weight": 0.7,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4783129318754038,
+    "display": "0.478",
+    "weight": 0.8,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4782825750937527,
+    "display": "0.478",
+    "weight": 0.9,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|1|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4783114567939962,
+    "display": "0.478",
+    "weight": 1.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4806972113499369,
+    "display": "0.481",
+    "weight": 0.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.48043586677801137,
+    "display": "0.480",
+    "weight": 0.1,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.48025291565291844,
+    "display": "0.480",
+    "weight": 0.2,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4801458571325798,
+    "display": "0.480",
+    "weight": 0.3,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4800979741097645,
+    "display": "0.480",
+    "weight": 0.4,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4800865863878372,
+    "display": "0.480",
+    "weight": 0.5,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.48003029256368823,
+    "display": "0.480",
+    "weight": 0.6,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4799009765463828,
+    "display": "0.480",
+    "weight": 0.7,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4798347094580958,
+    "display": "0.480",
+    "weight": 0.8,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4799085222489811,
+    "display": "0.480",
+    "weight": 0.9,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|2|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4801169786023426,
+    "display": "0.480",
+    "weight": 1.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4549678240071483,
+    "display": "0.455",
+    "weight": 0.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.45899426434720425,
+    "display": "0.459",
+    "weight": 0.1,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4632092162380192,
+    "display": "0.463",
+    "weight": 0.2,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4672582087789893,
+    "display": "0.467",
+    "weight": 0.3,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4707983250434049,
+    "display": "0.471",
+    "weight": 0.4,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.47382009441392503,
+    "display": "0.474",
+    "weight": 0.5,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4765908210484205,
+    "display": "0.477",
+    "weight": 0.6,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4792199914984774,
+    "display": "0.479",
+    "weight": 0.7,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.4817196016815742,
+    "display": "0.482",
+    "weight": 0.8,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.483900146741536,
+    "display": "0.484",
+    "weight": 0.9,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_batch|3|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_batch",
+    "value": 0.48562808466994584,
+    "display": "0.486",
+    "weight": 1.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6266201342674819,
+    "display": "0.627",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6256926015117563,
+    "display": "0.626",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6244527907387952,
+    "display": "0.624",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6229087373379727,
+    "display": "0.623",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6210702686352473,
+    "display": "0.621",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6189529999412614,
+    "display": "0.619",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6165733469018062,
+    "display": "0.617",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6139459147754747,
+    "display": "0.614",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6110864425328508,
+    "display": "0.611",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6080134982284732,
+    "display": "0.608",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|0|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6047344321268545,
+    "display": "0.605",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6266201342674861,
+    "display": "0.627",
+    "weight": 0.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6254942468125307,
+    "display": "0.625",
+    "weight": 0.1,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6241509620996963,
+    "display": "0.624",
+    "weight": 0.2,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6225965300985833,
+    "display": "0.623",
+    "weight": 0.3,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.620839379542782,
+    "display": "0.621",
+    "weight": 0.4,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6188963308910473,
+    "display": "0.619",
+    "weight": 0.5,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6167739317707365,
+    "display": "0.617",
+    "weight": 0.6,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6144789589120012,
+    "display": "0.614",
+    "weight": 0.7,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6120224886808481,
+    "display": "0.612",
+    "weight": 0.8,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6094154223835498,
+    "display": "0.609",
+    "weight": 0.9,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|1|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6066698209633161,
+    "display": "0.607",
+    "weight": 1.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6266201342674861,
+    "display": "0.627",
+    "weight": 0.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6256024530585549,
+    "display": "0.626",
+    "weight": 0.1,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6241572525640101,
+    "display": "0.624",
+    "weight": 0.2,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6223015754683985,
+    "display": "0.622",
+    "weight": 0.3,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6200712268260943,
+    "display": "0.620",
+    "weight": 0.4,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6174923895131657,
+    "display": "0.617",
+    "weight": 0.5,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6145980752299189,
+    "display": "0.615",
+    "weight": 0.6,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.611412946844117,
+    "display": "0.611",
+    "weight": 0.7,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6079658837173004,
+    "display": "0.608",
+    "weight": 0.8,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6042853515624375,
+    "display": "0.604",
+    "weight": 0.9,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|2|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6004071023069886,
+    "display": "0.600",
+    "weight": 1.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|0",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6168408920116545,
+    "display": "0.617",
+    "weight": 0.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|0.1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6163046606807531,
+    "display": "0.616",
+    "weight": 0.1,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|0.2",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6155610197677652,
+    "display": "0.616",
+    "weight": 0.2,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|0.3",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6146101007423715,
+    "display": "0.615",
+    "weight": 0.3,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|0.4",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6134562421601037,
+    "display": "0.613",
+    "weight": 0.4,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|0.5",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6121016503843197,
+    "display": "0.612",
+    "weight": 0.5,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|0.6",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6105508446342216,
+    "display": "0.611",
+    "weight": 0.6,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|0.7",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6088111400971301,
+    "display": "0.609",
+    "weight": 0.7,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|0.8",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6068833054661823,
+    "display": "0.607",
+    "weight": 0.8,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|0.9",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6047711836827623,
+    "display": "0.605",
+    "weight": 0.9,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|8|PBMC|ASW_celltype|3|1",
+    "slide": 8,
+    "dataset": "PBMC",
+    "metric": "ASW_celltype",
+    "value": 0.6024879984927698,
+    "display": "0.602",
+    "weight": 1.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.9374822760144559,
+    "display": "1.937",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.085077693557018,
+    "display": "2.085",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.243057220441074,
+    "display": "2.243",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.408290991154113,
+    "display": "2.408",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.5715103386796945,
+    "display": "2.572",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.7248657235612774,
+    "display": "2.725",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.855209233288679,
+    "display": "2.855",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.954271043301078,
+    "display": "2.954",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 3.0210861810148693,
+    "display": "3.021",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 3.053583003694082,
+    "display": "3.054",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|0|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 3.055879587488836,
+    "display": "3.056",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.937482272163123,
+    "display": "1.937",
+    "weight": 0.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.0474773670909103,
+    "display": "2.047",
+    "weight": 0.1,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.157320127396051,
+    "display": "2.157",
+    "weight": 0.2,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.2618659383088584,
+    "display": "2.262",
+    "weight": 0.3,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.358994279875534,
+    "display": "2.359",
+    "weight": 0.4,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.4479576514026844,
+    "display": "2.448",
+    "weight": 0.5,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.527458271782443,
+    "display": "2.527",
+    "weight": 0.6,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.596020426699459,
+    "display": "2.596",
+    "weight": 0.7,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.6531939131684936,
+    "display": "2.653",
+    "weight": 0.8,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.6980350585587285,
+    "display": "2.698",
+    "weight": 0.9,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|1|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.7304357374264905,
+    "display": "2.730",
+    "weight": 1.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.937482272163123,
+    "display": "1.937",
+    "weight": 0.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.0252723804594264,
+    "display": "2.025",
+    "weight": 0.1,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.091216333037327,
+    "display": "2.091",
+    "weight": 0.2,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.1514665394813433,
+    "display": "2.151",
+    "weight": 0.3,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.207290175891995,
+    "display": "2.207",
+    "weight": 0.4,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.2567648580925903,
+    "display": "2.257",
+    "weight": 0.5,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.2929685504850825,
+    "display": "2.293",
+    "weight": 0.6,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.313114821297866,
+    "display": "2.313",
+    "weight": 0.7,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.3187493815124562,
+    "display": "2.319",
+    "weight": 0.8,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.3090507984635584,
+    "display": "2.309",
+    "weight": 0.9,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|2|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.2852384716374208,
+    "display": "2.285",
+    "weight": 1.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.632115665828865,
+    "display": "1.632",
+    "weight": 0.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.6839350747915178,
+    "display": "1.684",
+    "weight": 0.1,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.7412101602457184,
+    "display": "1.741",
+    "weight": 0.2,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.8016691437980867,
+    "display": "1.802",
+    "weight": 0.3,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.8618046334589868,
+    "display": "1.862",
+    "weight": 0.4,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.9191012495053756,
+    "display": "1.919",
+    "weight": 0.5,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 1.9707787914237858,
+    "display": "1.971",
+    "weight": 0.6,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.014243247771882,
+    "display": "2.014",
+    "weight": 0.7,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.0469322734717323,
+    "display": "2.047",
+    "weight": 0.8,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.0684895779147956,
+    "display": "2.068",
+    "weight": 0.9,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|iLISI|3|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "iLISI",
+    "value": 2.080989622377168,
+    "display": "2.081",
+    "weight": 1.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0549191425054067,
+    "display": "1.055",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0583333322983302,
+    "display": "1.058",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0619928360746311,
+    "display": "1.062",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0658646088616965,
+    "display": "1.066",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0697657995808767,
+    "display": "1.070",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0735984367191826,
+    "display": "1.074",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.07768604080517,
+    "display": "1.078",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.082100488555289,
+    "display": "1.082",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0865811853914804,
+    "display": "1.087",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0911935071835268,
+    "display": "1.091",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|0|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.096180955080976,
+    "display": "1.096",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.054919142253967,
+    "display": "1.055",
+    "weight": 0.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.058490931440942,
+    "display": "1.058",
+    "weight": 0.1,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0625192293942005,
+    "display": "1.063",
+    "weight": 0.2,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0666335140898517,
+    "display": "1.067",
+    "weight": 0.3,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0708630480474093,
+    "display": "1.071",
+    "weight": 0.4,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0751093338247653,
+    "display": "1.075",
+    "weight": 0.5,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0793449080138948,
+    "display": "1.079",
+    "weight": 0.6,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0835290304878842,
+    "display": "1.084",
+    "weight": 0.7,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0874950069578273,
+    "display": "1.087",
+    "weight": 0.8,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0912934021040914,
+    "display": "1.091",
+    "weight": 0.9,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|1|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.095006054783362,
+    "display": "1.095",
+    "weight": 1.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.054919142253967,
+    "display": "1.055",
+    "weight": 0.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0528289665426227,
+    "display": "1.053",
+    "weight": 0.1,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0507965998928481,
+    "display": "1.051",
+    "weight": 0.2,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0507027023866835,
+    "display": "1.051",
+    "weight": 0.3,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0518934793648447,
+    "display": "1.052",
+    "weight": 0.4,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0536713254542078,
+    "display": "1.054",
+    "weight": 0.5,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.055714969727399,
+    "display": "1.056",
+    "weight": 0.6,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0582300497242296,
+    "display": "1.058",
+    "weight": 0.7,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0608077004135026,
+    "display": "1.061",
+    "weight": 0.8,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.063847909140877,
+    "display": "1.064",
+    "weight": 0.9,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|2|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0675570436868984,
+    "display": "1.068",
+    "weight": 1.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0500449926256343,
+    "display": "1.050",
+    "weight": 0.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0513197211770624,
+    "display": "1.051",
+    "weight": 0.1,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0530047134704752,
+    "display": "1.053",
+    "weight": 0.2,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0542552217379275,
+    "display": "1.054",
+    "weight": 0.3,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.055742158294488,
+    "display": "1.056",
+    "weight": 0.4,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0578389035874114,
+    "display": "1.058",
+    "weight": 0.5,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0601179774362846,
+    "display": "1.060",
+    "weight": 0.6,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0628072203002557,
+    "display": "1.063",
+    "weight": 0.7,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0654705958104576,
+    "display": "1.065",
+    "weight": 0.8,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.0685980330020013,
+    "display": "1.069",
+    "weight": 0.9,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|cLISI|3|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "cLISI",
+    "value": 1.071818844418407,
+    "display": "1.072",
+    "weight": 1.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.48142909133652073,
+    "display": "0.481",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4800906471624137,
+    "display": "0.480",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47883645324236684,
+    "display": "0.479",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47767048932082445,
+    "display": "0.478",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4765713126491336,
+    "display": "0.477",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4755049431381921,
+    "display": "0.476",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4744859767177971,
+    "display": "0.474",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47346204590155405,
+    "display": "0.473",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4722728962669698,
+    "display": "0.472",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4708357428084286,
+    "display": "0.471",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|0|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.469388313599735,
+    "display": "0.469",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.48142909133652145,
+    "display": "0.481",
+    "weight": 0.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4802664718313427,
+    "display": "0.480",
+    "weight": 0.1,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4792422427542366,
+    "display": "0.479",
+    "weight": 0.2,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47836758407046454,
+    "display": "0.478",
+    "weight": 0.3,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47763104043254145,
+    "display": "0.478",
+    "weight": 0.4,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4770219685640683,
+    "display": "0.477",
+    "weight": 0.5,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4765251022471989,
+    "display": "0.477",
+    "weight": 0.6,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47612814667912456,
+    "display": "0.476",
+    "weight": 0.7,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4758206149649333,
+    "display": "0.476",
+    "weight": 0.8,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4755921979438933,
+    "display": "0.476",
+    "weight": 0.9,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|1|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4754351916609558,
+    "display": "0.475",
+    "weight": 1.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4814290913365214,
+    "display": "0.481",
+    "weight": 0.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.48051234201186865,
+    "display": "0.481",
+    "weight": 0.1,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4797191236372394,
+    "display": "0.480",
+    "weight": 0.2,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.479074191329436,
+    "display": "0.479",
+    "weight": 0.3,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47857996630455235,
+    "display": "0.479",
+    "weight": 0.4,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4782160492013755,
+    "display": "0.478",
+    "weight": 0.5,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4779907727746138,
+    "display": "0.478",
+    "weight": 0.6,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47792395983315866,
+    "display": "0.478",
+    "weight": 0.7,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4779491931529414,
+    "display": "0.478",
+    "weight": 0.8,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47795212681704635,
+    "display": "0.478",
+    "weight": 0.9,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|2|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4778696730072306,
+    "display": "0.478",
+    "weight": 1.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4168789410330801,
+    "display": "0.417",
+    "weight": 0.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4196535152868516,
+    "display": "0.420",
+    "weight": 0.1,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.42335375749095283,
+    "display": "0.423",
+    "weight": 0.2,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4279808744887313,
+    "display": "0.428",
+    "weight": 0.3,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.43353184793771526,
+    "display": "0.434",
+    "weight": 0.4,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.44000087875007443,
+    "display": "0.440",
+    "weight": 0.5,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.44737772339215676,
+    "display": "0.447",
+    "weight": 0.6,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.45564554055152817,
+    "display": "0.456",
+    "weight": 0.7,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.46474220184631204,
+    "display": "0.465",
+    "weight": 0.8,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.47287947344006587,
+    "display": "0.473",
+    "weight": 0.9,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_batch|3|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_batch",
+    "value": 0.4769729043843323,
+    "display": "0.477",
+    "weight": 1.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6908924670940164,
+    "display": "0.691",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6908926154851031,
+    "display": "0.691",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6904954072818127,
+    "display": "0.690",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6896832004089585,
+    "display": "0.690",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6884403987503891,
+    "display": "0.688",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6867477538950013,
+    "display": "0.687",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6845919879939355,
+    "display": "0.685",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6819684600394195,
+    "display": "0.682",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6788751634742801,
+    "display": "0.679",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6753158058898204,
+    "display": "0.675",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|0|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.671305064701354,
+    "display": "0.671",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6908924670940182,
+    "display": "0.691",
+    "weight": 0.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6894721675390718,
+    "display": "0.689",
+    "weight": 0.1,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6877786182108049,
+    "display": "0.688",
+    "weight": 0.2,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6858636257274273,
+    "display": "0.686",
+    "weight": 0.3,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6837738657335707,
+    "display": "0.684",
+    "weight": 0.4,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6815360724957751,
+    "display": "0.682",
+    "weight": 0.5,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6791726624583032,
+    "display": "0.679",
+    "weight": 0.6,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6766967266373489,
+    "display": "0.677",
+    "weight": 0.7,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6741179555719251,
+    "display": "0.674",
+    "weight": 0.8,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6714420074754869,
+    "display": "0.671",
+    "weight": 0.9,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|1|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6686730122033508,
+    "display": "0.669",
+    "weight": 1.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.690892467094018,
+    "display": "0.691",
+    "weight": 0.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6910046059523369,
+    "display": "0.691",
+    "weight": 0.1,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6904267427414951,
+    "display": "0.690",
+    "weight": 0.2,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6891733619176987,
+    "display": "0.689",
+    "weight": 0.3,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.687272026358079,
+    "display": "0.687",
+    "weight": 0.4,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6847430086126505,
+    "display": "0.685",
+    "weight": 0.5,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6816190298492689,
+    "display": "0.682",
+    "weight": 0.6,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6779309643306803,
+    "display": "0.678",
+    "weight": 0.7,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6737197391865285,
+    "display": "0.674",
+    "weight": 0.8,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6690397036673896,
+    "display": "0.669",
+    "weight": 0.9,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|2|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6639357054624121,
+    "display": "0.664",
+    "weight": 1.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6536497310871815,
+    "display": "0.654",
+    "weight": 0.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6533884499785823,
+    "display": "0.653",
+    "weight": 0.1,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6526453853190992,
+    "display": "0.653",
+    "weight": 0.2,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6514571882118847,
+    "display": "0.651",
+    "weight": 0.3,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6497918867279388,
+    "display": "0.650",
+    "weight": 0.4,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6476520881735734,
+    "display": "0.648",
+    "weight": 0.5,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6450728769283387,
+    "display": "0.645",
+    "weight": 0.6,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6420726853103425,
+    "display": "0.642",
+    "weight": 0.7,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6386629368273502,
+    "display": "0.639",
+    "weight": 0.8,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6348906494377173,
+    "display": "0.635",
+    "weight": 0.9,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|ASW_celltype|3|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "ASW_celltype",
+    "value": 0.6307936506485533,
+    "display": "0.631",
+    "weight": 1.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.17073170731707318,
+    "display": "0.171",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.17073170731707318,
+    "display": "0.171",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.17073170731707318,
+    "display": "0.171",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07734806629834254,
+    "display": "0.077",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07734806629834254,
+    "display": "0.077",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07865168539325842,
+    "display": "0.079",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07909604519774012,
+    "display": "0.079",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|0|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07954545454545454,
+    "display": "0.080",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1037037037037037,
+    "display": "0.104",
+    "weight": 0.1,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1037037037037037,
+    "display": "0.104",
+    "weight": 0.2,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.10218978102189781,
+    "display": "0.102",
+    "weight": 0.3,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.10071942446043165,
+    "display": "0.101",
+    "weight": 0.4,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.09655172413793103,
+    "display": "0.097",
+    "weight": 0.5,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.09655172413793103,
+    "display": "0.097",
+    "weight": 0.6,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.0958904109589041,
+    "display": "0.096",
+    "weight": 0.7,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.09395973154362416,
+    "display": "0.094",
+    "weight": 0.8,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07,
+    "display": "0.070",
+    "weight": 0.9,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|1|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.06930693069306931,
+    "display": "0.069",
+    "weight": 1.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.1,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.2,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.1728395061728395,
+    "display": "0.173",
+    "weight": 0.3,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.10526315789473684,
+    "display": "0.105",
+    "weight": 0.4,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.10526315789473684,
+    "display": "0.105",
+    "weight": 0.5,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.10526315789473684,
+    "display": "0.105",
+    "weight": 0.6,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07777777777777778,
+    "display": "0.078",
+    "weight": 0.7,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07777777777777778,
+    "display": "0.078",
+    "weight": 0.8,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.08187134502923976,
+    "display": "0.082",
+    "weight": 0.9,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|2|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.08235294117647059,
+    "display": "0.082",
+    "weight": 1.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.06862745098039216,
+    "display": "0.069",
+    "weight": 0.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.06698564593301436,
+    "display": "0.067",
+    "weight": 0.1,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.06635071090047394,
+    "display": "0.066",
+    "weight": 0.2,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.0673076923076923,
+    "display": "0.067",
+    "weight": 0.3,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.06965174129353234,
+    "display": "0.070",
+    "weight": 0.4,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.0707070707070707,
+    "display": "0.071",
+    "weight": 0.5,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.06829268292682927,
+    "display": "0.068",
+    "weight": 0.6,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.0707070707070707,
+    "display": "0.071",
+    "weight": 0.7,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.07106598984771574,
+    "display": "0.071",
+    "weight": 0.8,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.0707070707070707,
+    "display": "0.071",
+    "weight": 0.9,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_F1|3|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_F1",
+    "value": 0.06796116504854369,
+    "display": "0.068",
+    "weight": 1.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7916715424932842,
+    "display": "0.792",
+    "weight": 0.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7886931618108712,
+    "display": "0.789",
+    "weight": 0.1,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7852038351142856,
+    "display": "0.785",
+    "weight": 0.2,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.781228733617204,
+    "display": "0.781",
+    "weight": 0.3,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7767625271082055,
+    "display": "0.777",
+    "weight": 0.4,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7714812215934357,
+    "display": "0.771",
+    "weight": 0.5,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7657229575414135,
+    "display": "0.766",
+    "weight": 0.6,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7595082898396959,
+    "display": "0.760",
+    "weight": 0.7,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7528575672422353,
+    "display": "0.753",
+    "weight": 0.8,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7457910219916211,
+    "display": "0.746",
+    "weight": 0.9,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|0|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7383289773715604,
+    "display": "0.738",
+    "weight": 1.0,
+    "series": "Both L2"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7916715424932836,
+    "display": "0.792",
+    "weight": 0.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7881834966617938,
+    "display": "0.788",
+    "weight": 0.1,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7833334177881326,
+    "display": "0.783",
+    "weight": 0.2,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7780573739649903,
+    "display": "0.778",
+    "weight": 0.3,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7724193122551206,
+    "display": "0.772",
+    "weight": 0.4,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7663495200078854,
+    "display": "0.766",
+    "weight": 0.5,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7597182139875198,
+    "display": "0.760",
+    "weight": 0.6,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.752780838387832,
+    "display": "0.753",
+    "weight": 0.7,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7455590888706831,
+    "display": "0.746",
+    "weight": 0.8,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7380731696333113,
+    "display": "0.738",
+    "weight": 0.9,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|1|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.730341515767482,
+    "display": "0.730",
+    "weight": 1.0,
+    "series": "Post-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7916715424932842,
+    "display": "0.792",
+    "weight": 0.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7890024163255696,
+    "display": "0.789",
+    "weight": 0.1,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7855708398321858,
+    "display": "0.786",
+    "weight": 0.2,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7814416294652016,
+    "display": "0.781",
+    "weight": 0.3,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7766896530514139,
+    "display": "0.777",
+    "weight": 0.4,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7712162002240356,
+    "display": "0.771",
+    "weight": 0.5,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7650692540504238,
+    "display": "0.765",
+    "weight": 0.6,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7584873016690932,
+    "display": "0.758",
+    "weight": 0.7,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7515458458605526,
+    "display": "0.752",
+    "weight": 0.8,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7443168507705086,
+    "display": "0.744",
+    "weight": 0.9,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|2|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7367590496666852,
+    "display": "0.737",
+    "weight": 1.0,
+    "series": "Pre-L2 only"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|0",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7461783165081877,
+    "display": "0.746",
+    "weight": 0.0,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|0.1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7464230064896932,
+    "display": "0.746",
+    "weight": 0.1,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|0.2",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7462346253881742,
+    "display": "0.746",
+    "weight": 0.2,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|0.3",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7456178705012992,
+    "display": "0.746",
+    "weight": 0.3,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|0.4",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7445784939985263,
+    "display": "0.745",
+    "weight": 0.4,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|0.5",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7431231741861346,
+    "display": "0.743",
+    "weight": 0.5,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|0.6",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7412492051459392,
+    "display": "0.741",
+    "weight": 0.6,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|0.7",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7389656370210228,
+    "display": "0.739",
+    "weight": 0.7,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|0.8",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7362782952118047,
+    "display": "0.736",
+    "weight": 0.8,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|0.9",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7331891850736615,
+    "display": "0.733",
+    "weight": 0.9,
+    "series": "Neither"
+  },
+  {
+    "shape": "score|9|pancreas|isolated_ASW|3|1",
+    "slide": 9,
+    "dataset": "pancreas",
+    "metric": "isolated_ASW",
+    "value": 0.7296989463863249,
+    "display": "0.730",
+    "weight": 1.0,
+    "series": "Neither"
+  }
+]

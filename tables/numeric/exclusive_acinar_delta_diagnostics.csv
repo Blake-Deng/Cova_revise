@@ -1,0 +1,17 @@
+celltype,cells,batches_present,total_batches,fraction,rare_below_1pct,batch_exclusive,shared_all_batches,partially_overlapping,scib_isolated,batches,F1,best_resolution,ASW_scaled,cross_type_neighbor_fraction,method,scenario
+acinar,228,1,9,0.0165757906215921,False,True,False,False,True,"[""celseq""]",0.6062246278755075,2.0,0.6459311914248239,0.3877192982456141,cova,controlled
+delta,203,1,9,0.0147582697201017,False,True,False,False,True,"[""celseq2""]",0.8544152744630071,2.0,0.5449226654552762,0.2916256157635468,cova,controlled
+acinar,228,1,9,0.0165757906215921,False,True,False,False,True,"[""celseq""]",0.676602086438152,0.2,0.7305771500392548,0.1388888888888889,scanorama,controlled
+delta,203,1,9,0.0147582697201017,False,True,False,False,True,"[""celseq2""]",0.847682119205298,1.4,0.6434643182192822,0.0551724137931034,scanorama,controlled
+acinar,228,1,9,0.0165757906215921,False,True,False,False,True,"[""celseq""]",0.6923076923076923,1.2,0.6863038034929939,0.2466374269005848,scvi,controlled
+delta,203,1,9,0.0147582697201017,False,True,False,False,True,"[""celseq2""]",0.8571428571428571,0.8,0.667829302183429,0.051559934318555,scvi,controlled
+acinar,228,1,9,0.0165757906215921,False,True,False,False,True,"[""celseq""]",0.920892494929006,1.8,0.7412324589328696,0.0359649122807017,pca,controlled
+delta,203,1,9,0.0147582697201017,False,True,False,False,True,"[""celseq2""]",0.9411764705882352,0.8,0.6954582652575886,0.0448275862068965,pca,controlled
+acinar,228,1,9,0.0165757906215921,False,True,False,False,True,"[""celseq""]",0.568922305764411,0.4,0.6475660390974192,0.4609649122807017,harmony,controlled
+delta,203,1,9,0.0147582697201017,False,True,False,False,True,"[""celseq2""]",0.9082125603864736,1.2,0.5847329809623512,0.1400656814449918,harmony,controlled
+acinar,228,1,9,0.0165757906215921,False,True,False,False,True,"[""celseq""]",0.6270718232044199,1.8,0.7103376673605027,0.3805555555555555,mnn,controlled
+delta,203,1,9,0.0147582697201017,False,True,False,False,True,"[""celseq2""]",0.8729792147806005,0.4,0.6147310700904028,0.0622331691297208,mnn,controlled
+acinar,228,1,9,0.0165757906215921,False,True,False,False,True,"[""celseq""]",0.556930693069307,1.8,0.7057988136682113,0.4339181286549707,rpca,controlled
+delta,203,1,9,0.0147582697201017,False,True,False,False,True,"[""celseq2""]",0.8798076923076923,2.0,0.570059263192208,0.2456486042692939,rpca,controlled
+acinar,228,1,9,0.0165757906215921,False,True,False,False,True,"[""celseq""]",0.4321167883211679,2.0,0.4991736468857427,0.7840643274853801,cca,controlled
+delta,203,1,9,0.0147582697201017,False,True,False,False,True,"[""celseq2""]",0.7509727626459144,0.6,0.6176648817348603,0.1279146141215106,cca,controlled

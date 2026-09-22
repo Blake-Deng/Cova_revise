@@ -1,0 +1,27 @@
+{
+  "metric_update": {
+    "labels": 678,
+    "status": "passed"
+  },
+  "author_curves": {
+    "figures": 5,
+    "labels": 594,
+    "status": "passed"
+  },
+  "population_panels": {
+    "figures": 9,
+    "status": "passed"
+  },
+  "umap_replot": {
+    "coordinate_files": 16,
+    "point_layers": 32,
+    "status": "passed"
+  },
+  "native_decks": {
+    "main": 5,
+    "response": 5,
+    "supplementary_pages": 27,
+    "status": "passed"
+  },
+  "raw_integration_refit_performed": false
+}

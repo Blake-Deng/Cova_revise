@@ -1,0 +1,41 @@
+# Usage: Rscript minimal_workflow.R /path/to/Cova-main /path/to/example_output
+# Synthetic data check for installation and API use, not a performance benchmark.
+args <- commandArgs(trailingOnly=TRUE)
+stopifnot(length(args)==2)
+cova_root <- normalizePath(args[1]); out <- args[2]
+dir.create(out,recursive=TRUE,showWarnings=FALSE)
+source(file.path(cova_root,'cova.R'))
+stopifnot(reticulate::py_module_available('numpy'))
+set.seed(123)
+make_input <- function(id) {
+  counts <- matrix(rpois(240*80,lambda=4),240,80)
+  rownames(counts) <- paste0('gene_',seq_len(nrow(counts)))
+  colnames(counts) <- paste0(id,'_cell_',seq_len(ncol(counts)))
+  logdata <- log1p(sweep(counts,2,colSums(counts),'/')*10000)
+  scaled <- t(scale(t(logdata)))
+  pca <- prcomp(t(scaled),center=FALSE,scale.=FALSE,rank.=15)
+  list(scale.data=scaled,loadings=pca$rotation[,1:15,drop=FALSE])
+}
+input <- lapply(c('batch1','batch2'),make_input)
+fit <- .pca_fit(input,weight=.5,pc_num=10)
+stopifnot(identical(dim(fit$pca),c(160L,10L)),all(is.finite(fit$pca)))
+reference_before <- fit$pca
+query <- make_input('query')
+mapped <- .pca_pred(query$scale.data,fit,weight=.1)
+stopifnot(identical(dim(mapped),c(80L,10L)),all(is.finite(mapped)),identical(fit$pca,reference_before))
+set.seed(123)
+u <- uwot::umap(fit$pca,metric='cosine',n_neighbors=15,ret_model=TRUE,n_threads=1,n_sgd_threads=1)
+query_umap <- uwot::umap_transform(mapped,u,n_threads=1)
+stopifnot(all(is.finite(query_umap)))
+saveRDS(fit,file.path(out,'reference_fit.rds'))
+write.csv(fit$pca,file.path(out,'reference_embedding.csv'))
+write.csv(mapped,file.path(out,'query_embedding.csv'))
+write.csv(query_umap,file.path(out,'query_umap.csv'))
+pdf(file.path(out,'minimal_workflow.pdf'),width=6,height=5)
+plot(u$embedding,pch=16,cex=.5,col=base_palette[as.factor(fit$batch)],xlab='UMAP 1',ylab='UMAP 2')
+points(query_umap,pch=3,col='indianred3')
+dev.off()
+capture.output(sessionInfo(),file=file.path(out,'R_sessionInfo.txt'))
+writeLines(c('PASS: 160 reference cells x 10 dimensions; 80 query cells x 10 dimensions.',
+             'Reference matrix unchanged after prediction; finite UMAP coordinates.'),file.path(out,'validation.txt'))
+cat('MINIMAL_WORKFLOW_PASS\n')

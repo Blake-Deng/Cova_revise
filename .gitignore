@@ -1,0 +1,14 @@
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.Rhistory
+.RData
+.Rproj.user/
+.env
+.env.*
+~$*
+*.tmp
+local_runs/

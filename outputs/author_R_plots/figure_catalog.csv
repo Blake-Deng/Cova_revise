@@ -1,0 +1,6 @@
+"file","dataset","curves","metrics","weights","labels"
+"PBMC_comparison_11_weights.pdf","PBMC",1,4,11,44
+"PBMC_L2_11_weights.pdf","PBMC",4,4,11,176
+"pancreas_L2_11_weights.pdf","pancreas",4,6,11,264
+"PBMC_weight_11_weights.pdf","PBMC",1,4,11,44
+"pancreas_weight_11_weights.pdf","pancreas",1,6,11,66

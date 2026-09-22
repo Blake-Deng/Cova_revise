@@ -1,0 +1,570 @@
+[
+  {
+    "id": "S1",
+    "title": "Population size and technology-batch coverage.",
+    "headers": [
+      "Cell type",
+      "Complete\ncells",
+      "Complete\ncoverage",
+      "Controlled\ncells",
+      "Controlled\ncoverage",
+      "Controlled role"
+    ],
+    "rows": [
+      [
+        "acinar",
+        "1669",
+        "8/9",
+        "228",
+        "1/9",
+        "Batch-exclusive"
+      ],
+      [
+        "activated stellate",
+        "464",
+        "8/9",
+        "464",
+        "8/9",
+        "Retained"
+      ],
+      [
+        "alpha",
+        "5493",
+        "9/9",
+        "5493",
+        "9/9",
+        "Fully shared"
+      ],
+      [
+        "beta",
+        "4169",
+        "9/9",
+        "4169",
+        "9/9",
+        "Fully shared"
+      ],
+      [
+        "delta",
+        "1055",
+        "9/9",
+        "203",
+        "1/9",
+        "Batch-exclusive"
+      ],
+      [
+        "ductal",
+        "2142",
+        "8/9",
+        "2142",
+        "8/9",
+        "Retained"
+      ],
+      [
+        "endothelial",
+        "313",
+        "8/9",
+        "313",
+        "8/9",
+        "Retained"
+      ],
+      [
+        "epsilon",
+        "32",
+        "8/9",
+        "32",
+        "8/9",
+        "Rare (<1%)"
+      ],
+      [
+        "gamma",
+        "699",
+        "9/9",
+        "365",
+        "5/9",
+        "Partial overlap"
+      ],
+      [
+        "macrophage",
+        "79",
+        "8/9",
+        "79",
+        "8/9",
+        "Rare (<1%)"
+      ],
+      [
+        "mast",
+        "42",
+        "8/9",
+        "42",
+        "8/9",
+        "Rare (<1%)"
+      ],
+      [
+        "quiescent stellate",
+        "193",
+        "8/9",
+        "193",
+        "8/9",
+        "Retained"
+      ],
+      [
+        "schwann",
+        "25",
+        "8/9",
+        "25",
+        "8/9",
+        "Rare (<1%)"
+      ],
+      [
+        "t cell",
+        "7",
+        "4/9",
+        "7",
+        "4/9",
+        "Rare (<1%)"
+      ]
+    ],
+    "widths": [
+      1.43,
+      0.76,
+      0.82,
+      0.83,
+      0.88,
+      1.12
+    ],
+    "size": 10,
+    "note": "Complete: 16,382 cells; controlled: 13,755 cells. Acinar is retained only in celseq, delta only in celseq2, and gamma in celseq2 and inDrop1–4; all other cells are retained. Rare populations remain below 1% in both scenarios. Coverage refers to nine technology batches, not study accessions. Removal rules and prevalence are in Repository Tables D19–D20; exact batch-by-type counts are in tables/complete/population_batch_counts_full.csv and population_batch_counts_controlled.csv.",
+    "sources": [
+      "D03",
+      "D19",
+      "D20",
+      "population_composition.csv"
+    ]
+  },
+  {
+    "id": "S2",
+    "title": "Complete pancreas: per-cell-type F1.",
+    "headers": [
+      "Cell type",
+      "Cova",
+      "CCA",
+      "RPCA",
+      "Harmony",
+      "fastMNN",
+      "scVI",
+      "Scanorama",
+      "PCA"
+    ],
+    "rows": [
+      [
+        "acinar",
+        "0.9218",
+        "0.8960",
+        "0.9301",
+        "0.9217",
+        "0.9264",
+        "0.9361",
+        "0.9276",
+        "0.9302"
+      ],
+      [
+        "activated stellate",
+        "0.9622",
+        "0.9513",
+        "0.9669",
+        "0.9646",
+        "0.9401",
+        "0.9424",
+        "0.8024",
+        "0.9553"
+      ],
+      [
+        "alpha",
+        "0.9825",
+        "0.9457",
+        "0.9837",
+        "0.9816",
+        "0.9916",
+        "0.9904",
+        "0.9891",
+        "0.7257"
+      ],
+      [
+        "beta",
+        "0.9847",
+        "0.9695",
+        "0.9852",
+        "0.9854",
+        "0.9848",
+        "0.9868",
+        "0.9860",
+        "0.7449"
+      ],
+      [
+        "delta",
+        "0.9670",
+        "0.9646",
+        "0.9691",
+        "0.9649",
+        "0.9690",
+        "0.9714",
+        "0.9690",
+        "0.9507"
+      ],
+      [
+        "ductal",
+        "0.9373",
+        "0.9327",
+        "0.9422",
+        "0.9445",
+        "0.9441",
+        "0.9405",
+        "0.9473",
+        "0.9399"
+      ],
+      [
+        "endothelial",
+        "0.9873",
+        "0.9551",
+        "0.9839",
+        "0.9936",
+        "0.9968",
+        "0.9904",
+        "0.9968",
+        "0.9710"
+      ],
+      [
+        "epsilon",
+        "0.9206",
+        "0.0724",
+        "0.0644",
+        "0.0626",
+        "0.0684",
+        "0.0789",
+        "0.8852",
+        "0.0267"
+      ],
+      [
+        "gamma",
+        "0.9886",
+        "0.9725",
+        "0.9815",
+        "0.9829",
+        "0.9711",
+        "0.9643",
+        "0.9885",
+        "0.9718"
+      ],
+      [
+        "macrophage",
+        "0.6295",
+        "0.5896",
+        "0.6556",
+        "0.5962",
+        "0.7256",
+        "0.6781",
+        "0.7761",
+        "0.6449"
+      ],
+      [
+        "mast",
+        "0.3925",
+        "0.3636",
+        "0.4020",
+        "0.3684",
+        "0.4270",
+        "0.4286",
+        "0.4634",
+        "0.3942"
+      ],
+      [
+        "quiescent stellate",
+        "0.9409",
+        "0.8796",
+        "0.9185",
+        "0.8251",
+        "0.9393",
+        "0.9455",
+        "0.4313",
+        "0.8443"
+      ],
+      [
+        "schwann",
+        "0.9796",
+        "0.1701",
+        "0.1322",
+        "0.1812",
+        "0.0945",
+        "0.0938",
+        "0.0676",
+        "0.1538"
+      ],
+      [
+        "t cell",
+        "0.0782",
+        "0.0612",
+        "0.0791",
+        "0.0622",
+        "0.0933",
+        "0.0870",
+        "0.1069",
+        "0.0809"
+      ]
+    ],
+    "widths": [
+      1.43,
+      0.615,
+      0.615,
+      0.615,
+      0.615,
+      0.615,
+      0.615,
+      0.81,
+      0.615
+    ],
+    "size": 9.5,
+    "note": "Fourteen cell types; seven integration methods and PCA. All methods use the supplied 2,000 genes and 50 dimensions; Cova uses Weight = 0.1. F1 is the best cluster-match F1 across the evaluated Leiden resolutions; higher values indicate better cell-type recovery. All methods were refitted after controlled removal. Values are displayed to four decimal places. Full-precision F1, per-type ASW, cross-type-neighbor fractions and selected resolutions (224 entries) are provided in Repository Table D14 and tables/numeric/pancreas_per_celltype_all_224.csv.",
+    "sources": [
+      "D14",
+      "pancreas_per_celltype_all_224.csv"
+    ]
+  },
+  {
+    "id": "S3",
+    "title": "Controlled-overlap pancreas: per-cell-type F1.",
+    "headers": [
+      "Cell type",
+      "Cova",
+      "CCA",
+      "RPCA",
+      "Harmony",
+      "fastMNN",
+      "scVI",
+      "Scanorama",
+      "PCA"
+    ],
+    "rows": [
+      [
+        "acinar",
+        "0.6062",
+        "0.4321",
+        "0.5569",
+        "0.5689",
+        "0.6271",
+        "0.6923",
+        "0.6766",
+        "0.9209"
+      ],
+      [
+        "activated stellate",
+        "0.9673",
+        "0.9506",
+        "0.9712",
+        "0.9666",
+        "0.9442",
+        "0.9298",
+        "0.9423",
+        "0.9605"
+      ],
+      [
+        "alpha",
+        "0.9817",
+        "0.9227",
+        "0.9609",
+        "0.9665",
+        "0.9916",
+        "0.9907",
+        "0.9898",
+        "0.6879"
+      ],
+      [
+        "beta",
+        "0.9642",
+        "0.9576",
+        "0.9669",
+        "0.9836",
+        "0.9868",
+        "0.9896",
+        "0.9903",
+        "0.7336"
+      ],
+      [
+        "delta",
+        "0.8544",
+        "0.7510",
+        "0.8798",
+        "0.9082",
+        "0.8730",
+        "0.8571",
+        "0.8477",
+        "0.9412"
+      ],
+      [
+        "ductal",
+        "0.9398",
+        "0.9320",
+        "0.9404",
+        "0.9433",
+        "0.9434",
+        "0.9444",
+        "0.9470",
+        "0.9450"
+      ],
+      [
+        "endothelial",
+        "0.9889",
+        "0.9463",
+        "0.9855",
+        "0.9952",
+        "0.9952",
+        "0.9936",
+        "0.9952",
+        "0.9722"
+      ],
+      [
+        "epsilon",
+        "0.9180",
+        "0.1245",
+        "0.1336",
+        "0.1227",
+        "0.2113",
+        "0.2310",
+        "0.2101",
+        "0.0889"
+      ],
+      [
+        "gamma",
+        "0.9690",
+        "0.8523",
+        "0.9181",
+        "0.9185",
+        "0.9781",
+        "0.9614",
+        "0.9823",
+        "0.9556"
+      ],
+      [
+        "macrophage",
+        "0.6583",
+        "0.4847",
+        "0.5544",
+        "0.6270",
+        "0.7156",
+        "0.5766",
+        "0.7536",
+        "0.6500"
+      ],
+      [
+        "mast",
+        "0.4138",
+        "0.2907",
+        "0.3387",
+        "0.3907",
+        "0.4199",
+        "0.3544",
+        "0.4471",
+        "0.3941"
+      ],
+      [
+        "quiescent stellate",
+        "0.9531",
+        "0.6403",
+        "0.9340",
+        "0.8402",
+        "0.9412",
+        "0.9529",
+        "0.9301",
+        "0.8710"
+      ],
+      [
+        "schwann",
+        "0.9600",
+        "0.1289",
+        "0.1506",
+        "0.1852",
+        "0.0943",
+        "0.0916",
+        "0.0904",
+        "0.1551"
+      ],
+      [
+        "t cell",
+        "0.0833",
+        "0.0472",
+        "0.0563",
+        "0.0667",
+        "0.0959",
+        "0.0693",
+        "0.1037",
+        "0.0833"
+      ]
+    ],
+    "widths": [
+      1.43,
+      0.615,
+      0.615,
+      0.615,
+      0.615,
+      0.615,
+      0.615,
+      0.81,
+      0.615
+    ],
+    "size": 9.5,
+    "note": "Fourteen cell types; seven integration methods and PCA. All methods use the supplied 2,000 genes and 50 dimensions; Cova uses Weight = 0.1. F1 is the best cluster-match F1 across the evaluated Leiden resolutions; higher values indicate better cell-type recovery. All methods were refitted after controlled removal. Values are displayed to four decimal places. Full-precision F1, per-type ASW, cross-type-neighbor fractions and selected resolutions (224 entries) are provided in Repository Table D14 and tables/numeric/pancreas_per_celltype_all_224.csv.",
+    "sources": [
+      "D14",
+      "pancreas_per_celltype_all_224.csv"
+    ]
+  },
+  {
+    "id": "S4",
+    "title": "Summary of normalization effects across all 11 weights.",
+    "headers": [
+      "Dataset",
+      "Metric",
+      "Pre-L2 effect",
+      "Post-L2 effect"
+    ],
+    "rows": [
+      [
+        "PBMC",
+        "LISI (batch)",
+        "0.3672",
+        "0.4612"
+      ],
+      [
+        "pancreas",
+        "LISI (batch)",
+        "0.2664",
+        "0.4689"
+      ],
+      [
+        "pancreas",
+        "Isolated-label F1",
+        "0.0421",
+        "0.0206"
+      ],
+      [
+        "pancreas",
+        "Isolated-label ASW",
+        "0.0160",
+        "0.0118"
+      ]
+    ],
+    "widths": [
+      1.0,
+      2.6,
+      1.33,
+      1.33
+    ],
+    "size": 11,
+    "note": "Mean absolute effects across 11 weights; magnitude indicates impact, not improvement. This separate 30-dimensional 2 × 2 × 11 design contains 44 embeddings per dataset and 88 in total. Effects are compared within each metric because the scales differ. The full effect table is Repository Table D10; all embedding scores and contrasts are D15–D16; interactions are D21. Complete 11-weight tables for both L2 steps are D11–D12.",
+    "sources": [
+      "D10",
+      "D15",
+      "D16",
+      "D21"
+    ]
+  }
+]

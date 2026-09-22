@@ -1,0 +1,13 @@
+Loading required package: Matrix
+[1] "2026-09-15 14:27:58 CST"
+[1] "fix missing genes and combine pca loadings ..."
+[1] "fix missing genes in scale.data and get pcs ..."
+[1] "calculate target operator..."
+[1] "calculate fit operator..."
+[1] "combine pcs ..."
+[1] "2026-09-15 14:27:58 CST"
+[1] "2026-09-15 14:27:58 CST"
+[1] "2026-09-15 14:27:58 CST"
+null device 
+          1 
+MINIMAL_WORKFLOW_PASS

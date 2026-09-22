@@ -1,0 +1,102 @@
+[
+  {
+    "kind": "figure",
+    "id": "S1",
+    "title": "Pancreas comparison",
+    "source_page": 2,
+    "page": 2
+  },
+  {
+    "kind": "figure",
+    "id": "S2A",
+    "title": "PBMC L2 ablation",
+    "source_page": 3,
+    "page": 3
+  },
+  {
+    "kind": "figure",
+    "id": "S2B",
+    "title": "Pancreas L2 ablation",
+    "source_page": 4,
+    "page": 4
+  },
+  {
+    "kind": "figure",
+    "id": "S3",
+    "title": "Weight sensitivity",
+    "source_page": 5,
+    "page": 5
+  },
+  {
+    "kind": "figure",
+    "id": "S4A",
+    "title": "Complete pancreas UMAP",
+    "source_page": 6,
+    "page": 6
+  },
+  {
+    "kind": "figure",
+    "id": "S4B",
+    "title": "Controlled pancreas UMAP",
+    "source_page": 7,
+    "page": 7
+  },
+  {
+    "kind": "figure",
+    "id": "S5",
+    "title": "Rare-population F1",
+    "source_page": 12,
+    "page": 8
+  },
+  {
+    "kind": "figure",
+    "id": "S6",
+    "title": "Exclusive-population diagnostics",
+    "source_page": 14,
+    "page": 9
+  },
+  {
+    "kind": "table",
+    "id": "S1",
+    "title": "Population size and technology-batch coverage.",
+    "sources": [
+      "D03",
+      "D19",
+      "D20",
+      "population_composition.csv"
+    ],
+    "page": 10
+  },
+  {
+    "kind": "table",
+    "id": "S2",
+    "title": "Complete pancreas: per-cell-type F1.",
+    "sources": [
+      "D14",
+      "pancreas_per_celltype_all_224.csv"
+    ],
+    "page": 11
+  },
+  {
+    "kind": "table",
+    "id": "S3",
+    "title": "Controlled-overlap pancreas: per-cell-type F1.",
+    "sources": [
+      "D14",
+      "pancreas_per_celltype_all_224.csv"
+    ],
+    "page": 12
+  },
+  {
+    "kind": "table",
+    "id": "S4",
+    "title": "Summary of normalization effects across all 11 weights.",
+    "sources": [
+      "D10",
+      "D15",
+      "D16",
+      "D21"
+    ],
+    "page": 13
+  }
+]

@@ -1,0 +1,10 @@
+R version and package versions used for revision verification (2026-09-13)
+R version 4.2.0 (2022-04-22)
+irlba 2.3.7
+Matrix 1.6.4
+FNN 1.1.4.1
+matrixStats 1.1.0
+reticulate 1.46.0
+Seurat 5.2.1
+uwot 0.2.3
+dplyr 1.2.0

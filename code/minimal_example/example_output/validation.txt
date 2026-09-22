@@ -1,0 +1,2 @@
+PASS: 160 reference cells x 10 dimensions; 80 query cells x 10 dimensions.
+Reference matrix unchanged after prediction; finite UMAP coordinates.

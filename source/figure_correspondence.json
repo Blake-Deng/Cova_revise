@@ -1,0 +1,156 @@
+[
+  {
+    "old_supp": "S1",
+    "new_supp": null,
+    "main": "Figure 2",
+    "response": "R1",
+    "source_slide": 2,
+    "label": "PBMC comparison",
+    "previous_compact_id": null,
+    "destination_kind": "main",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S2",
+    "new_supp": "S1",
+    "main": null,
+    "response": "R2",
+    "source_slide": 3,
+    "label": "Pancreas overview; moved from main Figure 3",
+    "previous_compact_id": "S1",
+    "destination_kind": "figure",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S3",
+    "new_supp": "S2A",
+    "main": null,
+    "response": "R3",
+    "source_slide": 4,
+    "label": "L2 ablation: PBMC",
+    "previous_compact_id": "S2A",
+    "destination_kind": "figure",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S4",
+    "new_supp": "S2B",
+    "main": null,
+    "response": "R4",
+    "source_slide": 5,
+    "label": "L2 ablation: pancreas",
+    "previous_compact_id": "S2B",
+    "destination_kind": "figure",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S5",
+    "new_supp": "S3",
+    "main": null,
+    "response": "R5",
+    "source_slide": 6,
+    "label": "Weight sensitivity",
+    "previous_compact_id": "S3",
+    "destination_kind": "figure",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S6",
+    "new_supp": "S4A",
+    "main": null,
+    "response": null,
+    "source_slide": 7,
+    "label": "Complete pancreas UMAP",
+    "previous_compact_id": "S4A",
+    "destination_kind": "figure",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S7",
+    "new_supp": "S4B",
+    "main": null,
+    "response": null,
+    "source_slide": 8,
+    "label": "Controlled pancreas UMAP",
+    "previous_compact_id": "S4B",
+    "destination_kind": "figure",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S8",
+    "new_supp": "S2",
+    "main": null,
+    "response": null,
+    "source_slide": 9,
+    "label": "Complete per-type F1",
+    "previous_compact_id": "S5A",
+    "destination_kind": "table",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S10",
+    "new_supp": "S3",
+    "main": null,
+    "response": null,
+    "source_slide": 11,
+    "label": "Controlled per-type F1",
+    "previous_compact_id": "S5B",
+    "destination_kind": "table",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S9",
+    "new_supp": null,
+    "main": null,
+    "response": null,
+    "source_slide": 10,
+    "label": "Complete per-type ASW",
+    "previous_compact_id": "S6A",
+    "destination_kind": "repository table D14",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S11",
+    "new_supp": null,
+    "main": null,
+    "response": null,
+    "source_slide": 12,
+    "label": "Controlled per-type ASW",
+    "previous_compact_id": "S6B",
+    "destination_kind": "repository table D14",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S12",
+    "new_supp": "S5",
+    "main": null,
+    "response": null,
+    "source_slide": 13,
+    "label": "Rare-population F1",
+    "previous_compact_id": "S7",
+    "destination_kind": "figure",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S13",
+    "new_supp": "S1",
+    "main": null,
+    "response": null,
+    "source_slide": 14,
+    "label": "Population coverage",
+    "previous_compact_id": "S8",
+    "destination_kind": "table",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  },
+  {
+    "old_supp": "S14",
+    "new_supp": "S6",
+    "main": null,
+    "response": null,
+    "source_slide": 15,
+    "label": "Exclusive-population diagnostics",
+    "previous_compact_id": "S9",
+    "destination_kind": "figure",
+    "source_note": "Historical indexed master slide; current deck assembled from source/compact_13items.pptx."
+  }
+]

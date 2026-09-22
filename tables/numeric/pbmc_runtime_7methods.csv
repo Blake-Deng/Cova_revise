@@ -1,0 +1,8 @@
+method,seconds,measurement_session,cells,genes,dimensions,notes
+Cova,2,original,10434,2000,30,Original manuscript measurement
+Scanorama,15.8132197103,revision,10434,2000,30,Revision run; Scanorama 1.7.4; log-normalized input
+Harmony,36,original,10434,2000,30,Original manuscript measurement
+fastMNN,75,original,10434,2000,30,Original manuscript measurement
+RPCA,195,original,10434,2000,30,Original manuscript measurement
+CCA,474,original,10434,2000,30,Original manuscript measurement
+scVI,563.334911789,revision,10434,2000,30,Revision run; scVI 1.2.0; raw counts; 200 CPU epochs; four threads

@@ -1,0 +1,7 @@
+"template","source","first_line","last_line","expression"
+"PBMC_weight_curve","code/author_original/step03_pbmcsca_coval.R",143,143,"plot(c(1:11), evaluate_all_list$coval$asw_batch, ylim = c(0.44,      0.48), type = ""b"", lwd = 2, cex = 2, pch = 16, col = ""indianred3"")"
+"HCL_weight_curve","code/author_original/step05_hcl_liverAndBrain_coval.R",143,143,"plot(c(1:11), evaluate_all_list$coval$asw_batch, ylim = c(0.43,      0.51), type = ""b"", lwd = 2, cex = 2, pch = 16, col = ""indianred3"")"
+"baseline","code/author_original/step03_pbmcsca_coval.R",144,144,"abline(h = evaluate_all_list$cca$asw_batch, lwd = 1)"
+"UMAP","code/author_original/step03_pbmcsca_coval.R",199,199,"plot(rand_umap, col = BATCH_COL[this_index], cex = 0.5, pch = 16,      main = this_weight)"
+"query_barplot","code/author_original/step11_ai_hcl_query.R",68,68,"barplot(used_clst, col = COL)"
+"categorical_palette","code/author_original/cova.R",9,17,"base_palette <- c(""#4C78B8"", ""#E15759"", ""#72B27F"", ""#F59A63"",      ""#8A72AC"", ""#EDC948"", ""#5DA9CA"", ""#FF9DA9"", ""#6AC1B8"", ""#D67192"",      ""#93C2DB"", ""#A16F69"", ""#82A04D"", ""#EAB57E"", ""#B478D1"", ""#529E73"",      ""#D97E5F"", ""#6F86B8"", ""#E2A2E3"", ""#86C5A8"", ""#B26060"", ""#A8A833"",      ""#749474"", ""#E088A8"", ""#638CB8"", ""#CAA272"", ""#64B492"", ""#B582B0"",      ""#88A666"", ""#D19069"", ""#7399B8"", ""#E4788E"", ""#99C282"", ""#C282D9"",      ""#69A8A8"")"

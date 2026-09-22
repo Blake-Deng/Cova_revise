@@ -1,0 +1,15 @@
+Cell type,Complete fraction,Controlled fraction,Rare <1%,Isolated complete,Isolated controlled
+acinar,0.101880,0.016576,False,False,True
+activated_stellate,0.028324,0.033733,False,False,False
+alpha,0.335307,0.399346,False,False,False
+beta,0.254487,0.303090,False,False,False
+delta,0.064400,0.014758,False,False,True
+ductal,0.130753,0.155725,False,False,False
+endothelial,0.019106,0.022755,False,False,False
+epsilon,0.001953,0.002326,True,False,False
+gamma,0.042669,0.026536,False,False,False
+macrophage,0.004822,0.005743,True,False,False
+mast,0.002564,0.003053,True,False,False
+quiescent_stellate,0.011781,0.014031,False,False,False
+schwann,0.001526,0.001818,True,False,False
+t_cell,0.000427,0.000509,True,True,False

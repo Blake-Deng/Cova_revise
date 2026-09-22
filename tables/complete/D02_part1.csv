@@ -1,0 +1,9 @@
+Condition,PBMC,Pancreas: complete,Pancreas: controlled
+Cells,"10,434","16,382","13,755"
+Technology batches,9,9,9
+Cell types,Original PBMC labels,14,14
+Supplied genes,"2,000","2,000","Same 2,000"
+Evaluated dimensions,30,50,50
+Pipelines,7 integration methods,7 methods + PCA,7 methods + PCA
+Cova weight,0.5,0.1,0.1
+Fitting,Existing baselines; added methods fitted,All methods fitted,All methods refitted

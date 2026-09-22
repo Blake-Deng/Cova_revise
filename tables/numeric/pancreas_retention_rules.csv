@@ -1,0 +1,4 @@
+scenario,celltype,retained_tech_batches,full_cells,retained_cells,removed_cells,full_batches,retained_batches,resulting_overlap,rule_note
+controlled,acinar,celseq,1669,228,1441,8,1,batch-exclusive,Cell selection precedes method fitting; all other cell types unchanged; no duplicated cells
+controlled,delta,celseq2,1055,203,852,9,1,batch-exclusive,Cell selection precedes method fitting; all other cell types unchanged; no duplicated cells
+controlled,gamma,celseq2; inDrop1; inDrop2; inDrop3; inDrop4,699,365,334,9,5,partially overlapping,Cell selection precedes method fitting; all other cell types unchanged; no duplicated cells

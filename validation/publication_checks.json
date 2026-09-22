@@ -1,0 +1,117 @@
+{
+  "date": "2026-09-22",
+  "status": "passed",
+  "scope": "Package integrity and figure reproduction from supplied outputs; no integration refit or new runtime benchmark.",
+  "repository_tables": 22,
+  "workbook_sheets": [
+    "D01_1",
+    "D02_1",
+    "D03_1",
+    "D03_2",
+    "D04_1",
+    "D05_1",
+    "D06_1",
+    "D07_1",
+    "D08_1",
+    "D09_1",
+    "D10_1",
+    "D11_1",
+    "D12_1",
+    "D13_1",
+    "D14_1",
+    "D15_1",
+    "D16_1",
+    "D17_1",
+    "D18_1",
+    "D19_1",
+    "D20_1",
+    "D20_2",
+    "D21_1",
+    "D22_1"
+  ],
+  "numeric_csv_row_counts": {
+    "pbmc_7_methods.csv": 7,
+    "pbmc_runtime_7methods.csv": 7,
+    "pancreas_count_layer_audit.csv": 9,
+    "metric_legend.csv": 6,
+    "pancreas_controlled_8_methods.csv": 8,
+    "l2_all_88_embeddings.csv": 88,
+    "l2_both_steps_11_weight_sensitivity.csv": 22,
+    "pancreas_per_celltype_all_224.csv": 224,
+    "l2_effects_11_weights_recomputed.csv": 10,
+    "l2_signed_contrasts_110.csv": 110,
+    "exclusive_acinar_delta_diagnostics.csv": 16,
+    "rare_celltype_f1_all_methods_full.csv": 5,
+    "pancreas_full_8_methods.csv": 8,
+    "pancreas_retention_rules.csv": 3,
+    "benchmark_protocols.csv": 23,
+    "population_composition.csv": 14
+  },
+  "byte_identical_source_files": {
+    "tables": 66,
+    "source": 34,
+    "outputs": 84,
+    "code/author_original": 12,
+    "code/minimal_example": 14
+  },
+  "metadata_coordinate_alignment": {
+    "full": {
+      "cells": 16382,
+      "aligned_coordinate_files": 8
+    },
+    "controlled": {
+      "cells": 13755,
+      "aligned_coordinate_files": 8
+    }
+  },
+  "markdown_links": "all local targets exist",
+  "python_syntax": "passed",
+  "reproduction_commands": [
+    {
+      "command": "python code/plotting/update_pbmc_runtime.py",
+      "exit_code": 0,
+      "seconds": 0.6
+    },
+    {
+      "command": "python code/plotting/update_metric_panels.py",
+      "exit_code": 0,
+      "seconds": 8.2
+    },
+    {
+      "command": "python code/assembly/rebuild_figure_decks.py",
+      "exit_code": 0,
+      "seconds": 0.9
+    },
+    {
+      "command": "Rscript code/plotting/replot_author_curves.R .",
+      "exit_code": 0,
+      "seconds": 5.8
+    },
+    {
+      "command": "Rscript code/plotting/replot_population_panels.R .",
+      "exit_code": 0,
+      "seconds": 8.8
+    },
+    {
+      "command": "Rscript code/plotting/replot_umap_assets.R .",
+      "exit_code": 0,
+      "seconds": 4.3
+    }
+  ],
+  "rebuilt_deck_pages": {
+    "Main_figures_editable.pptx": 5,
+    "Supplementary_editable.pptx": 13,
+    "Response_figures_editable.pptx": 5,
+    "Additional_data_tables_editable.pptx": 3
+  },
+  "execution_environment": {
+    "python": "3.12.14",
+    "R": "4.5.2",
+    "python_pptx": "1.0.2"
+  },
+  "not_rerun": [
+    "Full benchmark integration and metric computation",
+    "Synthetic minimal example (missing irlba, reticulate and uwot on publication workstation)",
+    "Figure deck PDF export (supplied PDFs preserved)"
+  ]
+}

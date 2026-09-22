@@ -1,0 +1,7 @@
+Python environment used for revision verification (2026-09-13)
+Python 3.11.11 (GCC 4.8.5)
+numpy 1.26.4
+scanpy 1.11.5
+scib 1.1.7
+scanorama 1.7.4
+scvi: unavailable in this environment; scVI outputs were generated in the archived reviewer_1a_state_of_art environment and are retained as result provenance.

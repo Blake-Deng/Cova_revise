@@ -1,0 +1,7 @@
+field,display_name,preferred,definition
+iLISI,LISI (batch),higher,Arithmetic mean of batch LISI; perplexity=30; nn_eps=0; no scIB normalization
+cLISI,LISI (cell type),lower,Arithmetic mean of cell-type LISI; perplexity=30; nn_eps=0; no scIB normalization
+ASW_batch,ASW (batch),lower,Global batch silhouette; Euclidean Rfast distances; (mean silhouette + 1)/2
+ASW_celltype,ASW (cell type),higher,Global cell-type silhouette; Euclidean Rfast distances; (mean silhouette + 1)/2
+isolated_F1,Isolated-label F1,higher,Existing scIB isolated-label F1; independent population-specific evaluation retained
+isolated_ASW,Isolated-label ASW,higher,Existing scIB isolated-label ASW; independent population-specific evaluation retained

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "S1",
+    "file": "figures/revision/R1_PBMC_uploaded.png",
+    "caption": "Seven-method PBMC comparison. (A) LISI (batch), LISI (cell type), ASW (batch) and ASW (cell type); the red Cova curve evaluates correction strength; Table S1 reports w = 0.5. (B) UMAPs colored by batch and cell type. (C) Original PBMC runtime benchmark, not a new matched timing comparison including scVI and Scanorama. Numerical scores are given in Table S1."
+  },
+  {
+    "id": "S2",
+    "file": "figures/revision/R2_pancreas_uploaded.png",
+    "caption": "Matched pancreas comparisons. (A) Six metrics on complete data. (B) The same metrics after controlled removal; all pipelines were refitted with the same supplied genes and 50 dimensions. (C) Batch- and type-colored UMAPs for Cova on complete data, scVI on complete data, and Cova on controlled data. (D) F1, scaled silhouette and cross-type-neighbor fractions for exclusive acinar and delta. Shared-population mixing is reported in Supplementary Table S6. Full results are in Supplementary Tables S2–S9."
+  },
+  {
+    "id": "S3",
+    "file": "figures/revision/R3_L2_PBMC.png",
+    "caption": "PBMC L2 ablation. (A–D) LISI (batch), LISI (cell type), ASW (batch) and ASW (cell type) for the four normalization configurations. Each curve contains all 11 measured settings (w = 0.0–1.0, step 0.1), giving 44 embeddings. Red denotes both L2 steps; straight segments connect measurements. At each weight, the four label rows follow the legend order: both steps, post-L2 only, pre-L2 only, neither. Axis ranges are metric-specific. Full values are in the Supplementary Table S15."
+  },
+  {
+    "id": "S4",
+    "file": "figures/revision/R4_L2_pancreas.png",
+    "caption": "Pancreas L2 ablation. (A–F) LISI (batch), LISI (cell type), ASW (batch), ASW (cell type), isolated-label F1 and ASW for the four configurations at all 11 weights. The 44 embeddings use complete pancreas data and 30 dimensions; isolated-label scores concern seven T cells, not the controlled acinar/delta subset. Red denotes both L2 steps; straight segments connect measurements. At each weight, the four label rows follow the legend order: both steps, post-L2 only, pre-L2 only, neither."
+  },
+  {
+    "id": "S5",
+    "file": "figures/revision/R5_weight_sensitivity.png",
+    "caption": "Weight sensitivity with both L2 steps enabled. (A–D) PBMC LISI (batch), LISI (cell type), ASW (batch) and ASW (cell type). (E–J) The same four scores in pancreas, followed by isolated-label F1 and ASW. (K–L) Mean absolute pre-L2 and post-L2 effects across all 11 weights for PBMC and pancreas; compare effects within each metric, because their scales differ. Each curve contains all 11 measured weights in the within-Cova protocol. Full values are in Supplementary Tables S10–S12. At w = 0, the shared rotation and L2 normalization still apply; this endpoint is not raw PCA."
+  },
+  {
+    "id": "S6",
+    "file": "figures/Supplementary_Figure_S6.png",
+    "caption": "Complete pancreas UMAP matrix. Paired panels show Cova, CCA, RPCA, Harmony, fastMNN, scVI, Scanorama and PCA. Within each method, the left and right panels are colored by technology batch and cell type, respectively. All methods use the same supplied 2,000 genes and 50 dimensions; Cova uses Weight = 0.1. The legend identifies nine batches and 14 cell types. These UMAPs are visualizations of the complete 16,382-cell benchmark (Tables S4 and S17)."
+  },
+  {
+    "id": "S7",
+    "file": "figures/Supplementary_Figure_S7.png",
+    "caption": "Controlled pancreas UMAP matrix. The same eight methods are displayed by technology batch (left) and cell type (right) after removal and refitting on 13,755 cells. Acinar and delta each remain in one technology batch, gamma in five, and alpha/beta in nine. Inputs and plotting parameters match Figure S6; numerical results are in Tables S5–S6 and S9."
+  },
+  {
+    "id": "S8",
+    "file": "figures/Supplementary_Figure_S8.png",
+    "caption": "Complete pancreas per-type F1. The matrix reports 14 cell types in rows and seven integration methods plus PCA in columns. Each score is the best Leiden cluster-to-label F1 across ten resolutions, not annotation accuracy. Counts accompany each cell type; batch coverage is recorded in Table S3. The complete 112 method-by-type entries are included in Table S14."
+  },
+  {
+    "id": "S9",
+    "file": "figures/Supplementary_Figure_S9.png",
+    "caption": "Complete pancreas per-type ASW. The matrix reports mean scaled silhouette values for each of 14 cell types (rows) across seven integration methods and PCA (columns). Scores use Euclidean distances, scaled as (silhouette + 1)/2; higher values indicate better cell type separation. Table S14 gives all values."
+  },
+  {
+    "id": "S10",
+    "file": "figures/Supplementary_Figure_S10.png",
+    "caption": "Controlled pancreas per-type F1. The matrix uses the same cluster-matching definition as Figure S8 for all 14 retained cell types (rows) and eight methods (columns) after removal and refitting. Rows include controlled population counts; batch coverage is recorded in Table S3. In particular, acinar and delta are batch-exclusive. Values form the controlled 112-entry subset of Table S14."
+  },
+  {
+    "id": "S11",
+    "file": "figures/Supplementary_Figure_S11.png",
+    "caption": "Controlled pancreas per-type ASW. The matrix reports scaled silhouette values for the 14 retained cell types (rows) and eight methods (columns) after removal and refitting. Higher values indicate stronger separation. Scores complement F1 in Figure S10 and cross-type-neighbor fractions in Figure S14; all values are in Table S14."
+  },
+  {
+    "id": "S12",
+    "file": "figures/Supplementary_Figure_S12.png",
+    "caption": "Rare-population F1 in complete and controlled pancreas data. Panels show epsilon, macrophage, mast, Schwann and T cells, each below 1% prevalence, across the seven methods and PCA. Their cell counts and batch coverage are unchanged by the controlled removal. Cova has the highest complete-data F1 for epsilon and Schwann cells; other types favor other methods. Tables S7–S8 give full values."
+  },
+  {
+    "id": "S13",
+    "file": "figures/Supplementary_Figure_S13.png",
+    "caption": "Population coverage before and after controlled removal. The upper and lower matrices report cell counts by cell type and technology batch in complete and controlled data, respectively. The retained design gives acinar and delta coverage of 1/9, gamma 5/9, and alpha/beta 9/9; rare populations are retained. Technology batches are distinct from study accessions. Tables S3, S19 and S20 define the design and prevalence."
+  },
+  {
+    "id": "S14",
+    "file": "figures/Supplementary_Figure_S14.png",
+    "caption": "Exclusive-population diagnostics in controlled pancreas data. Panels compare acinar and delta using cluster-matching F1, scaled per-type ASW and the fraction of 30 nearest Euclidean neighbors with a different cell type. Higher F1/ASW and lower cross-type-neighbor fractions favor separation. Cova improves shared-population LISI (batch) from 1.1626 (PCA) to 2.0073, but gives lower acinar/delta F1 and higher cross-type-neighbor fractions (Tables S6 and S9)."
+  }
+]

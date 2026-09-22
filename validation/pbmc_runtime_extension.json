@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "hardware": "Intel(R) Xeon(R) CPU E5-2697 v2 @ 2.70GHz",
+  "cells": 10434,
+  "genes": 2000,
+  "dimensions": 30,
+  "runtime_seconds": {
+    "Cova": 2.0,
+    "Scanorama": 15.813219710253179,
+    "Harmony": 36.0,
+    "fastMNN": 75.0,
+    "RPCA": 195.0,
+    "CCA": 474.0,
+    "scVI": 563.3349117892794
+  },
+  "measurement_session": {
+    "Cova": "original",
+    "Scanorama": "revision",
+    "Harmony": "original",
+    "fastMNN": "original",
+    "RPCA": "original",
+    "CCA": "original",
+    "scVI": "revision"
+  },
+  "qualification": "Original and revision measurements were collected in separate sessions on the same server; combined comparisons are descriptive.",
+  "source_files": {
+    "Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/results/scvi_runtime.json": {
+      "sha256": "80fe0d636520a6a363f96ab75c014f9be06eaf102fc579e69d4c845794f83de2"
+    },
+    "Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/results/scanorama_runtime.json": {
+      "sha256": "bd589d8d75694b27383bb21e7d6b9d0f334b735483d71c7ef2437f18dd383a06"
+    },
+    "Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/results/protocol.json": {
+      "sha256": "ff023284338877f7e34cdb3363bb47d0bd913d072128f93594f0c3df9088d9c7"
+    }
+  },
+  "python_runtime": "3.11.11"
+}

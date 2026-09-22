@@ -1,0 +1,8 @@
+method,cells,dimensions,iLISI,cLISI,ASW_batch,ASW_celltype,evaluation_protocol
+cova,10434,30,3.038505698671205,1.200157120644243,0.4777990930787875,0.6189529999412614,Original manuscript: lisi 1.0 mean; SeuratIntegrate ScoreASW/Rfast Euclidean
+cca,10434,30,3.4001650126943654,1.223733385919573,0.44838658906171647,0.6375082319819491,Original manuscript: lisi 1.0 mean; SeuratIntegrate ScoreASW/Rfast Euclidean
+rpca,10434,30,3.341614226941553,1.2011857070354215,0.4430295778168258,0.6345839491234089,Original manuscript: lisi 1.0 mean; SeuratIntegrate ScoreASW/Rfast Euclidean
+harmony,10434,30,2.774970355348241,1.183439493916476,0.46500904493823775,0.625741996765117,Original manuscript: lisi 1.0 mean; SeuratIntegrate ScoreASW/Rfast Euclidean
+mnn,10434,30,2.3172731415164285,1.1521227256907594,0.45819472826260965,0.6390648025197473,Original manuscript: lisi 1.0 mean; SeuratIntegrate ScoreASW/Rfast Euclidean
+scvi,10434,30,2.3499240199364557,1.1848968978234555,0.4754298355692314,0.5717371874124072,Original manuscript: lisi 1.0 mean; SeuratIntegrate ScoreASW/Rfast Euclidean
+scanorama,10434,30,2.3019470850528583,1.1759895499705677,0.455083543844559,0.606325777575214,Original manuscript: lisi 1.0 mean; SeuratIntegrate ScoreASW/Rfast Euclidean

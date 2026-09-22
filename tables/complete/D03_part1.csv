@@ -1,0 +1,6 @@
+Population,Controlled coverage,Role
+Acinar,1/9,Batch-exclusive
+Delta,1/9,Batch-exclusive
+Gamma,5/9,Partially overlapping
+Alpha / Beta,9/9,Fully shared
+Five rare types,Unchanged; each <1%,Rare populations

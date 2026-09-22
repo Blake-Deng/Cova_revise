@@ -1,0 +1,207 @@
+[
+  {
+    "id": "D01",
+    "original_table": "S1",
+    "title": "PBMC comparison using 30 evaluated dimensions.",
+    "csv_files": [
+      "tables/complete/D01_part1.csv"
+    ],
+    "readable_table": "tables/complete/D01.md"
+  },
+  {
+    "id": "D02",
+    "original_table": "S2",
+    "title": "Conditions of the additional comparisons.",
+    "csv_files": [
+      "tables/complete/D02_part1.csv"
+    ],
+    "readable_table": "tables/complete/D02.md"
+  },
+  {
+    "id": "D03",
+    "original_table": "S3",
+    "title": "Controlled population design and complete composition.",
+    "csv_files": [
+      "tables/complete/D03_part1.csv",
+      "tables/complete/D03_part2.csv"
+    ],
+    "readable_table": "tables/complete/D03.md",
+    "additional_csv_files": [
+      "tables/complete/population_batch_counts_full.csv",
+      "tables/complete/population_batch_counts_controlled.csv"
+    ]
+  },
+  {
+    "id": "D04",
+    "original_table": "S4",
+    "title": "Pancreas aggregate scores. Complete data; isolated subset: seven T cells.",
+    "csv_files": [
+      "tables/complete/D04_part1.csv"
+    ],
+    "readable_table": "tables/complete/D04.md"
+  },
+  {
+    "id": "D05",
+    "original_table": "S5",
+    "title": "Pancreas aggregate scores. Controlled data; isolated subset: acinar and delta.",
+    "csv_files": [
+      "tables/complete/D05_part1.csv"
+    ],
+    "readable_table": "tables/complete/D05.md"
+  },
+  {
+    "id": "D06",
+    "original_table": "S6",
+    "title": "Mixing evaluated only within types present in every batch.",
+    "csv_files": [
+      "tables/complete/D06_part1.csv"
+    ],
+    "readable_table": "tables/complete/D06.md"
+  },
+  {
+    "id": "D07",
+    "original_table": "S7",
+    "title": "F1 for all five rare types: complete data.",
+    "csv_files": [
+      "tables/complete/D07_part1.csv"
+    ],
+    "readable_table": "tables/complete/D07.md"
+  },
+  {
+    "id": "D08",
+    "original_table": "S8",
+    "title": "F1 for all five rare types: controlled data.",
+    "csv_files": [
+      "tables/complete/D08_part1.csv"
+    ],
+    "readable_table": "tables/complete/D08.md"
+  },
+  {
+    "id": "D09",
+    "original_table": "S9",
+    "title": "Exclusive-population preservation after controlled removal.",
+    "csv_files": [
+      "tables/complete/D09_part1.csv"
+    ],
+    "readable_table": "tables/complete/D09.md"
+  },
+  {
+    "id": "D10",
+    "original_table": "S10",
+    "title": "Effects of normalization across the complete 11-weight grid.",
+    "csv_files": [
+      "tables/complete/D10_part1.csv"
+    ],
+    "readable_table": "tables/complete/D10.md"
+  },
+  {
+    "id": "D11",
+    "original_table": "S11",
+    "title": "Both-L2 sensitivity: PBMC.",
+    "csv_files": [
+      "tables/complete/D11_part1.csv"
+    ],
+    "readable_table": "tables/complete/D11.md"
+  },
+  {
+    "id": "D12",
+    "original_table": "S12",
+    "title": "Both-L2 sensitivity: pancreas.",
+    "csv_files": [
+      "tables/complete/D12_part1.csv"
+    ],
+    "readable_table": "tables/complete/D12.md"
+  },
+  {
+    "id": "D13",
+    "original_table": "S13",
+    "title": "Checks from the packaged minimal workflow.",
+    "csv_files": [
+      "tables/complete/D13_part1.csv"
+    ],
+    "readable_table": "tables/complete/D13.md"
+  },
+  {
+    "id": "D14",
+    "original_table": "S14",
+    "title": "All 224 population-specific results.",
+    "csv_files": [
+      "tables/complete/D14_part1.csv"
+    ],
+    "readable_table": "tables/complete/D14.md",
+    "supplementary_summary": "Tables S2\u2013S3 retain all 224 F1 values; per-type ASW, cross-type-neighbor fractions and resolutions remain here."
+  },
+  {
+    "id": "D15",
+    "original_table": "S15",
+    "title": "Complete 88-embedding L2 factorial grid.",
+    "csv_files": [
+      "tables/complete/D15_part1.csv"
+    ],
+    "readable_table": "tables/complete/D15.md"
+  },
+  {
+    "id": "D16",
+    "original_table": "S16",
+    "title": "All 110 per-weight factorial contrasts.",
+    "csv_files": [
+      "tables/complete/D16_part1.csv"
+    ],
+    "readable_table": "tables/complete/D16.md"
+  },
+  {
+    "id": "D17",
+    "original_table": "S17",
+    "title": "Benchmark protocol inventory (23 method/scenario entries).",
+    "csv_files": [
+      "tables/complete/D17_part1.csv"
+    ],
+    "readable_table": "tables/complete/D17.md"
+  },
+  {
+    "id": "D18",
+    "original_table": "S18",
+    "title": "Fractional-count audit of the supplied pancreas layer.",
+    "csv_files": [
+      "tables/complete/D18_part1.csv"
+    ],
+    "readable_table": "tables/complete/D18.md"
+  },
+  {
+    "id": "D19",
+    "original_table": "S19",
+    "title": "Controlled-removal rules.",
+    "csv_files": [
+      "tables/complete/D19_part1.csv"
+    ],
+    "readable_table": "tables/complete/D19.md"
+  },
+  {
+    "id": "D20",
+    "original_table": "S20",
+    "title": "Prevalence, batch membership and isolated-label status.",
+    "csv_files": [
+      "tables/complete/D20_part1.csv",
+      "tables/complete/D20_part2.csv"
+    ],
+    "readable_table": "tables/complete/D20.md"
+  },
+  {
+    "id": "D21",
+    "original_table": "S21",
+    "title": "Interaction summaries across the full 11-weight grid.",
+    "csv_files": [
+      "tables/complete/D21_part1.csv"
+    ],
+    "readable_table": "tables/complete/D21.md"
+  },
+  {
+    "id": "D22",
+    "original_table": "S22",
+    "title": "Metric definitions and preferred directions.",
+    "csv_files": [
+      "tables/complete/D22_part1.csv"
+    ],
+    "readable_table": "tables/complete/D22.md"
+  }
+]

@@ -1,0 +1,11 @@
+Dataset,Metric,Weights,Mean interaction,Mean |interaction|
+PBMC,LISI (batch),11,-0.25474,0.25474
+PBMC,LISI (cell type),11,0.01145,0.01150
+PBMC,ASW (batch),11,-0.00870,0.00991
+PBMC,ASW (cell type),11,-0.00513,0.00516
+pancreas,LISI (batch),11,-0.07939,0.15161
+pancreas,LISI (cell type),11,0.00210,0.00329
+pancreas,ASW (batch),11,-0.03737,0.03737
+pancreas,ASW (cell type),11,-0.03272,0.03272
+pancreas,Isolated F1,11,-0.02284,0.03630
+pancreas,Isolated ASW,11,-0.02268,0.02285
