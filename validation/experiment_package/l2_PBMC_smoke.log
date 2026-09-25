@@ -1,0 +1,12 @@
+Loading required package: Matrix
+2026-09-25 16:12:08 READ_INPUT PBMC 
+2026-09-25 16:12:09 START PBMC_pre1_post1_w05 
+[1] "2026-09-25 16:12:09 CST"
+[1] "fix missing genes and combine pca loadings ..."
+[1] "fix missing genes in scale.data and get pcs ..."
+[1] "calculate target operator..."
+[1] "calculate fit operator..."
+[1] "combine pcs ..."
+[1] "2026-09-25 16:12:11 CST"
+SMOKE_COMPARISON PBMC max_abs_error 1.371125e-14 relative_error 3.474524e-15 
+2026-09-25 16:12:12 DONE PBMC_pre1_post1_w05 

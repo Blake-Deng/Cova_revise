@@ -1,0 +1,23 @@
+invisible(NULL)
+reticulate::use_python(Sys.getenv("RETICULATE_PYTHON"), required = TRUE)
+library(Seurat)
+library(SeuratData)
+library(SeuratWrappers)
+library(Azimuth)
+library(ggplot2)
+library(patchwork)
+options(future.globals.maxSize = 1e+09)
+obj <- {
+    data("pbmcsca", package = "pbmcsca.SeuratData")
+    SeuratObject::UpdateSeuratObject(pbmcsca)
+}
+obj <- subset(obj, nFeature_RNA > 1000)
+obj <- run_azimuth_cached(obj, reference = "/home/toolkit/local_r453/lib64/R/library/pbmcref.SeuratData/azimuth")
+obj[["RNA"]] <- split(obj[["RNA"]], f = obj$Method)
+obj <- NormalizeData(obj)
+obj <- FindVariableFeatures(obj)
+obj <- ScaleData(obj)
+obj <- RunPCA(obj)
+obj <- RunUMAP(obj, dims = 1:30, reduction = "pca", reduction.name = "umap.unintegrated", 
+    verbose = TRUE)
+saveRDS(obj, "rds/step01_obj.rds")

@@ -1,0 +1,65 @@
+2026-09-25T16:07:13 START {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} cells=1913 dimensions=50
+2026-09-25T16:07:13 METRIC {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} iLISI
+2026-09-25 16:07:36.923472: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-09-25 16:07:36.929193: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-09-25 16:07:36.944467: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1790323656.968565   44793 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1790323656.975984   44793 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1790323656.997757   44793 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1790323656.997836   44793 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1790323656.997842   44793 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1790323656.997847   44793 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-09-25T16:07:47 SAVED {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} iLISI=0.44985565
+2026-09-25T16:07:47 METRIC {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} cLISI
+2026-09-25T16:07:50 SAVED {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} cLISI=0.99839373
+2026-09-25T16:07:50 METRIC {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} ASW_batch
+2026-09-25T16:07:50 SAVED {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} ASW_batch=0.85867789
+2026-09-25T16:07:50 METRIC {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} ASW_celltype
+2026-09-25T16:07:50 SAVED {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} ASW_celltype=0.65532231
+2026-09-25T16:07:50 METRIC {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} isolated_F1
+/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/python_packages/scib/metrics/isolated_labels.py:311: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  batch_per_lab = tmp.groupby(label_key).agg({batch_key: "count"})
+/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/python_packages/scib/metrics/clustering.py:96: FutureWarning: In the future, the default backend for leiden will be igraph instead of leidenalg.
+
+ To achieve the future defaults please pass: flavor="igraph" and n_iterations=2.  directed must also be False to work with igraph's implementation.
+  cluster_function(adata, resolution=res, key_added=resolution_key, **kwargs)
+Cluster for iso_label_0.2 with leiden
+Cluster for iso_label_0.4 with leiden
+Cluster for iso_label_0.6 with leiden
+Cluster for iso_label_0.8 with leiden
+Cluster for iso_label_1.0 with leiden
+Cluster for iso_label_1.2 with leiden
+Cluster for iso_label_1.4 with leiden
+Cluster for iso_label_1.6 with leiden
+Cluster for iso_label_1.8 with leiden
+Cluster for iso_label_2.0 with leiden
+Cluster for iso_label_0.2 with leiden
+Cluster for iso_label_0.4 with leiden
+Cluster for iso_label_0.6 with leiden
+Cluster for iso_label_0.8 with leiden
+Cluster for iso_label_1.0 with leiden
+Cluster for iso_label_1.2 with leiden
+Cluster for iso_label_1.4 with leiden
+Cluster for iso_label_1.6 with leiden
+Cluster for iso_label_1.8 with leiden
+Cluster for iso_label_2.0 with leiden
+2026-09-25T16:08:22 SAVED {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} isolated_F1=0.81581137
+2026-09-25T16:08:22 METRIC {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} isolated_ASW
+/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/python_packages/scib/metrics/isolated_labels.py:311: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  batch_per_lab = tmp.groupby(label_key).agg({batch_key: "count"})
+2026-09-25T16:08:22 SAVED {'method': 'cova', 'evaluation_id': 'cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d'} isolated_ASW=0.60950207
+2026-09-25T16:08:22 METRIC cova shared_iLISI cells=680
+2026-09-25T16:08:23 METRIC cova shared_ASW_batch cells=680
+2026-09-25T16:08:24 CLUSTER cova resolution=0.2
+2026-09-25T16:08:25 CLUSTER cova resolution=0.4
+2026-09-25T16:08:26 CLUSTER cova resolution=0.6
+2026-09-25T16:08:28 CLUSTER cova resolution=0.8
+2026-09-25T16:08:29 CLUSTER cova resolution=1.0
+2026-09-25T16:08:31 CLUSTER cova resolution=1.2
+2026-09-25T16:08:33 CLUSTER cova resolution=1.4
+2026-09-25T16:08:34 CLUSTER cova resolution=1.6
+2026-09-25T16:08:36 CLUSTER cova resolution=1.8
+2026-09-25T16:08:37 CLUSTER cova resolution=2.0
+2026-09-25T16:08:39 METRIC cova per-cell ASW and cross-type neighbors
+2026-09-25T16:08:39 COMPLETE evaluation cova /tmp/cova_release_smoke_20260925/Cova-main/reviewer_work/reviewer_1b_matched_overlap/smoke/controlled/input cells=1913 celltypes=14

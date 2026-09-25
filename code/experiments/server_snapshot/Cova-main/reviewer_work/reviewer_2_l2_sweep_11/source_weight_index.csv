@@ -1,0 +1,12 @@
+author_loop_i,author_plot_index,author_result_index,weight,source_expression,source_scripts,loop_lines,plot_lines,new_ablation_origin,new_ablation_rows_at_weight,historical_score_rows_at_weight
+0,1,1,0.0,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_sweep_11,8,8
+1,2,2,0.1,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_ablation,8,8
+2,3,3,0.2,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_sweep_11,8,8
+3,4,4,0.3,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_ablation_extra,8,8
+4,5,5,0.4,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_sweep_11,8,8
+5,6,6,0.5,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_ablation,8,8
+6,7,7,0.6,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_sweep_11,8,8
+7,8,8,0.7,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_ablation_extra,8,8
+8,9,9,0.8,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_sweep_11,8,8
+9,10,10,0.9,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_sweep_11,8,8
+10,11,11,1.0,i*0.1,step03_pbmcsca_coval.R;step05_hcl_liverAndBrain_coval.R,56-59,143;149;155;162,reviewer_2_l2_ablation,8,8

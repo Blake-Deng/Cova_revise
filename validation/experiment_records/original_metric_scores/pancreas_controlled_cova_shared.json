@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_controlled_cova_shared",
+  "provenance": "78285cb0effde631b2377601706827ce33fff9b4246edc55c0014a2f7fc17a51",
+  "cells": 9662,
+  "dimensions": 50,
+  "shared_celltypes": ["alpha", "beta"],
+  "seconds": 38.713000000000001,
+  "iLISI": 2.0073221019744918,
+  "cLISI": 1.0110469441231009,
+  "ASW_batch": 0.47302365513776273,
+  "ASW_celltype": 0.69178234688896834
+}

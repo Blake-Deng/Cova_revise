@@ -1,0 +1,14 @@
+{
+  "method": "scvi",
+  "epochs": 2,
+  "dimensions": 50,
+  "seed": 123,
+  "input_sha256": "6f595b053fed006c901af445009b31aa15b5e50c61f0e140b24d762b8ae1129c",
+  "worker_sha256": "9cbf0ffe67ed4891292f23d52ddd885df137a09aa7a6324e1d56e232f8fe37df",
+  "version": "1.2.0",
+  "count_input_caveat": "Fractional supplied counts retained. This is not a verified raw-integer-count scVI benchmark.",
+  "cells": 1913,
+  "genes": 2000,
+  "seconds_this_run": 8.530189973302186,
+  "embedding_sha256": "4da335c1bd63f12623a20a5b8407a872de5c91d704ef7edbcc712d0351a8c026"
+}

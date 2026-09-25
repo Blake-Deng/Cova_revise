@@ -1,0 +1,34 @@
+{
+  "mode": "full",
+  "scenario": "controlled",
+  "seed": 123,
+  "dimensions": 50,
+  "cells": 13755,
+  "genes": 2000,
+  "source_sha256": "97e6dfd65553e4d10aa3ef5d904362970a75c677c31d70fabc9234191a09db8c",
+  "genes_sha256": "cc94c5b433a0d3a57be9032d6ef187153ccdfe97bedc7ff9350720d14f6d5d7f",
+  "rules": {
+    "acinar": [
+      "celseq"
+    ],
+    "delta": [
+      "celseq2"
+    ],
+    "gamma": [
+      "celseq2",
+      "inDrop1",
+      "inDrop2",
+      "inDrop3",
+      "inDrop4"
+    ]
+  },
+  "input_note": "Supplied counts layer retained without rounding. Some technologies have fractional values; not verified raw integer counts.",
+  "normalization": "log1p(10000 * supplied_count / selected_gene_library_size)",
+  "files": {
+    "counts.mtx": "f503b59fe163b2148f41dafbf6d261100689d344e7233c56a5332af85cc31887",
+    "cells.txt": "e4456afba29b2785656824337bb4be09008cdfabbe2eadfabf0d15156a90676c",
+    "genes.txt": "cc94c5b433a0d3a57be9032d6ef187153ccdfe97bedc7ff9350720d14f6d5d7f",
+    "metadata.csv": "6177735b78a58b011a95d71400caf57c6def5a9f8745c77ed94120fcf82b036a",
+    "input.h5ad": "29e6acfb99f72f64208e636c1408ad093991239cbb6e18658b9bf64b0ae82af6"
+  }
+}

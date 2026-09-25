@@ -1,0 +1,46 @@
+{
+  "status": "failed",
+  "jobs": 126,
+  "errors": [
+    {
+      "id": "PBMC_scvi",
+      "error": "Command '['/home/toolkit/local/bin/Rscript', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/PBMC_scvi.json']' returned non-zero exit status 1."
+    },
+    {
+      "id": "PBMC_scanorama",
+      "error": "Command '['/home/toolkit/local/bin/Rscript', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/PBMC_scanorama.json']' returned non-zero exit status 1."
+    },
+    {
+      "id": "pancreas_full_scvi_all",
+      "error": "Command '['/home/toolkit/local/bin/Rscript', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/pancreas_full_scvi_all.json']' returned non-zero exit status 1."
+    },
+    {
+      "id": "pancreas_full_scvi_shared",
+      "error": "Command '['/home/toolkit/local/bin/Rscript', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/pancreas_full_scvi_shared.json']' returned non-zero exit status 1."
+    },
+    {
+      "id": "pancreas_full_scanorama_all",
+      "error": "Command '['/home/toolkit/local/bin/Rscript', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/pancreas_full_scanorama_all.json']' returned non-zero exit status 1."
+    },
+    {
+      "id": "pancreas_full_scanorama_shared",
+      "error": "Command '['/home/toolkit/local/bin/Rscript', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/pancreas_full_scanorama_shared.json']' returned non-zero exit status 1."
+    },
+    {
+      "id": "pancreas_controlled_scvi_all",
+      "error": "Command '['/home/toolkit/local/bin/Rscript', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/pancreas_controlled_scvi_all.json']' returned non-zero exit status 1."
+    },
+    {
+      "id": "pancreas_controlled_scvi_shared",
+      "error": "Command '['/home/toolkit/local/bin/Rscript', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/pancreas_controlled_scvi_shared.json']' returned non-zero exit status 1."
+    },
+    {
+      "id": "pancreas_controlled_scanorama_all",
+      "error": "Command '['/home/toolkit/local/bin/Rscript', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/pancreas_controlled_scanorama_all.json']' returned non-zero exit status 1."
+    },
+    {
+      "id": "pancreas_controlled_scanorama_shared",
+      "error": "Command '['/home/toolkit/local/bin/Rscript', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R', '/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/original_metrics_20260920/jobs/pancreas_controlled_scanorama_shared.json']' returned non-zero exit status 1."
+    }
+  ]
+}

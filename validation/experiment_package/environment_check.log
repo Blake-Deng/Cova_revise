@@ -1,0 +1,19 @@
+Seurat 5.2.1 
+SeuratObject 5.0.2 
+SeuratWrappers 0.4.0 
+Matrix 1.6.4 
+harmony 1.2.4 
+batchelor 1.14.1 
+BiocParallel 1.30.4 
+irlba 2.3.7 
+FNN 1.1.4.1 
+matrixStats 1.1.0 
+reticulate 1.46.0 
+jsonlite 1.9.1 
+digest 0.6.37 
+lisi 1.0 
+SeuratIntegrate 0.4.1 
+Rfast 2.1.5.2 
+uwot 0.2.3 
+future 1.69.0 
+All required R namespaces available.

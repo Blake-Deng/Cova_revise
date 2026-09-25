@@ -1,0 +1,36 @@
+{
+  "python": "3.11.11 (main, Apr  6 2025, 17:03:30) [GCC 4.8.5 20150623 (Red Hat 4.8.5-44)]",
+  "platform": "Linux-3.10.0-1160.119.1.el7.x86_64-x86_64-with-glibc2.17",
+  "scanpy": "1.11.5",
+  "scanorama": "1.7.4",
+  "cells": 16382,
+  "genes": 19093,
+  "batches": [
+    "celseq",
+    "celseq2",
+    "fluidigmc1",
+    "inDrop1",
+    "inDrop2",
+    "inDrop3",
+    "inDrop4",
+    "smarter",
+    "smartseq2"
+  ],
+  "labels": [
+    "acinar",
+    "activated_stellate",
+    "alpha",
+    "beta",
+    "delta",
+    "ductal",
+    "endothelial",
+    "epsilon",
+    "gamma",
+    "macrophage",
+    "mast",
+    "quiescent_stellate",
+    "schwann",
+    "t_cell"
+  ],
+  "seed": 123
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_full_harmony_shared",
+  "provenance": "0fd327ee424b212ac844b056b596c08e06e685d2a4be0a744617571a80c53576",
+  "cells": 11416,
+  "dimensions": 50,
+  "shared_celltypes": ["alpha", "beta", "delta", "gamma"],
+  "seconds": 49.155000000000001,
+  "iLISI": 2.5620708151544882,
+  "cLISI": 1.0201402772083865,
+  "ASW_batch": 0.45345869351201579,
+  "ASW_celltype": 0.66264304971441867
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_pre0_post0_w09",
+  "provenance": "ea8f56008a86142f0b9d88262cc9e75230a86cd480d75cce280acd2e7a3fa281",
+  "cells": 16382,
+  "dimensions": 30,
+  "shared_celltypes": [],
+  "seconds": 61.140000000000001,
+  "iLISI": 2.0684895779147956,
+  "cLISI": 1.0685980330020013,
+  "ASW_batch": 0.47287947344006587,
+  "ASW_celltype": 0.63489064943771734
+}

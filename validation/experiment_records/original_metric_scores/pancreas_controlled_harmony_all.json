@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_controlled_harmony_all",
+  "provenance": "8964c4fae8b04f1224941cbcde6cf978a9ac80e970486200914d2975a1119a48",
+  "cells": 13755,
+  "dimensions": 50,
+  "shared_celltypes": [],
+  "seconds": 54.007999999999996,
+  "iLISI": 2.6273823597437138,
+  "cLISI": 1.0645369506333038,
+  "ASW_batch": 0.39111381967776676,
+  "ASW_celltype": 0.64267734894559847
+}

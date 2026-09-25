@@ -1,0 +1,32 @@
+Cova reference-mapping/RAG reproduction audit
+Sun Sep  6 21:57:45 CST 2026
+
+[status markers]
+OK /home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/status/step06.finished
+OK /home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/status/step07.finished
+OK /home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/status/step08.finished
+OK /home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/status/step09.finished
+OK /home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/status/step10.finished
+OK /home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reproduction/status/step11.finished
+
+[key outputs]
+step06_cova_add_umap.pdf 3842558 bytes
+step06_cova_all_umap.pdf 4951093 bytes
+step06_cova_all_umap.rds 673938 bytes
+step06_cova_result.rds 97590782 bytes
+step06_cova_umap.rds 551363 bytes
+step06_cova_umap_fit.rds 940390 bytes
+step06_cova_users_umap.pdf 6776659 bytes
+step06_query.rds 7800970 bytes
+step09_all_umap.csv 24753995 bytes
+step09_all_umap.png 446217 bytes
+step10_clst_list.rds 1170939 bytes
+step10_hcl_clst_pca_l2.rds 1776161 bytes
+step11_ai_1541clst.txt 50381 bytes
+step11_ai_25clst.txt 1100 bytes
+step11_barplot.pdf 4609 bytes
+step11_brain.rds 326292499 bytes
+step11_query_results.rds 27938798 bytes
+
+[scope statement]
+Mapping is evaluated as projection stability/workflow reproducibility; it is not claimed as unique to Cova or as biological discovery.

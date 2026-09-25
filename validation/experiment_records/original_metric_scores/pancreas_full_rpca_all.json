@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_full_rpca_all",
+  "provenance": "f5b4676150bafcfbc874a9315ec4ab55296bef94ce387369e353d0db5b668ef2",
+  "cells": 16382,
+  "dimensions": 50,
+  "shared_celltypes": [],
+  "seconds": 67.960999999999999,
+  "iLISI": 2.9671325568801432,
+  "cLISI": 1.0448824092277376,
+  "ASW_batch": 0.39770996488195837,
+  "ASW_celltype": 0.68279428566540057
+}

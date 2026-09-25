@@ -1,0 +1,7 @@
+{
+  "python": "3.10.14 | packaged by conda-forge | (main, Mar 20 2024, 12:45:18) [GCC 12.3.0]",
+  "platform": "Linux-3.10.0-1160.119.1.el7.x86_64-x86_64-with-glibc2.17",
+  "scvi": "1.2.0",
+  "seed": 123,
+  "runtime_seconds": 4961.9435114860535
+}

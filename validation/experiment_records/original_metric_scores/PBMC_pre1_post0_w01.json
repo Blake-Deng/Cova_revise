@@ -1,0 +1,12 @@
+{
+  "id": "PBMC_pre1_post0_w01",
+  "provenance": "88bd946f69ae9867222650d64a9d7dd7c4c5c1dbe4b34b0a1e0f16193b57b08b",
+  "cells": 10434,
+  "dimensions": 30,
+  "shared_celltypes": [],
+  "seconds": 37.064999999999998,
+  "iLISI": 2.3720525402142085,
+  "cLISI": 1.1620057764374854,
+  "ASW_batch": 0.48043586677801137,
+  "ASW_celltype": 0.62560245305855489
+}

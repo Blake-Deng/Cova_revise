@@ -1,0 +1,27 @@
+[
+  {
+    "path": "Cova-main/cova.R",
+    "bytes": 7790,
+    "sha256": "93b9f6948b98f91b6d9af4e0d330ed21aeff484e7716dc17f4debfb4de74071c"
+  },
+  {
+    "path": "Cova-main/reproduction/rds/step03_coval_input_list.rds",
+    "bytes": 33240294,
+    "sha256": "f088d7c782fbc743a064b3d9f9b468d41ff9a4018da007da531bd7a828197432"
+  },
+  {
+    "path": "Cova-main/reviewer_work/reviewer_1a_state_of_art/results/cova_input_list.rds",
+    "bytes": 59494450,
+    "sha256": "a65e04920ee7fa881f3791b8ad82a918905309c31867e270db7eb37407e8b160"
+  },
+  {
+    "path": "Cova-main/reviewer_work/reviewer_2_l2_sweep_11/run_weights.R",
+    "bytes": 3475,
+    "sha256": "0f030280fcc4ff979fe1ad74980e295ac077c4e910384679b6380f1c1808b4f3"
+  },
+  {
+    "path": "Cova-main/reviewer_work/evaluation_common.py",
+    "bytes": 3922,
+    "sha256": "cb7eb67772ef0a4be6211291038b8c56f9dd1a22cb0cb6d9d5e958a2b54abc91"
+  }
+]

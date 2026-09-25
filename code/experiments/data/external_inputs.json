@@ -1,0 +1,44 @@
+[
+  {
+    "path": "Cova-main/reproduction/rds/step02_allmethod_obj.rds",
+    "bytes": 308986351,
+    "sha256": "683ec677354a58f128f5a63bfcbc3d26176477cb8ec0469959c62a2fbeb11b1e",
+    "purpose": "PBMC frozen cells, labels, HVGs and stored 50D baseline embeddings",
+    "included": false
+  },
+  {
+    "path": "Cova-main/reproduction/rds/step03_coval_input_list.rds",
+    "bytes": 33240294,
+    "sha256": "f088d7c782fbc743a064b3d9f9b468d41ff9a4018da007da531bd7a828197432",
+    "purpose": "PBMC batch-local PCA inputs used by the 30D L2 experiment",
+    "included": false
+  },
+  {
+    "path": "Cova-main/reproduction/rds/step03_coval_map.rds",
+    "bytes": 49117,
+    "sha256": "afde4cb304479ad6c660fe74b65cf5d74a9691d3dbe8e66485fcb8dd4182e665",
+    "purpose": "Historical PBMC row mapping; CSV exports restore IDs from input-list order",
+    "included": false
+  },
+  {
+    "path": "Cova-main/reviewer_work/reviewer_1a_state_of_art/downloads/human_pancreas_norm_complexBatch.h5ad",
+    "bytes": 315955785,
+    "sha256": "97e6dfd65553e4d10aa3ef5d904362970a75c677c31d70fabc9234191a09db8c",
+    "purpose": "Exact supplied scIB pancreas source: 16382 cells, 19093 genes; fractional counts retained",
+    "included": false
+  },
+  {
+    "path": "Cova-main/reviewer_work/reviewer_1a_state_of_art/results/pancreas_prepared_seurat.rds",
+    "bytes": 435827942,
+    "sha256": "7911e0dc0f4c4b0138f51b5c644bb06bcd83c3718c7d4a0818080fb2b22fa722",
+    "purpose": "Frozen historical pancreas preprocessing object for the 30D L2 analysis",
+    "included": false
+  },
+  {
+    "path": "Cova-main/reviewer_work/reviewer_1a_state_of_art/results/cova_input_list.rds",
+    "bytes": 59494450,
+    "sha256": "a65e04920ee7fa881f3791b8ad82a918905309c31867e270db7eb37407e8b160",
+    "purpose": "Frozen historical pancreas batch-local PCA inputs for the 30D L2 analysis",
+    "included": false
+  }
+]

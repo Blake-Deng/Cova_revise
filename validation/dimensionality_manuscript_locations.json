@@ -1,0 +1,1377 @@
+[
+  {
+    "id": "M01",
+    "index": 17,
+    "kind": "replace",
+    "original": "Results: Here, we present Cova, a lightweight and high-efficiency method that utilizes a \"whitening-and-recoloring\" strategy to align covariance structures across batches. Cova provides a tunable weight parameter, allowing users to precisely control the intensity of batch effect removal while preserving sample-specific biological signals. We have validated Cova’s performance using cross-platform PBMC benchmarks and highly heterogeneous liver-brain datasets, demonstrating its superiority in both computational speed and biological preservation. Furthermore, Cova integrated 1.3 million cells in just 15 minutes and can map over 24,000 cells onto the 1.3 million cells in around 5 seconds, suggesting that it can be used as a latent space mapping module for Retrieval-Augmented Generation (RAG), enabling real-time, AI-assisted cell origin interpretation and cross-species analysis.",
+    "revised": "Results: Here, we present Cova, a lightweight and high-efficiency method that utilizes a \"whitening-and-recoloring\" strategy to align covariance structures across batches. Cova provides a tunable weight parameter, allowing users to control the intensity of batch effect removal. We evaluated Cova using cross-platform PBMC, pancreas and heterogeneous liver-brain datasets, showing competitive integration performance and rapid computation. Controlled pancreas experiments identified improved mixing of shared populations alongside reduced separation of batch-exclusive populations. An 11-weight factorial ablation showed distinct, metric-dependent contributions from the two L2 normalization steps. Furthermore, Cova integrated 1.3 million cells in just 15 minutes and can map over 24,000 cells onto the reference in around 5 seconds. A proof-of-concept Retrieval-Augmented Generation (RAG) workflow illustrates its use for AI-assisted interpretation of reference mapping results.",
+    "reason": "Align the abstract with expanded benchmarks, ablation and demonstrated RAG scope.",
+    "comments": [
+      "1a",
+      "1b",
+      "2",
+      "3",
+      "5"
+    ],
+    "bookmark": "M01",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 2,
+          "start_line": 9,
+          "end_line": 18
+        }
+      ],
+      "start_text": "Results: Here, we present Cova, a lightweight and high-efficiency method that utilizes a",
+      "end_text": "cell origin interpretation and cross-species analysis."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 2,
+          "start_line": 9,
+          "end_line": 19
+        }
+      ],
+      "start_text": "Results:  Here,  we  present  Cova,  a  lightweight  and  high-efficiency  method  that  utilizes  a",
+      "end_text": "assisted interpretation of reference mapping results."
+    },
+    "original_location_text": "p. 2, lines 9–18",
+    "revised_location_text": "p. 2, lines 9–19",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M02",
+    "index": 24,
+    "kind": "replace",
+    "original": "With the rapid development of single-cell multi-omics sequencing technologies and the growth in experimental scale, integrating data across different experiments, platforms, and sequencing batches has emerged as a core requirement for single-cell and spatial data analysis (Stuart and Satija 2019). However, technical heterogeneities naturally introduce “batch effects” that mask real biological variation (Büttner et al. 2019, Ding et al. 2020). In recent years, researchers have proposed numerous batch correction methods, such as LIGER (Liu et al. 2020), Seurat CCA (Stuart et al. 2019), SCVI (Lopez et al. 2018), fastMNN (Haghverdi et al. 2018), and MMIHCL (Zhou, Zhang, and Dai 2026), to balance the removal of technical noise with the preservation of biological signals. Nevertheless, practical experiences and recent benchmark studies indicate that many existing algorithmic models “lack proper calibration” (Antonsson and Melsted 2025). There is a risk that these methods introduce artifacts during correction, potentially compromising the integrity of cellular distances and downstream differential expression analysis. Among the many existing available batch correction algorithms, Harmony has performed well through its superior performance in maintaining cell cluster consistency (Korsunsky et al. 2019). A series of benchmark studies have clearly demonstrated that Harmony is one of the few methods capable of delivering consistent, stable performance while minimizing the loss of biological signal, especially when dealing with complex integrations or subtle batch effects (Luecken et al. 2022). Consequently, Harmony is widely recognized as a gold standard and remains one of the most prominent state-of-the-art methods for scRNA-seq data integration. ",
+    "revised": "With the rapid development of single-cell multi-omics sequencing technologies and the growth in experimental scale, integrating data across different experiments, platforms, and sequencing batches has emerged as a core requirement for single-cell and spatial data analysis (Stuart and Satija 2019). However, technical heterogeneities naturally introduce “batch effects” that mask real biological variation (Büttner et al. 2019, Ding et al. 2020). In recent years, researchers have proposed numerous batch correction methods, such as LIGER (Liu et al. 2020), Seurat CCA (Stuart et al. 2019), SCVI (Lopez et al. 2018), fastMNN (Haghverdi et al. 2018), and MMIHCL (Zhou, Zhang, and Dai 2026), to balance the removal of technical noise with the preservation of biological signals. Nevertheless, practical experiences and recent benchmark studies indicate that many existing algorithmic models “lack proper calibration” (Antonsson and Melsted 2025). There is a risk that these methods introduce artifacts during correction, potentially compromising the integrity of cellular distances and downstream differential expression analysis. Among the many existing available batch correction algorithms, Harmony has performed well through its superior performance in maintaining cell cluster consistency (Korsunsky et al. 2019). A series of benchmark studies have clearly demonstrated that Harmony is one of the few methods capable of delivering consistent, stable performance while minimizing the loss of biological signal, especially when dealing with complex integrations or subtle batch effects (Luecken et al. 2022). Harmony is a widely used method for scRNA-seq data integration; comparisons with additional approaches are needed to assess performance across datasets and metrics. ",
+    "reason": "Broaden the benchmark framing.",
+    "comments": [
+      "1a"
+    ],
+    "bookmark": "M02",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 3,
+          "start_line": 2,
+          "end_line": 21
+        }
+      ],
+      "start_text": "With the rapid development of single-cell multi-omics sequencing technologies and the growth",
+      "end_text": "data integration."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 3,
+          "start_line": 2,
+          "end_line": 20
+        }
+      ],
+      "start_text": "With the rapid development of single-cell multi-omics sequencing technologies and the growth in",
+      "end_text": "approaches are needed to assess performance across datasets and metrics."
+    },
+    "original_location_text": "p. 3, lines 2–21",
+    "revised_location_text": "p. 3, lines 2–20",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M03",
+    "index": 30,
+    "kind": "replace",
+    "original": "To address the above-mentioned issues, this work employs the “whitening-and-recoloring” strategy commonly applied in information theory and signal processing (Li et al. 2017)(Kessy, Lewin, and Strimmer 2015). This approach unifies the covariance structures of principal components (PCs) across different batches. As covariance matrices quantitatively characterize feature variability and inter-component correlations, this whitening-recoloring method enables the construction of a dynamic operator-driven computational pipeline for single-cell data integration. Distinct from traditional iterative clustering algorithms, the proposed pipeline relies on matrix algebra, providing more traceable and interpretable batch alignment results. Accordingly, we developed Covariance Aligner (Cova), a lightweight and high-efficiency integration framework built upon PC covariance matching. Results show the practical effectiveness of whitening-and-recoloring in single-cell batch effect removal. Additionally, a tunable integration weight parameter is designed to balance the retention of sample-specific heterogeneity and the identification of conserved cross-batch biological patterns. Cova also achieves flexible dynamic integration, supporting incremental addition of newly acquired samples via either global re-integration or reference mapping. Such architecture naturally adapts to the data updating and querying workflows of generative models. Benefiting from rapid computation, adjustable merging intensity and fully traceable mathematical correction logic, Cova can effectively stabilize generative model outputs and reduce hallucination artifacts.",
+    "revised": "To address the above-mentioned issues, this work employs the “whitening-and-recoloring” strategy commonly applied in information theory and signal processing (Li et al. 2017)(Kessy, Lewin, and Strimmer 2015). This approach unifies the covariance structures of principal components (PCs) across different batches. As covariance matrices quantitatively characterize feature variability and inter-component correlations, this whitening-recoloring method enables the construction of a dynamic operator-driven computational pipeline for single-cell data integration. Distinct from traditional iterative clustering algorithms, the proposed pipeline relies on matrix algebra, providing more traceable and interpretable batch alignment results. Accordingly, we developed Covariance Aligner (Cova), a lightweight and high-efficiency integration framework built upon PC covariance matching. Results show the practical effectiveness of whitening-and-recoloring in single-cell batch effect removal. Additionally, a tunable integration weight parameter is designed to balance the retention of sample-specific heterogeneity and the identification of conserved cross-batch biological patterns. Cova also achieves flexible dynamic integration, supporting incremental addition of newly acquired samples via either global re-integration or reference mapping. Such architecture naturally adapts to the data updating and querying workflows of generative models. We use this capability in a proof-of-concept RAG workflow; effects on generative model accuracy or hallucination were not evaluated.",
+    "reason": "Remove the untested hallucination claim.",
+    "comments": [
+      "5"
+    ],
+    "bookmark": "M03",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 5,
+          "start_line": 11,
+          "end_line": 28
+        }
+      ],
+      "start_text": "To address the above-mentioned issues, this work employs the “whitening-and-recoloring”",
+      "end_text": "logic, Cova can effectively stabilize generative model outputs and reduce hallucination artifacts."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 5,
+          "start_line": 13,
+          "end_line": 28
+        },
+        {
+          "page": 6,
+          "start_line": 1,
+          "end_line": 2
+        }
+      ],
+      "start_text": "To address  the  above-mentioned  issues, this  work  employs  the “whitening-and-recoloring”",
+      "end_text": "evaluated."
+    },
+    "original_location_text": "p. 5, lines 11–28",
+    "revised_location_text": "p. 5, lines 13–28; p. 6, lines 1–2",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M04",
+    "index": 47,
+    "kind": "replace",
+    "original": "Next, the covariance matrix among “updatedPCs” is calculated within each individual sample. Aggregated information across all samples is summarized into a “targetCov” matrix, which denotes the average covariance matrix of all samples (Equation 4). The recoloring operator “targetOp” is then calculated based on the eigenvalues and eigenvectors of “targetCov” (Equations 5 and 6). Where “eigen” is the function for calculating the eigenvalues and eigenvectors of “targetCov”. “targetEig$vectors” and “targetEig$values” stand for eigenvectors and eigenvalues, respectively. “diag” is the function for generating a diagonal matrix with the square root (“sqrt”) of “targetEig$values” as diagonal elements.",
+    "revised": "Next, each cell’s “updatedPCs” vector is L2-normalized before the covariance matrix is calculated within each individual sample. This normalization changes the covariance being aligned and therefore the fitted operator. Aggregated information across all samples is summarized into a “targetCov” matrix, which denotes the average covariance matrix of all samples (Equation 4). The recoloring operator “targetOp” is then calculated based on the eigenvalues and eigenvectors of “targetCov” (Equations 5 and 6). Where “eigen” is the function for calculating the eigenvalues and eigenvectors of “targetCov”. “targetEig$vectors” and “targetEig$values” stand for eigenvectors and eigenvalues, respectively. “diag” is the function for generating a diagonal matrix with the square root (“sqrt”) of “targetEig$values” as diagonal elements.",
+    "reason": "State the role and placement of pre-L2 normalization.",
+    "comments": [
+      "2"
+    ],
+    "bookmark": "M04",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 7,
+          "start_line": 3,
+          "end_line": 10
+        }
+      ],
+      "start_text": "Next, the covariance matrix among “updatedPCs” is calculated within each individual sample.",
+      "end_text": "square root (“sqrt”) of “targetEig$values” as diagonal elements."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 7,
+          "start_line": 8,
+          "end_line": 16
+        }
+      ],
+      "start_text": "Next, each cell’s “updatedPCs” vector is L2-normalized before the covariance matrix is calculated",
+      "end_text": "with the square root (“sqrt”) of “targetEig$values” as diagonal elements."
+    },
+    "original_location_text": "p. 7, lines 3–10",
+    "revised_location_text": "p. 7, lines 8–16",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M05",
+    "index": 54,
+    "kind": "replace",
+    "original": "Finally, Cova implements the “whitening and recoloring” step. The whitening operator (named “whiteningOp”) and sample-specific operator (named “sampleOp”) for each sample are calculated (Equations 7 to 9). The weighted combination of sample-specific operator and target recoloring operator follows a linear summation strategy (Equation 10). The “weight” parameter controls the retention of the original PC covariance structure. When weight = 1, the covariance of combined PCs across all samples becomes completely consistent. When weight = 0, the combined PCs preserve the original covariance characteristics of each sample.",
+    "revised": "Finally, Cova implements the “whitening and recoloring” step. The whitening operator (named “whiteningOp”) and sample-specific operator (named “sampleOp”) for each sample are calculated (Equations 7 to 9). The weighted combination of sample-specific operator and target recoloring operator follows a linear summation strategy (Equation 10). The “weight” parameter controls the retention of the original PC covariance structure. Before the final L2 normalization, weight = 1 aligns the sample covariance matrices to the target covariance, whereas weight = 0 retains each sample’s covariance in the shared, pre-normalized PC space. Each corrected cell vector is then L2-normalized; this changes its magnitude and Euclidean geometry, so covariance equality need not hold after that final step. The weight = 0 endpoint still includes the shared rotation and L2 normalization and is not raw PCA.",
+    "reason": "Clarify the endpoint interpretation and post-L2 geometry without changing equations.",
+    "comments": [
+      "2",
+      "3",
+      "4"
+    ],
+    "bookmark": "M05",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 7,
+          "start_line": 17,
+          "end_line": 23
+        }
+      ],
+      "start_text": "Finally, Cova implements the “whitening and recoloring” step. The whitening operator (named",
+      "end_text": "= 0, the combined PCs preserve the original covariance characteristics of each sample."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 7,
+          "start_line": 23,
+          "end_line": 30
+        },
+        {
+          "page": 8,
+          "start_line": 1,
+          "end_line": 2
+        }
+      ],
+      "start_text": "Finally, Cova implements the “whitening and recoloring” step. The whitening operator (named",
+      "end_text": "rotation and L2 normalization and is not raw PCA."
+    },
+    "original_location_text": "p. 7, lines 17–23",
+    "revised_location_text": "p. 7, lines 23–30; p. 8, lines 1–2",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M06",
+    "index": 68,
+    "kind": "replace",
+    "original": "When Cova performs stable reference mapping, “updatedPCs” are calculated exclusively using the “scaleData” of the new sample and the “updatedLoadings” of previous samples from Equation 3. The precomputed “targetOp” is subsequently applied for whitening and recoloring, thereby rapidly deriving the “combinedPCs” of the newly added sample. In addition, this strategy possesses a prominent practical advantage. If the UMAP model trained on previous datasets is preserved and saved, the “combinedPCs” of new samples can be directly projected into the existing UMAP space via UMAP transformation. This greatly improves the applicability and practical value of reference mapping.",
+    "revised": "When Cova performs stable reference mapping, “updatedPCs” are calculated exclusively using the “scaleData” of the new sample and the “updatedLoadings” of previous samples from Equation 3. The precomputed “targetOp” is subsequently applied for whitening and recoloring, thereby rapidly deriving the “combinedPCs” of the newly added sample. In addition, this strategy possesses a prominent practical advantage. If the UMAP model trained on previous datasets is preserved and saved, the “combinedPCs” of new samples can be directly projected into the existing UMAP space via UMAP transformation. This greatly improves the applicability and practical value of reference mapping. Cova returns a corrected low-dimensional representation, “combinedPCs”, for visualization, clustering, neighborhood/distance analysis and reference mapping. It does not produce corrected gene-expression values; the corrected PCs should not replace expression measurements in differential-expression analysis.",
+    "reason": "State the returned data type and appropriate uses.",
+    "comments": [
+      "minor2"
+    ],
+    "bookmark": "M06",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 8,
+          "start_line": 19,
+          "end_line": 26
+        }
+      ],
+      "start_text": "When Cova performs stable reference mapping, “updatedPCs” are calculated exclusively using",
+      "end_text": "applicability and practical value of reference mapping."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 8,
+          "start_line": 28,
+          "end_line": 29
+        },
+        {
+          "page": 9,
+          "start_line": 1,
+          "end_line": 9
+        }
+      ],
+      "start_text": "When Cova performs stable reference mapping, “updatedPCs” are calculated exclusively using",
+      "end_text": "replace expression measurements in differential-expression analysis."
+    },
+    "original_location_text": "p. 8, lines 19–26",
+    "revised_location_text": "p. 8, lines 28–29; p. 9, lines 1–9",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M07",
+    "index": 71,
+    "kind": "replace",
+    "original": "To evaluate the applicability of Cova in AI-assisted single-cell analytical workflows, a command-line AI assistant powered by the Kimi API (model: “kimi-k2-thinking-turbo”, Moonshot AI) was deployed on a Linux server (https://github.com/jumphone/ai). On the server side, Cova was applied to integrate around 1.3 million cells across 127 datasets from the Human Cell Landscape (Han et al. 2020). Metadata was curated for each sample, including developmental stage (adult or fetal), tissue origin, and cell clusters. On the client side, users only need to import their single cell “scaleData” into Cova. By leveraging precomputed “updatedLoadings” and “targetOp” from the server, new datasets can be rapidly aligned and matched against the reference integrated atlas. Corresponding large language models are then used to interpret results.",
+    "revised": "For a proof-of-concept demonstration of Cova in AI-assisted single-cell analytical workflows, a command-line AI assistant powered by the Kimi API (model: “kimi-k2-thinking-turbo”, Moonshot AI) was deployed on a Linux server (https://github.com/jumphone/ai). On the server side, Cova was applied to integrate around 1.3 million cells across 127 datasets from the Human Cell Landscape (Han et al. 2020). Metadata was curated for each sample, including developmental stage (adult or fetal), tissue origin, and cell clusters. On the client side, users only need to import their single cell “scaleData” into Cova. By leveraging precomputed “updatedLoadings” and “targetOp” from the server, new datasets can be rapidly aligned and matched against the reference integrated atlas. Corresponding large language models are then used to interpret results.",
+    "reason": "Define the RAG example as a demonstration.",
+    "comments": [
+      "5"
+    ],
+    "bookmark": "M07",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 8,
+          "start_line": 29,
+          "end_line": 30
+        },
+        {
+          "page": 9,
+          "start_line": 1,
+          "end_line": 8
+        }
+      ],
+      "start_text": "To evaluate the applicability of Cova in AI-assisted single-cell analytical workflows, a",
+      "end_text": "used to interpret results."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 9,
+          "start_line": 12,
+          "end_line": 21
+        }
+      ],
+      "start_text": "For a proof-of-concept demonstration  of Cova in AI-assisted single-cell analytical workflows, a",
+      "end_text": "results."
+    },
+    "original_location_text": "p. 8, lines 29–30; p. 9, lines 1–8",
+    "revised_location_text": "p. 9, lines 12–21",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M08",
+    "index": 76,
+    "kind": "insert",
+    "original": "Statistical analysis",
+    "revised": "For the additional comparisons, we included scVI (Lopez et al. 2018) and Scanorama (Hie, Bryson, and Berger 2019) alongside Cova, CCA, RPCA, Harmony and fastMNN. Revision analyses used Seurat 5.2.1, with full environments recorded in the accompanying code. The expanded PBMC comparison used 30 evaluated dimensions for all seven methods. For CCA, RPCA, Harmony and fastMNN, the first 30 coordinates of the stored 50-dimensional embeddings were scored without refitting. The original LISI and ASW definitions and evaluation functions were retained; the dimensionality audit explains the differences from the originally displayed baseline scores (Supplementary Methods; Repository Table D17). Complete pancreas data comprised 16,382 cells, nine technology batches and 14 cell types from GSE81076, GSE85241, GSE86469, GSE84133, GSE81608 and E-MTAB-5061. In the controlled experiment, acinar cells were retained only in celseq, delta cells only in celseq2, and gamma cells in celseq2 and inDrop1–4; other cells were retained. All methods, including PCA, were refitted on the resulting 13,755 cells. Both pancreas comparisons used the same supplied 2,000 genes and 50 dimensions; Cova used Weight = 0.1. The supplied counts contain fractional values for some technologies, limiting interpretation of scVI under its negative-binomial model. Protocol details and the count audit are provided in Supplementary Methods and Repository Tables D17–D18; population coverage is summarized in Supplementary Table S1. Complete comparison metrics are in Repository Tables D02 and D04–D06.",
+    "reason": "Describe expanded and controlled benchmarks with the input limitation.",
+    "comments": [
+      "1a",
+      "1b"
+    ],
+    "heading": false,
+    "anchor_index": 76,
+    "bookmark": "M08",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 9,
+          "start_line": 25,
+          "end_line": 25
+        }
+      ],
+      "start_text": "Statistical analysis",
+      "end_text": "Statistical analysis"
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 10,
+          "start_line": 9,
+          "end_line": 26
+        }
+      ],
+      "start_text": "For the additional comparisons, we included scVI (Lopez et al. 2018) and Scanorama (Hie, Bryson,",
+      "end_text": "D02 and D04–D06."
+    },
+    "original_location_text": "p. 9, line 25",
+    "revised_location_text": "p. 10, lines 9–26",
+    "placement": "Added before"
+  },
+  {
+    "id": "M09",
+    "index": 77,
+    "kind": "replace",
+    "original": "The ScoreASW function from the SeuratIntegrate package was employed to calculate ASW, while the compute_lisi function from the lisi package was used to compute LISI. All computational performance evaluations were conducted on Intel(R) Xeon(R) CPU E5-2697 v2 @ 2.70GHz CPUs equipped with DDR3 memories. Cova’s runtime was measured under single-thread execution. Fisher's exact test was performed using the fisher.test function in R.",
+    "revised": "The ScoreASW function from SeuratIntegrate was employed to calculate ASW, while compute_lisi from lisi was used to compute LISI. We retained the original evaluation code: Euclidean distances, arithmetic mean LISI across cells (perplexity = 30, nn_eps = 0), and ASW = (mean silhouette + 1)/2 using global batch or cell type labels. Higher LISI (batch) and ASW (cell type), and lower LISI (cell type) and ASW (batch), are preferred. Added population-specific evaluations used scIB isolated-label F1/ASW, per-type F1/ASW and cross-type-neighbor fractions (Supplementary Methods). The original computational performance evaluations and the revision timing runs were conducted on the same Intel(R) Xeon(R) CPU E5-2697 v2 @ 2.70GHz server. Cova’s runtime was measured under single-thread execution. Scanorama and scVI were timed in separate revision runs on the same 10,434 PBMC cells and 2,000 genes; Scanorama 1.7.4 used log-normalized input, whereas scVI 1.2.0 used raw counts for 200 CPU epochs with four threads. Because the original and revision timings were collected in separate sessions, their combined display is descriptive. Fisher's exact test was performed using the fisher.test function in R.",
+    "reason": "Make scoring and historical runtime scope explicit.",
+    "comments": [
+      "1a",
+      "1c"
+    ],
+    "bookmark": "M09",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 9,
+          "start_line": 26,
+          "end_line": 30
+        }
+      ],
+      "start_text": "The ScoreASW function from the SeuratIntegrate package was employed to calculate ASW,",
+      "end_text": "thread execution. Fisher's exact test was performed using the fisher.test function in R."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 10,
+          "start_line": 28,
+          "end_line": 29
+        },
+        {
+          "page": 11,
+          "start_line": 1,
+          "end_line": 11
+        }
+      ],
+      "start_text": "The ScoreASW function from SeuratIntegrate was employed to calculate ASW, while compute_lisi",
+      "end_text": "Fisher's exact test was performed using the fisher.test function in R."
+    },
+    "original_location_text": "p. 9, lines 26–30",
+    "revised_location_text": "p. 10, lines 28–29; p. 11, lines 1–11",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M10",
+    "index": 78,
+    "kind": "insert",
+    "original": "Results",
+    "revised": "We evaluated the two L2 steps in a 2 × 2 × 11 factorial design, independently enabling or omitting pre-L2 and post-L2 at Weight = 0.0–1.0 in steps of 0.1. This separate, 30-dimensional protocol used fixed inputs and one seed within each dataset, yielding 44 embeddings each for PBMC and complete pancreas (88 total). Mean absolute effects summarize the magnitude of each step’s influence across weights, not improvement or biological replication (Supplementary Methods, Supplementary Figures S2 and S3 and Supplementary Table S4 and Repository Tables D10–D12, D15–D16).",
+    "reason": "Document the full 11-weight ablation.",
+    "comments": [
+      "2",
+      "4"
+    ],
+    "heading": false,
+    "anchor_index": 78,
+    "bookmark": "M10",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 10,
+          "start_line": 1,
+          "end_line": 1
+        }
+      ],
+      "start_text": "Results",
+      "end_text": "Results"
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 11,
+          "start_line": 12,
+          "end_line": 18
+        }
+      ],
+      "start_text": "We evaluated the two L2 steps in a 2 × 2 × 11 factorial design, independently enabling or omitting",
+      "end_text": "D15–D16)."
+    },
+    "original_location_text": "p. 10, line 1",
+    "revised_location_text": "p. 11, lines 12–18",
+    "placement": "Added before"
+  },
+  {
+    "id": "M11",
+    "index": 80,
+    "kind": "replace",
+    "original": "To address challenges in single-cell dataset integration while preserving original biological signals, we developed the Covariance Aligner (Cova), as shown in Figure 1. Unlike conventional integration methods that rely on local information such as MNN (Haghverdi et al. 2018), or iterative batch alignment optimization, such as Harmony (Korsunsky et al. 2019) and Harmony2 (Patikas et al. 2026), Cova adopts a mathematically concise and scalable framework, weighted whitening and recoloring, that fits naturally into standard single-cell processing pipelines. The Cova framework consists of three functional modules, which jointly optimize the retention of biological heterogeneity and computational efficiency. The detailed methodology of Cova is described in Methods.",
+    "revised": "To address challenges in single-cell dataset integration while preserving original biological signals, we developed the Covariance Aligner (Cova), as shown in Figure 1. Unlike conventional integration methods that rely on local information such as MNN (Haghverdi et al. 2018), or iterative batch alignment optimization, such as Harmony (Korsunsky et al. 2019) and Harmony2 (Patikas et al. 2026), Cova adopts a mathematically concise and scalable framework, weighted whitening and recoloring, that fits naturally into standard single-cell processing pipelines. The Cova framework consists of three functional modules for covariance alignment with a user-controlled correction strength, dynamic integration and reference mapping. It has no objective function that distinguishes biological from technical variation. The detailed methodology of Cova is described in Methods.",
+    "reason": "Use the mechanistic description requested by the reviewer.",
+    "comments": [
+      "3"
+    ],
+    "bookmark": "M11",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 10,
+          "start_line": 3,
+          "end_line": 11
+        }
+      ],
+      "start_text": "To address challenges in single-cell dataset integration while preserving original biological",
+      "end_text": "methodology of Cova is described in Methods."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 11,
+          "start_line": 21,
+          "end_line": 29
+        },
+        {
+          "page": 12,
+          "start_line": 1,
+          "end_line": 1
+        }
+      ],
+      "start_text": "To address challenges in single-cell dataset integration while preserving original biological signals,",
+      "end_text": "is described in Methods."
+    },
+    "original_location_text": "p. 10, lines 3–11",
+    "revised_location_text": "p. 11, lines 21–29; p. 12, line 1",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M12",
+    "index": 82,
+    "kind": "replace",
+    "original": "(1) Unified Coordinate Construction via Covariance Alignment: To integrate all samples, the inputs of Cova are standardized feature spaces (scaled data) and feature loadings of Principal Component Analysis (PCA) of each sample. By computing a global target covariance across samples, Cova applies a weighted whitening and recoloring strategy to individual samples. Through a single, tunable “weight” parameter, users can continuously balance the strength of global integration against the preservation of sample-specific unique covariance, ensuring rare or sample-specific cell populations are not over-corrected. (2) Flexible Architecture for Dynamic Atlas Expansion: For novel datasets, Cova can perform either a global re-integration or a stable reference mapping. For the global re-integration, Cova expands the variable genes or PCA loadings to capture sample-specific biological signals. In the reference mapping mode, new samples are rapidly projected onto existing PCA and UMAP spaces using the precomputed operator and the pre-trained UMAP model, respectively. (3) Enabling AI-Assisted Single-Cell Workflows: The reference mapping mode of Cova makes it suited for analytical pipelines driven by Large Language Model (LLM). In this study, Cova is integrated into a Retrieval-Augmented Generation (RAG) framework, using a processed atlas of 1.3 million cells from the Human Cell Landscape (Han et al. 2020) on the server side. This allows clients to immediately (for 24,000 cells, around 5 seconds) map their query single-cell data onto a global reference, leveraging AI assistants to provide contextual interpretations.",
+    "revised": "(1) Unified Coordinate Construction via Covariance Alignment: To integrate all samples, the inputs of Cova are standardized feature spaces (scaled data) and feature loadings of Principal Component Analysis (PCA) of each sample. By computing a global target covariance across samples, Cova applies a weighted whitening and recoloring strategy to individual samples. Through a single, tunable “weight” parameter, users can continuously balance the strength of global integration against the preservation of sample-specific unique covariance. Preservation of rare or sample-specific populations must be assessed empirically. (2) Flexible Architecture for Dynamic Atlas Expansion: For novel datasets, Cova can perform either a global re-integration or a stable reference mapping. For the global re-integration, Cova expands the variable genes or PCA loadings to capture sample-specific biological signals. In the reference mapping mode, new samples are rapidly projected onto existing PCA and UMAP spaces using the precomputed operator and the pre-trained UMAP model, respectively. (3) Enabling AI-Assisted Single-Cell Workflows: The reference mapping mode of Cova makes it suited for analytical pipelines driven by Large Language Model (LLM). In this study, Cova is integrated into a Retrieval-Augmented Generation (RAG) framework, using a processed atlas of 1.3 million cells from the Human Cell Landscape (Han et al. 2020) on the server side. This allows clients to immediately (for 24,000 cells, around 5 seconds) map their query single-cell data onto a global reference, leveraging AI assistants to provide contextual interpretations.",
+    "reason": "Remove the untested guarantee of rare-population preservation.",
+    "comments": [
+      "3"
+    ],
+    "bookmark": "M12",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 10,
+          "start_line": 13,
+          "end_line": 30
+        }
+      ],
+      "start_text": "(1) Unified Coordinate Construction via Covariance Alignment: To integrate all samples, the",
+      "end_text": "leveraging AI assistants to provide contextual interpretations."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 12,
+          "start_line": 3,
+          "end_line": 20
+        }
+      ],
+      "start_text": "(1) Unified Coordinate Construction via Covariance Alignment: To integrate all samples, the inputs",
+      "end_text": "assistants to provide contextual interpretations."
+    },
+    "original_location_text": "p. 10, lines 13–30",
+    "revised_location_text": "p. 12, lines 3–20",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M13",
+    "index": 85,
+    "kind": "replace",
+    "original": "To demonstrate the effectiveness of Cova in integrating single-cell data, we first evaluated its performance on datasets containing identical cell types sequenced across different platforms. For this assessment, we utilized a robust benchmark dataset from the official Seurat tutorial, which comprises single-cell RNA sequencing data of human Peripheral Blood Mononuclear Cell (PBMC) samples across nine different sequencing platforms. Following the Seurat official pipeline, we employed Azimuth, an automated annotation tool based on anchors and kNN, to determine the cell types for all nine datasets. For the benchmark comparison, we selected four metrics: LISI (batch), LISI (cell type), ASW (batch), and ASW (cell type). LISI and ASW evaluate batch integration and cell-type preservation from local and global perspectives, respectively (Korsunsky et al. 2019, Luecken et al. 2022). We compared Cova against four representative non-deep learning-based tools (Harmony, fastMNN, CCA, and RPCA), ensuring the data analysis workflows remained as consistent as possible. Since all nine datasets consist of PBMC samples, each was expected to share similar cell types; thus, a higher Weight could be applied in Cova to aggressively eliminate batch effects.",
+    "revised": "To demonstrate the effectiveness of Cova in integrating single-cell data, we first evaluated its performance on datasets containing identical cell types sequenced across different platforms. For this assessment, we utilized a robust benchmark dataset from the official Seurat tutorial, which comprises single-cell RNA sequencing data of human Peripheral Blood Mononuclear Cell (PBMC) samples across nine different sequencing platforms. Following the Seurat official pipeline, we employed Azimuth, an automated annotation tool based on anchors and kNN, to determine the cell types for all nine datasets. For the benchmark comparison, we selected four metrics: LISI (batch), LISI (cell type), ASW (batch), and ASW (cell type). LISI and ASW evaluate batch integration and cell-type preservation from local and global perspectives, respectively (Korsunsky et al. 2019, Luecken et al. 2022). We compared Cova against six integration methods (Harmony, fastMNN, CCA, RPCA, scVI and Scanorama), using 30 evaluated dimensions; method-specific input and preprocessing details are given in Repository Table D02. Since these datasets consist of PBMC samples with largely shared cell types, we examined the effect of Weight on batch mixing and cell type separation.",
+    "reason": "Expand PBMC to seven methods.",
+    "comments": [
+      "1a"
+    ],
+    "bookmark": "M13",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 11,
+          "start_line": 3,
+          "end_line": 16
+        }
+      ],
+      "start_text": "To demonstrate the effectiveness of Cova in integrating single-cell data, we first evaluated its",
+      "end_text": "be applied in Cova to aggressively eliminate batch effects."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 12,
+          "start_line": 23,
+          "end_line": 29
+        },
+        {
+          "page": 13,
+          "start_line": 1,
+          "end_line": 7
+        }
+      ],
+      "start_text": "To demonstrate the effectiveness of Cova in integrating single-cell data, we first evaluated its",
+      "end_text": "type separation."
+    },
+    "original_location_text": "p. 11, lines 3–16",
+    "revised_location_text": "p. 12, lines 23–29; p. 13, lines 1–7",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M14",
+    "index": 87,
+    "kind": "replace",
+    "original": "The metrics resulting from varying Weight values are shown in Figure 2A. It is observed that as the Weight changes, Cova’s performance (4 metrics) shifts in a nearly linear model, indicating that the Weight adjustment aligns with expectations (higher Weight represents stronger batch effect removal, though it may potentially lead to a loss in cell-type separation). Among the tested methods, Cova performed comparably to other well-known algorithms across most Weight settings (Figure 2A). Notably, at a Weight of 1, Cova achieved the highest batch LISI score (3.386, the higher the better), exceeding values of RPCA (3.330), CCA (3.294), Harmony (2.716), and fastMNN (2.169), indicating effective removal of local batch variation. Concurrently, it maintained a cell-type LISI score of 1.236 (the lower the better), consistent with other methods and confirming preservation of biological heterogeneity (fastMNN: 1.153, Harmony: 1.183, RPCA: 1.200, CCA: 1.246). Global silhouette width (ASW) metrics further supported this balance: Cova yielded an ASW batch score of 0.476 and an ASW cell-type score of 0.604, comparable to Harmony and favorable relative to CCA, RPCA, and fastMNN, demonstrating robust integration without compromising cell-type distinctness. UMAP visualization confirmed that platform-specific clusters were well-mixed, while canonical PBMC subsets (monocytes, T cells, B cells, dendritic cells) remained clearly specified (Figure 2B). Most importantly, Cova demonstrated exceptional computational efficiency for cross-platform integration. The total runtime was around 2 seconds (ranging from 1s to 2s in multiple tests), markedly faster than Harmony (36s), fastMNN (75s), and RPCA (195s) (Figure 2C).",
+    "revised": "The metrics resulting from varying Weight values are shown in Figure 2A. Increasing Weight improved LISI (batch) while reducing ASW (cell type), illustrating adjustable integration strength. At Weight = 0.5, Cova gave LISI (batch), LISI (cell type), ASW (batch) and ASW (cell type) values of 3.039, 1.200, 0.478 and 0.619, respectively (Repository Table D01). Its LISI (batch) exceeded those of Harmony, fastMNN, scVI and Scanorama, and its ASW (cell type) exceeded those of scVI and Scanorama. CCA gave the highest LISI (batch) (3.400), RPCA the lowest ASW (batch) (0.443), and fastMNN the highest ASW (cell type) (0.639). Cova thus provided competitive integration performance, with relative performance depending on the metric. UMAPs show the resulting batch and cell type structure (Figure 2B). Cova also demonstrated rapid computation. The original PBMC measurements were approximately 2 seconds for Cova, 36 seconds for Harmony, 75 seconds for fastMNN, 195 seconds for RPCA and 474 seconds for CCA. Separate revision runs on the same server and matched PBMC input required 15.8 seconds for Scanorama and 563.3 seconds for scVI (200 CPU epochs) (Figure 2C). Figure 2C distinguishes the two measurement sessions; their combined comparison is descriptive.",
+    "reason": "Report the expanded PBMC results without an unsupported highest-score claim.",
+    "comments": [
+      "1a"
+    ],
+    "bookmark": "M14",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 11,
+          "start_line": 18,
+          "end_line": 30
+        },
+        {
+          "page": 12,
+          "start_line": 1,
+          "end_line": 6
+        }
+      ],
+      "start_text": "The metrics resulting from varying Weight values are shown in Figure 2A. It is observed that",
+      "end_text": "tests), markedly faster than Harmony (36s), fastMNN (75s), and RPCA (195s) (Figure 2C)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 13,
+          "start_line": 9,
+          "end_line": 22
+        }
+      ],
+      "start_text": "The metrics resulting from varying Weight values are shown in Figure 2A. Increasing Weight",
+      "end_text": "sessions; their combined comparison is descriptive."
+    },
+    "original_location_text": "p. 11, lines 18–30; p. 12, lines 1–6",
+    "revised_location_text": "p. 13, lines 9–22",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M15",
+    "index": 89,
+    "kind": "insert",
+    "original": "The metrics resulting from varying Weight values are shown in Figure 2A. It is observed that as the Weight changes, Cova’s performance (4 metrics) shifts in a nearly linear model, indicating that the Weight adjustment aligns with expectations (higher Weight represents stronger batch effect removal, though it may potentially lead to a loss in cell-type separation). Among the tested methods, Cova performed comparably to other well-known algorithms across most Weight settings (Figure 2A). Notably, at a Weight of 1, Cova achieved the highest batch LISI score (3.386, the higher the better), exceeding values of RPCA (3.330), CCA (3.294), Harmony (2.716), and fastMNN (2.169), indicating effective removal of local batch variation. Concurrently, it maintained a cell-type LISI score of 1.236 (the lower the better), consistent with other methods and confirming preservation of biological heterogeneity (fastMNN: 1.153, Harmony: 1.183, RPCA: 1.200, CCA: 1.246). Global silhouette width (ASW) metrics further supported this balance: Cova yielded an ASW batch score of 0.476 and an ASW cell-type score of 0.604, comparable to Harmony and favorable relative to CCA, RPCA, and fastMNN, demonstrating robust integration without compromising cell-type distinctness. UMAP visualization confirmed that platform-specific clusters were well-mixed, while canonical PBMC subsets (monocytes, T cells, B cells, dendritic cells) remained clearly specified (Figure 2B). Most importantly, Cova demonstrated exceptional computational efficiency for cross-platform integration. The total runtime was around 2 seconds (ranging from 1s to 2s in multiple tests), markedly faster than Harmony (36s), fastMNN (75s), and RPCA (195s) (Figure 2C).",
+    "revised": "Integration of pancreas data with controlled population overlap",
+    "reason": "Add the pancreas Results heading.",
+    "comments": [
+      "1b"
+    ],
+    "heading": true,
+    "anchor_index": 87,
+    "bookmark": "M15",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 11,
+          "start_line": 18,
+          "end_line": 30
+        },
+        {
+          "page": 12,
+          "start_line": 1,
+          "end_line": 6
+        }
+      ],
+      "start_text": "The metrics resulting from varying Weight values are shown in Figure 2A. It is observed that",
+      "end_text": "tests), markedly faster than Harmony (36s), fastMNN (75s), and RPCA (195s) (Figure 2C)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 13,
+          "start_line": 24,
+          "end_line": 24
+        }
+      ],
+      "start_text": "Integration of pancreas data with controlled population overlap",
+      "end_text": "Integration of pancreas data with controlled population overlap"
+    },
+    "original_location_text": "p. 11, lines 18–30; p. 12, lines 1–6",
+    "revised_location_text": "p. 13, line 24",
+    "placement": "Added after"
+  },
+  {
+    "id": "M16",
+    "index": 89,
+    "kind": "insert",
+    "original": "The metrics resulting from varying Weight values are shown in Figure 2A. It is observed that as the Weight changes, Cova’s performance (4 metrics) shifts in a nearly linear model, indicating that the Weight adjustment aligns with expectations (higher Weight represents stronger batch effect removal, though it may potentially lead to a loss in cell-type separation). Among the tested methods, Cova performed comparably to other well-known algorithms across most Weight settings (Figure 2A). Notably, at a Weight of 1, Cova achieved the highest batch LISI score (3.386, the higher the better), exceeding values of RPCA (3.330), CCA (3.294), Harmony (2.716), and fastMNN (2.169), indicating effective removal of local batch variation. Concurrently, it maintained a cell-type LISI score of 1.236 (the lower the better), consistent with other methods and confirming preservation of biological heterogeneity (fastMNN: 1.153, Harmony: 1.183, RPCA: 1.200, CCA: 1.246). Global silhouette width (ASW) metrics further supported this balance: Cova yielded an ASW batch score of 0.476 and an ASW cell-type score of 0.604, comparable to Harmony and favorable relative to CCA, RPCA, and fastMNN, demonstrating robust integration without compromising cell-type distinctness. UMAP visualization confirmed that platform-specific clusters were well-mixed, while canonical PBMC subsets (monocytes, T cells, B cells, dendritic cells) remained clearly specified (Figure 2B). Most importantly, Cova demonstrated exceptional computational efficiency for cross-platform integration. The total runtime was around 2 seconds (ranging from 1s to 2s in multiple tests), markedly faster than Harmony (36s), fastMNN (75s), and RPCA (195s) (Figure 2C).",
+    "revised": "We next evaluated Cova on complete and controlled-overlap pancreas data (Supplementary Figure S1). The complete data include shared, partially overlapping and rare populations. Controlled removal made acinar and delta batch-exclusive (one of nine technology batches each), retained gamma in five batches and alpha/beta in all nine, and left five rare types unchanged (Supplementary Table S1). On complete data, Cova had higher ASW (cell type) than CCA, Harmony, fastMNN, scVI and Scanorama; RPCA gave the highest value. In the controlled data, shared-population LISI (batch) increased from 1.1626 for PCA to 2.0073 for Cova, whereas isolated-label F1/ASW decreased from 0.9310/0.7183 to 0.7303/0.5954. Thus, stronger shared-population alignment coincided with reduced separation of batch-exclusive populations (Repository Tables D04, D05 and D06).",
+    "reason": "Add overall and controlled pancreas findings, including the limitation.",
+    "comments": [
+      "1b"
+    ],
+    "heading": false,
+    "anchor_index": 87,
+    "bookmark": "M16",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 11,
+          "start_line": 18,
+          "end_line": 30
+        },
+        {
+          "page": 12,
+          "start_line": 1,
+          "end_line": 6
+        }
+      ],
+      "start_text": "The metrics resulting from varying Weight values are shown in Figure 2A. It is observed that",
+      "end_text": "tests), markedly faster than Harmony (36s), fastMNN (75s), and RPCA (195s) (Figure 2C)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 13,
+          "start_line": 25,
+          "end_line": 29
+        },
+        {
+          "page": 14,
+          "start_line": 1,
+          "end_line": 5
+        }
+      ],
+      "start_text": "We next evaluated Cova on complete and controlled-overlap pancreas data (Supplementary",
+      "end_text": "(Repository Tables D04, D05 and D06)."
+    },
+    "original_location_text": "p. 11, lines 18–30; p. 12, lines 1–6",
+    "revised_location_text": "p. 13, lines 25–29; p. 14, lines 1–5",
+    "placement": "Added after"
+  },
+  {
+    "id": "M17",
+    "index": 89,
+    "kind": "insert",
+    "original": "The metrics resulting from varying Weight values are shown in Figure 2A. It is observed that as the Weight changes, Cova’s performance (4 metrics) shifts in a nearly linear model, indicating that the Weight adjustment aligns with expectations (higher Weight represents stronger batch effect removal, though it may potentially lead to a loss in cell-type separation). Among the tested methods, Cova performed comparably to other well-known algorithms across most Weight settings (Figure 2A). Notably, at a Weight of 1, Cova achieved the highest batch LISI score (3.386, the higher the better), exceeding values of RPCA (3.330), CCA (3.294), Harmony (2.716), and fastMNN (2.169), indicating effective removal of local batch variation. Concurrently, it maintained a cell-type LISI score of 1.236 (the lower the better), consistent with other methods and confirming preservation of biological heterogeneity (fastMNN: 1.153, Harmony: 1.183, RPCA: 1.200, CCA: 1.246). Global silhouette width (ASW) metrics further supported this balance: Cova yielded an ASW batch score of 0.476 and an ASW cell-type score of 0.604, comparable to Harmony and favorable relative to CCA, RPCA, and fastMNN, demonstrating robust integration without compromising cell-type distinctness. UMAP visualization confirmed that platform-specific clusters were well-mixed, while canonical PBMC subsets (monocytes, T cells, B cells, dendritic cells) remained clearly specified (Figure 2B). Most importantly, Cova demonstrated exceptional computational efficiency for cross-platform integration. The total runtime was around 2 seconds (ranging from 1s to 2s in multiple tests), markedly faster than Harmony (36s), fastMNN (75s), and RPCA (195s) (Figure 2C).",
+    "revised": "Population-specific evaluation showed that Cova had the highest F1 for epsilon (0.9206) and Schwann cells (0.9796), two of the five rare types in complete pancreas data; Scanorama had the highest F1 for macrophages, mast cells and T cells. For the seven T cells selected by the isolated-label evaluation, Cova gave F1/ASW of 0.0782/0.6998. In controlled data, acinar/delta F1 was lower for Cova (0.6062/0.8544) than for PCA (0.9209/0.9412), and cross-type-neighbor fractions were higher (Supplementary Figure S1D; Supplementary Figures S4–S6; Supplementary Tables S2–S3; Repository Tables D09, D14). These results identify population-dependent strengths and limits that are not apparent from overall mixing scores alone.",
+    "reason": "Add rare and exclusive population findings.",
+    "comments": [
+      "1c"
+    ],
+    "heading": false,
+    "anchor_index": 87,
+    "bookmark": "M17",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 11,
+          "start_line": 18,
+          "end_line": 30
+        },
+        {
+          "page": 12,
+          "start_line": 1,
+          "end_line": 6
+        }
+      ],
+      "start_text": "The metrics resulting from varying Weight values are shown in Figure 2A. It is observed that",
+      "end_text": "tests), markedly faster than Harmony (36s), fastMNN (75s), and RPCA (195s) (Figure 2C)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 14,
+          "start_line": 6,
+          "end_line": 13
+        }
+      ],
+      "start_text": "Population-specific evaluation showed that Cova had the highest F1 for epsilon (0.9206) and",
+      "end_text": "limits that are not apparent from overall mixing scores alone."
+    },
+    "original_location_text": "p. 11, lines 18–30; p. 12, lines 1–6",
+    "revised_location_text": "p. 14, lines 6–13",
+    "placement": "Added after"
+  },
+  {
+    "id": "M18",
+    "index": 89,
+    "kind": "insert",
+    "original": "The metrics resulting from varying Weight values are shown in Figure 2A. It is observed that as the Weight changes, Cova’s performance (4 metrics) shifts in a nearly linear model, indicating that the Weight adjustment aligns with expectations (higher Weight represents stronger batch effect removal, though it may potentially lead to a loss in cell-type separation). Among the tested methods, Cova performed comparably to other well-known algorithms across most Weight settings (Figure 2A). Notably, at a Weight of 1, Cova achieved the highest batch LISI score (3.386, the higher the better), exceeding values of RPCA (3.330), CCA (3.294), Harmony (2.716), and fastMNN (2.169), indicating effective removal of local batch variation. Concurrently, it maintained a cell-type LISI score of 1.236 (the lower the better), consistent with other methods and confirming preservation of biological heterogeneity (fastMNN: 1.153, Harmony: 1.183, RPCA: 1.200, CCA: 1.246). Global silhouette width (ASW) metrics further supported this balance: Cova yielded an ASW batch score of 0.476 and an ASW cell-type score of 0.604, comparable to Harmony and favorable relative to CCA, RPCA, and fastMNN, demonstrating robust integration without compromising cell-type distinctness. UMAP visualization confirmed that platform-specific clusters were well-mixed, while canonical PBMC subsets (monocytes, T cells, B cells, dendritic cells) remained clearly specified (Figure 2B). Most importantly, Cova demonstrated exceptional computational efficiency for cross-platform integration. The total runtime was around 2 seconds (ranging from 1s to 2s in multiple tests), markedly faster than Harmony (36s), fastMNN (75s), and RPCA (195s) (Figure 2C).",
+    "revised": "In the separate L2 ablation, post-L2 had the larger mean absolute effect on LISI (batch) in PBMC (0.4612 versus 0.3672 for pre-L2) and pancreas (0.4689 versus 0.2664). Pre-L2 had the larger effect on pancreas isolated-label F1 (0.0421 versus 0.0206) and ASW (0.0160 versus 0.0118). No reduced configuration was consistently preferable across the evaluated criteria, so both steps were retained (Supplementary Figure S2; Supplementary Table S4). With both steps enabled, increasing Weight from 0.1 to 1.0 increased LISI (batch) from 2.4129 to 3.3864 in PBMC and from 2.0851 to 3.0559 in pancreas, while ASW (cell type) decreased from 0.6257 to 0.6047 and from 0.6909 to 0.6713, respectively. Pancreas isolated-label F1 decreased from 0.1728 to 0.0795 (Supplementary Figure S3; Repository Tables D11 and D12).",
+    "reason": "Summarize normalization and weight sensitivity.",
+    "comments": [
+      "2",
+      "4"
+    ],
+    "heading": false,
+    "anchor_index": 87,
+    "bookmark": "M18",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 11,
+          "start_line": 18,
+          "end_line": 30
+        },
+        {
+          "page": 12,
+          "start_line": 1,
+          "end_line": 6
+        }
+      ],
+      "start_text": "The metrics resulting from varying Weight values are shown in Figure 2A. It is observed that",
+      "end_text": "tests), markedly faster than Harmony (36s), fastMNN (75s), and RPCA (195s) (Figure 2C)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 14,
+          "start_line": 14,
+          "end_line": 22
+        }
+      ],
+      "start_text": "In the separate L2 ablation, post-L2 had the larger mean absolute effect on LISI (batch) in PBMC",
+      "end_text": "(Supplementary Figure S3; Repository Tables D11 and D12)."
+    },
+    "original_location_text": "p. 11, lines 18–30; p. 12, lines 1–6",
+    "revised_location_text": "p. 14, lines 14–22",
+    "placement": "Added after"
+  },
+  {
+    "id": "M19",
+    "index": 90,
+    "kind": "replace",
+    "original": "In the benchmark involving PBMC data across nine platforms, Harmony did not perform as prominently as reported in previous reviews and comparative studies. A primary reason for this is that the PBMC data from these nine platforms share nearly identical cell types, which deviates from typical real-world scenarios. In standard practice, it is rarely possible to presuppose that different samples will possess similar cell populations. Furthermore, cell types automatically annotated by algorithms (such as Azimuth) are not ideal as a \"gold standard\" for evaluating algorithmic performance. To better illustrate the ability of Cova and Harmony to preserve biological cell characteristics, we constructed a test set using five adult human liver samples and one fetal brain sample from the Human Cell Landscape (HCL). Generally, liver and brain tissues share very few identical cell types (Han et al. 2020). To ensure that all tools could complete their runs within an acceptable timeframe, we down-sampled 2,000 cells from each of the five liver samples and the single brain sample. This resulted in a final test set of 12,000 cells, categorized into six batches and two primary biological groups (Adult Liver Cells and Fetal Brain Cells). Ideally, an effective batch integration algorithm should integrate the five liver batches while keeping the brain batch distinct. In this benchmark, we continually used four metrics: LISI (batch), LISI (cell type), ASW (batch), and ASW (cell type).",
+    "revised": "To examine a larger difference in biological composition, we constructed a test set using five adult human liver samples and one fetal brain sample from the Human Cell Landscape (HCL). Generally, liver and brain tissues share very few identical cell types (Han et al. 2020). To ensure that all tools could complete their runs within an acceptable timeframe, we down-sampled 2,000 cells from each of the five liver samples and the single brain sample. This resulted in a final test set of 12,000 cells, categorized into six batches and two primary biological groups (Adult Liver Cells and Fetal Brain Cells). Ideally, an effective batch integration algorithm should integrate the five liver batches while keeping the brain batch distinct. In this benchmark, we continually used four metrics: LISI (batch), LISI (cell type), ASW (batch), and ASW (cell type).",
+    "reason": "Remove speculative explanations of method performance.",
+    "comments": [
+      "1b"
+    ],
+    "bookmark": "M19",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 12,
+          "start_line": 9,
+          "end_line": 24
+        }
+      ],
+      "start_text": "In the benchmark involving PBMC data across nine platforms, Harmony did not perform as",
+      "end_text": "four metrics: LISI (batch), LISI (cell type), ASW (batch), and ASW (cell type)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 14,
+          "start_line": 24,
+          "end_line": 29
+        },
+        {
+          "page": 15,
+          "start_line": 1,
+          "end_line": 3
+        }
+      ],
+      "start_text": "To examine a larger difference in biological composition, we constructed a test set using five adult",
+      "end_text": "metrics: LISI (batch), LISI (cell type), ASW (batch), and ASW (cell type)."
+    },
+    "original_location_text": "p. 12, lines 9–24",
+    "revised_location_text": "p. 14, lines 24–29; p. 15, lines 1–3",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M20",
+    "index": 92,
+    "kind": "replace",
+    "original": "As shown in Figure 3C, the four metrics for Cova exhibit linear changes in response to varying Weight values. Overall, Cova performs on par with the other methods across all four metrics. In this specific test set, the most critical indicators are LISI (cell type, the lower the better) and ASW (cell type, the higher the better). It can be observed that Harmony demonstrates high performance (cell type LISI: 1.073, cell type ASW: 0.508), clearly outperforming CCA (1.216, 0.440), RPCA (1.198, 0.467), and fastMNN (1.215, 0.481). Meanwhile, Cova (Weight=0.1) also delivers a competitive performance (1.127, 0.503). Notably, to ensure a fair comparison, all five methods utilized the same preprocessing pipeline, meaning the selection of highly variable features was identical. However, when Cova utilizes variable features obtained individually from each sample (denoted as \"#Cova\"), it achieves even better results (1.106, 0.507). Furthermore, for analyses involving significant differences in cell types, UMAP visualization is particularly important. As shown in Figure 3B, while all methods successfully mixed the liver batches, nearly all, except for Cova and Harmony, wrongly mixed the brain cells with the liver cells. When using identical variable features, the brain and liver clusters in Cova's UMAP are adjacent, with a less obvious separation compared to Harmony’s results. However, it should be noted that in Harmony's results, a major cluster of brain cells is uniformly mixed with some liver cells, whereas #Cova (using sample-specific variable features) does not exhibit this mixing. In sum, within this test set, Harmony demonstrates a high capacity for preserving biological heterogeneity, and Cova proves to be a comparable alternative. Finally, and most importantly, Cova significantly outperforms the other algorithms in terms of computational efficiency (Figure 3C): Cova (2s) and #Cova (4s) were markedly faster than Harmony (30s), fastMNN (75s), RPCA (138s), and CCA (619s).",
+    "revised": "As shown in Figure 3A, the four metrics for Cova exhibit linear changes in response to varying Weight values. Overall, Cova performs on par with the other methods across all four metrics. In this specific test set, the most critical indicators are LISI (cell type, the lower the better) and ASW (cell type, the higher the better). It can be observed that Harmony demonstrates high performance (cell type LISI: 1.073, cell type ASW: 0.508), clearly outperforming CCA (1.216, 0.440), RPCA (1.198, 0.467), and fastMNN (1.215, 0.481). Meanwhile, Cova (Weight=0.1) also delivers a competitive performance (1.127, 0.503). Notably, to ensure a fair comparison, all five methods utilized the same preprocessing pipeline, meaning the selection of highly variable features was identical. However, when Cova utilizes variable features obtained individually from each sample (denoted as \"#Cova\"), the original analysis reports values of 1.106 and 0.507. Because #Cova changes preprocessing, it is presented as a separate analysis rather than as an additional method in the matched comparison. Furthermore, for analyses involving significant differences in cell types, UMAP visualization is particularly important. As shown in Figure 3B, while all methods successfully mixed the liver batches, nearly all, except for Cova and Harmony, wrongly mixed the brain cells with the liver cells. When using identical variable features, the brain and liver clusters in Cova's UMAP are adjacent, with a less obvious separation compared to Harmony’s results. However, it should be noted that in Harmony's results, a major cluster of brain cells is uniformly mixed with some liver cells, whereas #Cova (using sample-specific variable features) does not exhibit this mixing. In sum, within this test set, Harmony demonstrates a high capacity for preserving biological heterogeneity, and Cova proves to be a comparable alternative. Finally, and most importantly, Cova significantly outperforms the other algorithms in terms of computational efficiency (Figure 3C): Cova (2s) and #Cova (4s) were markedly faster than Harmony (30s), fastMNN (75s), RPCA (138s), and CCA (619s).",
+    "reason": "Clarify #Cova as separate preprocessing and update figure references.",
+    "comments": [
+      "2"
+    ],
+    "bookmark": "M20",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 12,
+          "start_line": 26,
+          "end_line": 30
+        },
+        {
+          "page": 13,
+          "start_line": 1,
+          "end_line": 17
+        }
+      ],
+      "start_text": "As shown in Figure 3C, the four metrics for Cova exhibit linear changes in response to varying",
+      "end_text": "Harmony (30s), fastMNN (75s), RPCA (138s), and CCA (619s)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 15,
+          "start_line": 5,
+          "end_line": 27
+        }
+      ],
+      "start_text": "As shown in Figure 3A, the four metrics for Cova exhibit linear changes in response to varying",
+      "end_text": "Harmony (30s), fastMNN (75s), RPCA (138s), and CCA (619s)."
+    },
+    "original_location_text": "p. 12, lines 26–30; p. 13, lines 1–17",
+    "revised_location_text": "p. 15, lines 5–27",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M21",
+    "index": 95,
+    "kind": "replace",
+    "original": "In practical applications, an issue that cannot be ignored is the need for users to adjust integration intensity based on specific samples. Among all existing methods to date, none have provided a clear mechanism for this. Through Cova, however, users can easily assign distinct Weights to each sample. Using the previous HCL dataset as an example, this time without down-sampling, totaling 60,000 cells, each sample undertook independent preprocessing (normalization, standardization, and PCA) before being input into Cova. It took only 10 seconds to obtain the integrated PCs (Figure 4A). In this analysis, Cova applied different Weights to different samples (0.5 for the five liver samples and 0.1 for the brain sample). Following this operation, the UMAP visualization showed that the liver samples were mixed uniformly while the brain and liver clusters remained completely separated. This separation performance exceeds that of both the previous Cova and Harmony runs (Figure 4B and Figure 3B). Furthermore, Cova supports mapping new samples directly onto a PC space constructed from existing data without updating the PCs of original dataset. When we introduced a new fetal brain sample (10,000 cells), it took only 1 second to obtain the batch-corrected PCs. These PCs can then be imported into a pre-trained UMAP model to obtain coordinates in the original UMAP space or used alongside the previous samples' PCs to generate a new UMAP. Whether using the original UMAP model or generating a new one, the brain cells clustered well together, maintaining clear separation from the liver cells (Figure 4C). In summary, Cova enables user-controlled, high-speed dynamic integration, primarily featuring four modes (Figure 4D): 1. Weighted Integration of Batches, 2. Projecting New Batches onto Integrated PCs, 3. Projecting New PCs onto Previous UMAPs, and 4. Generating New UMAPs Using All PCs.",
+    "revised": "In practical applications, an issue that cannot be ignored is the need for users to adjust integration intensity based on specific samples. Through Cova, users can easily assign distinct Weights to each sample. Using the previous HCL dataset as an example, this time without down-sampling, totaling 60,000 cells, each sample undertook independent preprocessing (normalization, standardization, and PCA) before being input into Cova. It took only 10 seconds to obtain the integrated PCs (Figure 4A). In this analysis, Cova applied different Weights to different samples (0.5 for the five liver samples and 0.1 for the brain sample). Following this operation, the UMAP visualization showed that the liver samples were mixed uniformly while the brain and liver clusters remained completely separated. The resulting separation is shown in Figure 4B; this analysis uses different sample sizes and weights from Figure 3B. Furthermore, Cova supports mapping new samples directly onto a PC space constructed from existing data without updating the PCs of original dataset. When we introduced a new fetal brain sample (10,000 cells), it took only 1 second to obtain the batch-corrected PCs. These PCs can then be imported into a pre-trained UMAP model to obtain coordinates in the original UMAP space or used alongside the previous samples' PCs to generate a new UMAP. Whether using the original UMAP model or generating a new one, the brain cells clustered well together, maintaining clear separation from the liver cells (Figure 4C). In summary, Cova enables user-controlled, high-speed dynamic integration, primarily featuring four modes (Figure 4D): 1. Weighted Integration of Batches, 2. Projecting New Batches onto Integrated PCs, 3. Projecting New PCs onto Previous UMAPs, and 4. Generating New UMAPs Using All PCs.",
+    "reason": "Keep demonstrated flexibility and avoid an unmatched superiority statement.",
+    "comments": [
+      "3",
+      "4"
+    ],
+    "bookmark": "M21",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 13,
+          "start_line": 20,
+          "end_line": 30
+        },
+        {
+          "page": 14,
+          "start_line": 1,
+          "end_line": 10
+        }
+      ],
+      "start_text": "In practical applications, an issue that cannot be ignored is the need for users to adjust",
+      "end_text": "New PCs onto Previous UMAPs, and 4. Generating New UMAPs Using All PCs."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 16,
+          "start_line": 1,
+          "end_line": 20
+        }
+      ],
+      "start_text": "In practical  applications, an issue that  cannot  be ignored is the need for users  to adjust",
+      "end_text": "Generating New UMAPs Using All PCs."
+    },
+    "original_location_text": "p. 13, lines 20–30; p. 14, lines 1–10",
+    "revised_location_text": "p. 16, lines 1–20",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M22",
+    "index": 98,
+    "kind": "replace",
+    "original": "Beyond dynamic integration and rapid mapping, Cova’s ability to align query and reference data into a shared latent space also enables its integration with advanced AI-driven analytical workflows, such as Retrieval-Augmented Generation (RAG). Consequently, Cova can be embedded as a latent space mapping component within generative model workflows. To conduct a preliminary exploration of this capability, we first collected the complete single-cell dataset from the Human Cell Landscape (HCL), comprising 1,315,000 cells across 127 datasets. Using Seurat, we preprocessed each dataset individually, resulting in a total of 1,541 clusters. Cova was then employed to integrate all samples, maintaining its signature high efficiency by processing these ~1.3 million cells in just 15 minutes. Subsequently, we utilized a dataset of developmental mouse brain cells (24,185 cells) as a query (Hochgerner et al. 2018), mapping them into the HCL latent space (PCs) in only 5 seconds. We annotated each mouse cell with its most similar human cell cluster within the latent space (Figure 5A). Remarkably, these developmental mouse cells were predominantly enriched near human fetal brain clusters (Figure 5B). Furthermore, by feeding these alignment results and a tailored prompt into a Large Language Model (LLM), the system accurately identified the query as fetal brain tissue and generated a comprehensive interpretation report (Figure 5C), highlighting the potential of integrating Cova into LLM-driven analytical pipelines for automated biological discovery.",
+    "revised": "Beyond dynamic integration and rapid mapping, Cova’s ability to align query and reference data into a shared latent space also enables its integration with advanced AI-driven analytical workflows, such as Retrieval-Augmented Generation (RAG). Consequently, Cova can be embedded as a latent space mapping component within generative model workflows. To conduct a preliminary exploration of this capability, we first collected the complete single-cell dataset from the Human Cell Landscape (HCL), comprising 1,315,000 cells across 127 datasets. Using Seurat, we preprocessed each dataset individually, resulting in a total of 1,541 clusters. Cova was then employed to integrate all samples, maintaining its signature high efficiency by processing these ~1.3 million cells in just 15 minutes. Subsequently, we utilized a dataset of developmental mouse brain cells (24,185 cells) as a query (Hochgerner et al. 2018), mapping them into the HCL latent space (PCs) in only 5 seconds. We annotated each mouse cell with its most similar human cell cluster within the latent space (Figure 5A). In this demonstration, these developmental mouse cells were predominantly enriched near human fetal brain clusters (Figure 5B). Furthermore, by feeding these alignment results and a tailored prompt into a Large Language Model (LLM), the system associated the query with fetal brain tissue and generated an interpretation report (Figure 5C). This developmental mouse-brain to human fetal-brain mapping is a positive-control-style demonstration rather than evidence of biological discovery. The RAG component is separable from Cova and was not benchmarked against alternative workflows.",
+    "reason": "Limit RAG interpretation to the demonstrated evidence.",
+    "comments": [
+      "5"
+    ],
+    "bookmark": "M22",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 14,
+          "start_line": 13,
+          "end_line": 29
+        }
+      ],
+      "start_text": "Beyond dynamic integration and rapid mapping, Cova’s ability to align query and reference",
+      "end_text": "integrating Cova into LLM-driven analytical pipelines for automated biological discovery."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 16,
+          "start_line": 23,
+          "end_line": 29
+        },
+        {
+          "page": 17,
+          "start_line": 1,
+          "end_line": 11
+        }
+      ],
+      "start_text": "Beyond dynamic integration and rapid mapping, Cova’s ability to align query and reference data",
+      "end_text": "component is separable from Cova and was not benchmarked against alternative workflows."
+    },
+    "original_location_text": "p. 14, lines 13–29",
+    "revised_location_text": "p. 16, lines 23–29; p. 17, lines 1–11",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M23",
+    "index": 100,
+    "kind": "replace",
+    "original": "Unlike many existing batch effect removal studies, Cova is not merely an engineering concept but the introduction of a rigorous linear mathematical algorithm. The concept of Covariance Alignment itself represents a novel direction worth exploring in the field of single-cell data integration. The primary advantages of this approach lie in its strong mathematical interpretability, extreme computational efficiency, and high degree of flexibility. In this study, the benchmark using PBMC data from nine platforms suggests that most current algorithms can achieve satisfactory integration when cell types across samples are highly similar. However, the real challenge lies in the domain where algorithms like Harmony achieve strong performance (Korsunsky et al. 2019)(Luecken et al. 2022)(Antonsson and Melsted 2025): performing robust integration when specific samples contain distinct or unique cell types. Under identical input conditions, Cova demonstrated performance comparable to Harmony. When Cova’s strengths are fully leveraged, specifically by assigning distinct Weights to different samples, it offers a level of flexibility that far surpasses that of Harmony. This moves beyond the scope of traditional benchmark comparisons and introduces a new paradigm for data analysis workflows: empowered by Cova’s high computational speed, users can rapidly iterate and adjust weights to explore the underlying biological patterns within their data. While some may question whether an algorithm could be designed to automatically determine the optimal weight combination, this remains a focus for our future research. At its current stage, the capabilities demonstrated by Cova are sufficient to establish it as a superior batch integration tool for the scientific community.",
+    "revised": "Unlike many existing batch effect removal studies, Cova is not merely an engineering concept but the introduction of a rigorous linear mathematical algorithm. The concept of Covariance Alignment itself represents a novel direction worth exploring in the field of single-cell data integration. The primary advantages of this approach lie in its strong mathematical interpretability, extreme computational efficiency, and high degree of flexibility. In this study, the benchmark using PBMC data from nine platforms suggests that most current algorithms can achieve satisfactory integration when cell types across samples are highly similar. However, the real challenge lies in the domain where algorithms like Harmony achieve strong performance (Korsunsky et al. 2019)(Luecken et al. 2022)(Antonsson and Melsted 2025): performing robust integration when specific samples contain distinct or unique cell types. Under identical input conditions, Cova demonstrated performance comparable to Harmony. Cova’s computational speed and adjustable Weights allow users to explore the balance between mixing and population separation. The controlled pancreas experiment shows that batch-exclusive populations can lose separation even when shared-population mixing improves. While some may question whether an algorithm could be designed to automatically determine the optimal weight combination, this remains a focus for our future research. We recommend Weight = 0.5 as an intermediate starting point. When sample composition differs substantially or rare populations are a priority, users can start at 0.1 and compare 0.1, 0.5 and 1.0. Without ground-truth cell type labels, batch-label metrics can be considered together with marker-associated structure and neighborhood stability; automatic weight selection has not been validated.",
+    "reason": "Give practical guidance grounded in observed trade-offs.",
+    "comments": [
+      "3",
+      "4"
+    ],
+    "bookmark": "M23",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 15,
+          "start_line": 2,
+          "end_line": 21
+        }
+      ],
+      "start_text": "Unlike many existing batch effect removal studies, Cova is not merely an engineering concept",
+      "end_text": "integration tool for the scientific community."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 17,
+          "start_line": 13,
+          "end_line": 30
+        },
+        {
+          "page": 18,
+          "start_line": 1,
+          "end_line": 2
+        }
+      ],
+      "start_text": "Unlike many existing batch effect removal studies, Cova is not merely an engineering concept but",
+      "end_text": "automatic weight selection has not been validated."
+    },
+    "original_location_text": "p. 15, lines 2–21",
+    "revised_location_text": "p. 17, lines 13–30; p. 18, lines 1–2",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M24",
+    "index": 102,
+    "kind": "replace",
+    "original": "In the standard single-cell data processing procedure, the initial selection of PCA-derived dimensions implies an underlying assumption that the biological signals of interest exhibit \" linear-like\" characteristics. This forms the core principle of Cova: It suggests that linear transformations can effectively reduce batch effects that commonly exist in traditional analysis workflows. Although many biological processes are inherently non-linear, these non-linear data structures or manifolds are, by definition, difficult to capture using PCA's linear transformation. Accordingly, single-cell data analysis remains highly worthy of in-depth investigation, potentially requiring a revolutionary adjustment to methodological structures, building upon the classical \"normalization-standardization-PCA\" workflow and evolving into more adaptive analytical frameworks (linear and non-linear). Classical analysis workflows have long performed well, because linear approximations stay stable and reliable at local scales, even though real biological data may follow complex nonlinear patterns. In the future, the operational boundaries of Cova should be defined. Specifically, the combined effect between global non-linear decomposition and local covariance alignment will be explored, and Cova can be regarded as a basic modular framework within large-scale analytical ecosystems. Finally, it is important to emphasize that the integration of Cova with the RAG (Retrieval-Augmented Generation) pipeline presented in this study is a preliminary exploration. Our objective is not to claim that this is currently the ultimate algorithm for cell-type annotation, but rather to showcase a potential future: one where specialized annotation algorithms are no longer necessary, and we rely entirely on batch integration tools for latent space mapping. We believe this represents a better logically sound analytical framework. Moving forward, we will continue to refine this workflow to deliver a more comprehensive and robust LLM-based analytical ecosystem powered by Cova.",
+    "revised": "In the standard single-cell data processing procedure, the initial selection of PCA-derived dimensions implies an underlying assumption that the biological signals of interest exhibit \" linear-like\" characteristics. This forms the core principle of Cova: It suggests that linear transformations can effectively reduce batch effects that commonly exist in traditional analysis workflows. Although many biological processes are inherently non-linear, these non-linear data structures or manifolds are, by definition, difficult to capture using PCA's linear transformation. Accordingly, single-cell data analysis remains highly worthy of in-depth investigation, potentially requiring a revolutionary adjustment to methodological structures, building upon the classical \"normalization-standardization-PCA\" workflow and evolving into more adaptive analytical frameworks (linear and non-linear). Classical analysis workflows have long performed well, because linear approximations stay stable and reliable at local scales, even though real biological data may follow complex nonlinear patterns. In the future, the operational boundaries of Cova should be defined. Specifically, the combined effect between global non-linear decomposition and local covariance alignment will be explored, and Cova can be regarded as a basic modular framework within large-scale analytical ecosystems. Finally, it is important to emphasize that the integration of Cova with the RAG (Retrieval-Augmented Generation) pipeline presented in this study is a preliminary exploration. Stable reference mapping is useful but is also available in other methods. Here, Cova supplies a simple and rapid mapping step, while downstream retrieval and language-model interpretation can be used independently. Effects on annotation accuracy, hallucination and biological discovery require dedicated evaluation.",
+    "reason": "Bound the RAG conclusion and acknowledge reference mapping in other methods.",
+    "comments": [
+      "5"
+    ],
+    "bookmark": "M24",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 15,
+          "start_line": 23,
+          "end_line": 30
+        },
+        {
+          "page": 16,
+          "start_line": 1,
+          "end_line": 15
+        }
+      ],
+      "start_text": "In the standard single-cell data processing procedure, the initial selection of PCA-derived",
+      "end_text": "ecosystem powered by Cova."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 18,
+          "start_line": 4,
+          "end_line": 23
+        }
+      ],
+      "start_text": "In  the  standard  single-cell  data  processing  procedure,  the  initial  selection  of  PCA-derived",
+      "end_text": "hallucination and biological discovery require dedicated evaluation."
+    },
+    "original_location_text": "p. 15, lines 23–30; p. 16, lines 1–15",
+    "revised_location_text": "p. 18, lines 4–23",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M25",
+    "index": 108,
+    "kind": "replace",
+    "original": "The source code and data are available at https://github.com/jumphone/Cova. ",
+    "revised": "The original Cova software is available at https://github.com/jumphone/Cova. Revision code, complete evidence tables (Repository Tables D01–D22) and detailed numerical results are available at https://github.com/Blake-Deng/Cova_revise. The repository README provides installation instructions, dependencies and a minimal executable R workflow. The example generates a 160-cell reference and an 80-cell query in 10 dimensions, with the stored reference unchanged after mapping (Repository Table D13).",
+    "reason": "Point to installation and the executed reproducible example.",
+    "comments": [
+      "minor1"
+    ],
+    "bookmark": "M25",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 17,
+          "start_line": 2,
+          "end_line": 2
+        }
+      ],
+      "start_text": "The source code and data are available at https://github.com/jumphone/Cova.",
+      "end_text": "The source code and data are available at https://github.com/jumphone/Cova."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 18,
+          "start_line": 29,
+          "end_line": 31
+        },
+        {
+          "page": 19,
+          "start_line": 1,
+          "end_line": 3
+        }
+      ],
+      "start_text": "The original Cova software is available at  https://github.com/jumphone/Cova. Revision code,",
+      "end_text": "unchanged after mapping (Repository Table D13)."
+    },
+    "original_location_text": "p. 17, line 2",
+    "revised_location_text": "p. 18, lines 29–31; p. 19, lines 1–3",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M26",
+    "index": 154,
+    "kind": "replace",
+    "original": "Cova integrates single-cell data across different sequencing platforms with high efficiency. (A) Quantitative Evaluation of Integration Metrics: Comparison of Cova (at various \"weight\" settings) against state-of-the-art tools including CCA, RPCA, Harmony, and MNN using Local Inverse Simpson’s Index (LISI) and Average Silhouette Width (ASW). LISI (batch): Higher values indicate more thorough batch mixing. LISI (cell type): Lower values indicate better preservation of distinct cell type identities. ASW (batch): Lower values represent reduced batch-specific variance. ASW (cell type): Higher values signify tighter clustering of identical cell types. (B) UMAP Visualization: Dimensionality reduction plots comparing Cova (at “W=0.5” and “W=1”) with CCA, RPCA, Harmony, and fastMNN, colored by Batch and Cell Type to visualize integration quality. (C) Computational Speed: Run time comparison for the PBMC 9-platform dataset (10,434 cells), highlighting Cova’s speed (2s) compared to competing methods (ranging from 36s to 474s).",
+    "revised": "Cova integrates single-cell data across different sequencing platforms with high efficiency. (A) Quantitative Evaluation of Integration Metrics: Cova across the 11 Weight settings (0.0–1.0, step 0.1) is compared with CCA, RPCA, Harmony, fastMNN, scVI and Scanorama. The summary table reports Cova at Weight = 0.5. Higher LISI (batch) and ASW (cell type), and lower LISI (cell type) and ASW (batch), are preferred; all four follow the original definitions in Methods. All integration scores are evaluated in 30 dimensions; CCA, RPCA, Harmony and fastMNN are scored using the first 30 coordinates of their stored 50-dimensional embeddings. (B) UMAP Visualization: Seven methods colored by batch (left) and cell type (right); Cova uses Weight = 0.5. (C) PBMC Running Time: Original measurements (dark teal; Cova in red) report Cova at 2s, Harmony at 36s, fastMNN at 75s, RPCA at 195s and CCA at 474s. Separate revision runs on the same server (light teal) report Scanorama at 15.8s and scVI at 563.3s; scVI used 200 CPU epochs. The sessions were not simultaneous, so the combined display is descriptive. Repository Table D01 provides the numerical integration scores; timing records are supplied in the accompanying code archive.",
+    "reason": "Update the PBMC legend for the expanded figure.",
+    "comments": [
+      "1a"
+    ],
+    "original_location": {
+      "ranges": [
+        {
+          "page": 21,
+          "start_line": 3,
+          "end_line": 14
+        }
+      ],
+      "start_text": "Cova integrates single-cell data across different sequencing platforms with high efficiency. (A)",
+      "end_text": "competing methods (ranging from 36s to 474s)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 23,
+          "start_line": 3,
+          "end_line": 15
+        }
+      ],
+      "start_text": "Cova  integrates  single-cell  data  across  different  sequencing  platforms  with  high  efficiency.  (A)",
+      "end_text": "supplied in the accompanying code archive."
+    },
+    "original_location_text": "p. 21, lines 3–14",
+    "revised_location_text": "p. 23, lines 3–15",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M27",
+    "index": 155,
+    "kind": "insert",
+    "original": "Cova integrates single-cell data across different sequencing platforms with high efficiency. (A) Quantitative Evaluation of Integration Metrics: Comparison of Cova (at various \"weight\" settings) against state-of-the-art tools including CCA, RPCA, Harmony, and MNN using Local Inverse Simpson’s Index (LISI) and Average Silhouette Width (ASW). LISI (batch): Higher values indicate more thorough batch mixing. LISI (cell type): Lower values indicate better preservation of distinct cell type identities. ASW (batch): Lower values represent reduced batch-specific variance. ASW (cell type): Higher values signify tighter clustering of identical cell types. (B) UMAP Visualization: Dimensionality reduction plots comparing Cova (at “W=0.5” and “W=1”) with CCA, RPCA, Harmony, and fastMNN, colored by Batch and Cell Type to visualize integration quality. (C) Computational Speed: Run time comparison for the PBMC 9-platform dataset (10,434 cells), highlighting Cova’s speed (2s) compared to competing methods (ranging from 36s to 474s).",
+    "revised": "Figure 3. Integration of Pancreas Data with Controlled Population Overlap",
+    "reason": "Add the pancreas main-figure title.",
+    "comments": [
+      "1b"
+    ],
+    "heading": true,
+    "anchor_index": 154,
+    "original_location": {
+      "ranges": [
+        {
+          "page": 21,
+          "start_line": 3,
+          "end_line": 14
+        }
+      ],
+      "start_text": "Cova integrates single-cell data across different sequencing platforms with high efficiency. (A)",
+      "end_text": "competing methods (ranging from 36s to 474s)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 4
+        }
+      ]
+    },
+    "original_location_text": "p. 21, lines 3–14",
+    "revised_location_text": "Supplementary Information, Figure S1, p. 4",
+    "placement": "Added after",
+    "relocated_to_supplementary": true
+  },
+  {
+    "id": "M28",
+    "index": 155,
+    "kind": "insert",
+    "original": "Cova integrates single-cell data across different sequencing platforms with high efficiency. (A) Quantitative Evaluation of Integration Metrics: Comparison of Cova (at various \"weight\" settings) against state-of-the-art tools including CCA, RPCA, Harmony, and MNN using Local Inverse Simpson’s Index (LISI) and Average Silhouette Width (ASW). LISI (batch): Higher values indicate more thorough batch mixing. LISI (cell type): Lower values indicate better preservation of distinct cell type identities. ASW (batch): Lower values represent reduced batch-specific variance. ASW (cell type): Higher values signify tighter clustering of identical cell types. (B) UMAP Visualization: Dimensionality reduction plots comparing Cova (at “W=0.5” and “W=1”) with CCA, RPCA, Harmony, and fastMNN, colored by Batch and Cell Type to visualize integration quality. (C) Computational Speed: Run time comparison for the PBMC 9-platform dataset (10,434 cells), highlighting Cova’s speed (2s) compared to competing methods (ranging from 36s to 474s).",
+    "revised": "(A) Complete pancreas comparison: 16,382 cells, nine technology batches and 14 cell types. (B) Controlled population overlap: 13,755 retained cells, with acinar and delta made batch-exclusive and gamma partially overlapping. All seven integration methods and PCA were refitted using the same supplied 2,000 genes and 50 dimensions; Cova uses Weight = 0.1. Six metrics evaluate mixing, cell type separation and isolated-label preservation. (C) Selected batch- and type-colored UMAPs: complete-data Cova, complete-data scVI and controlled-data Cova. (D) Exclusive-population diagnostics: acinar/delta F1, scaled per-type ASW and cross-type-neighbor fractions. Cova improves shared-population mixing but reduces exclusive-population separation relative to PCA. The scVI input limitation is described in Methods. Full UMAPs and population-specific results are provided in Supplementary Figures S6–S14 and Tables S3–S9, S14; this figure is also supplied as Supplementary Figure S2.",
+    "reason": "Describe all pancreas panels and supporting evidence.",
+    "comments": [
+      "1b",
+      "1c"
+    ],
+    "heading": false,
+    "anchor_index": 154,
+    "original_location": {
+      "ranges": [
+        {
+          "page": 21,
+          "start_line": 3,
+          "end_line": 14
+        }
+      ],
+      "start_text": "Cova integrates single-cell data across different sequencing platforms with high efficiency. (A)",
+      "end_text": "competing methods (ranging from 36s to 474s)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 4
+        }
+      ]
+    },
+    "original_location_text": "p. 21, lines 3–14",
+    "revised_location_text": "Supplementary Information, Figure S1, p. 4",
+    "placement": "Added after",
+    "relocated_to_supplementary": true
+  },
+  {
+    "id": "M29",
+    "index": 156,
+    "kind": "replace",
+    "original": "Figure 3. Preservation of Biological Heterogeneity During Integration",
+    "revised": "Figure 3. Preservation of Biological Heterogeneity During Integration",
+    "reason": "Renumber the retained HCL figure after insertion of pancreas.",
+    "comments": [
+      "1b"
+    ],
+    "original_location": {
+      "ranges": [
+        {
+          "page": 22,
+          "start_line": 2,
+          "end_line": 2
+        }
+      ],
+      "start_text": "Figure 3. Preservation of Biological Heterogeneity During Integration",
+      "end_text": "Figure 3. Preservation of Biological Heterogeneity During Integration"
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 24,
+          "start_line": 2,
+          "end_line": 2
+        }
+      ],
+      "start_text": "Figure 3. Preservation of Biological Heterogeneity During Integration",
+      "end_text": "Figure 3. Preservation of Biological Heterogeneity During Integration"
+    },
+    "original_location_text": "p. 22, line 2",
+    "revised_location_text": "p. 24, line 2",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M30",
+    "index": 157,
+    "kind": "replace",
+    "original": "Cova enables balanced data integration while maintaining critical biological signals. (A) Metric Analysis of Complex Datasets: Performance evaluation on a mixed dataset of Fetal Brain and Adult Liver cells, demonstrating Cova's ability to tune integration strength via the weight parameter. “# Cova” stands for “each batch was individually analyzed in Seurat, from counts to PCA” (as shown in Figure 4A). (B) UMAP Visualization: Dimensionality reduction plots comparing Cova and “# Cova” (at “W=0.1”) with CCA, RPCA, Harmony, and fastMNN, colored by Batch and Cell Type to visualize integration quality. Visual evidence showing that while tools like Harmony may over-correct and merge distinct biological groups (red circle; fetal brain vs. adult liver), “# Cova” maintains these differences. (C) Computational Speed: Run time comparison for the PB Human Cell Landscape (HCL) fetal brain and adult liver datasets (12,000 cells), highlighting Cova’s speed (2-4s) compared to competing methods (ranging from 30s to 619s).",
+    "revised": "Cova enables balanced data integration while maintaining critical biological signals. (A) Metric Analysis of Complex Datasets: Performance evaluation on a mixed dataset of Fetal Brain and Adult Liver cells, demonstrating Cova's ability to tune integration strength via the weight parameter. “# Cova” is a separate preprocessing analysis in which each batch was individually analyzed in Seurat, from counts to PCA (as shown in Figure 4A). (B) UMAP Visualization: Dimensionality reduction plots comparing Cova and “# Cova” (at “W=0.1”) with CCA, RPCA, Harmony, and fastMNN, colored by Batch and Cell Type to visualize integration quality. Visual evidence showing that while tools like Harmony may over-correct and merge distinct biological groups (red circle; fetal brain vs. adult liver), “# Cova” maintains these differences. (C) Computational Speed: Run time comparison for the PB Human Cell Landscape (HCL) fetal brain and adult liver datasets (12,000 cells), highlighting Cova’s speed (2-4s) compared to competing methods (ranging from 30s to 619s).",
+    "reason": "Make the HCL preprocessing distinction explicit and renumber its cross-reference.",
+    "comments": [
+      "2"
+    ],
+    "original_location": {
+      "ranges": [
+        {
+          "page": 22,
+          "start_line": 3,
+          "end_line": 14
+        }
+      ],
+      "start_text": "Cova enables balanced data integration while maintaining critical biological signals. (A) Metric",
+      "end_text": "(ranging from 30s to 619s)."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 24,
+          "start_line": 3,
+          "end_line": 13
+        }
+      ],
+      "start_text": "Cova enables balanced data integration while maintaining critical biological signals. (A) Metric Analysis",
+      "end_text": "competing methods (ranging from 30s to 619s)."
+    },
+    "original_location_text": "p. 22, lines 3–14",
+    "revised_location_text": "p. 24, lines 3–13",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M31",
+    "index": 160,
+    "kind": "replace",
+    "original": "Figure 4. Dynamic Integration and Reference Mapping Framework",
+    "revised": "Figure 4. Dynamic Integration and Reference Mapping Framework",
+    "reason": "Renumber the retained dynamic-mapping figure.",
+    "comments": [
+      "1b"
+    ],
+    "original_location": {
+      "ranges": [
+        {
+          "page": 23,
+          "start_line": 2,
+          "end_line": 2
+        }
+      ],
+      "start_text": "Figure 4. Dynamic Integration and Reference Mapping Framework",
+      "end_text": "Figure 4. Dynamic Integration and Reference Mapping Framework"
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 25,
+          "start_line": 2,
+          "end_line": 2
+        }
+      ],
+      "start_text": "Figure 4. Dynamic Integration and Reference Mapping Framework",
+      "end_text": "Figure 4. Dynamic Integration and Reference Mapping Framework"
+    },
+    "original_location_text": "p. 23, line 2",
+    "revised_location_text": "p. 25, line 2",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M32",
+    "index": 164,
+    "kind": "replace",
+    "original": "Figure 5. Implementation of AI-Assisted Workflows via RAG",
+    "revised": "Figure 5. Implementation of AI-Assisted Workflows via RAG",
+    "reason": "Renumber the retained RAG figure.",
+    "comments": [
+      "1b"
+    ],
+    "original_location": {
+      "ranges": [
+        {
+          "page": 24,
+          "start_line": 2,
+          "end_line": 2
+        }
+      ],
+      "start_text": "Figure 5. Implementation of AI-Assisted Workflows via RAG",
+      "end_text": "Figure 5. Implementation of AI-Assisted Workflows via RAG"
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 26,
+          "start_line": 2,
+          "end_line": 2
+        }
+      ],
+      "start_text": "Figure 5. Implementation of AI-Assisted Workflows via RAG",
+      "end_text": "Figure 5. Implementation of AI-Assisted Workflows via RAG"
+    },
+    "original_location_text": "p. 24, line 2",
+    "revised_location_text": "p. 26, line 2",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M33",
+    "index": 165,
+    "kind": "replace",
+    "original": "Cova facilitates Retrieval-Augmented Generation (RAG) for automated single-cell interpretation. (A) RAG Workflow Overview: Integration of 1.3 million cells from the Human Cell Landscape (HCL) on the server (15 minutes) to serve as a reference, allowing query samples (e.g., Mouse Brain) to be mapped and identified within 4 seconds. (B) Cluster Matching Distribution: Statistical distribution of the top 25 identified clusters for the query sample, showing a significant enrichment for \"fetal_brain\" clusters (Fisher’s Exact Test, P-value = 9.6 x10^-8). (C) LLM-Based Interpretation: Use of a Large Language Model (kimi-k2-thinking-turbo) to interpret Cova’s mapping results and accurately identify the tissue origin of the query dataset.",
+    "revised": "Proof-of-concept use of Cova in Retrieval-Augmented Generation (RAG). (A) RAG Workflow Overview: Integration of 1.3 million cells from the Human Cell Landscape (HCL) on the server (15 minutes) to serve as a reference, allowing query samples (e.g., Mouse Brain) to be rapidly mapped; these are historical timing measurements. (B) Cluster Matching Distribution: Distribution of the displayed top 25 reference-cluster assignments for the query sample (partial totals, not annotation accuracy), showing a significant enrichment for \"fetal_brain\" clusters (Fisher’s Exact Test, P-value = 9.6 x10^-8). (C) LLM-Based Interpretation: Use of a Large Language Model (kimi-k2-thinking-turbo) to interpret Cova’s mapping results and generate a tissue-associated interpretation. The developmental mouse-brain to fetal-brain match serves as a positive-control-style example; no comparison with alternative RAG workflows was performed.",
+    "reason": "Moderate the RAG legend while retaining its original artwork.",
+    "comments": [
+      "5"
+    ],
+    "original_location": {
+      "ranges": [
+        {
+          "page": 24,
+          "start_line": 3,
+          "end_line": 11
+        }
+      ],
+      "start_text": "Cova facilitates Retrieval-Augmented Generation (RAG) for automated single-cell",
+      "end_text": "the query dataset."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 26,
+          "start_line": 3,
+          "end_line": 12
+        }
+      ],
+      "start_text": "Proof-of-concept use of Cova in Retrieval-Augmented Generation (RAG). (A) RAG Workflow Overview:",
+      "end_text": "workflows was performed."
+    },
+    "original_location_text": "p. 24, lines 3–11",
+    "revised_location_text": "p. 26, lines 3–12",
+    "placement": "Replaced"
+  },
+  {
+    "id": "M34",
+    "index": 130,
+    "kind": "insert",
+    "original": "Hochgerner H, Zeisel A, Lönnerberg P et al. Conserved properties of dentate gyrus neurogenesis across postnatal development revealed by single-cell RNA sequencing. Nat Neurosci 2018;21(2):290–9. https://doi.org/10.1038/s41593-017-0056-2.",
+    "revised": "Hie B, Bryson B, Berger B. Efficient integration of heterogeneous single-cell transcriptomes using Scanorama. Nat Biotechnol 2019;37:685–691. doi:10.1038/s41587-019-0113-3.",
+    "reason": "Add the reference for the newly benchmarked Scanorama method.",
+    "comments": [
+      "1a"
+    ],
+    "heading": false,
+    "anchor_index": 130,
+    "bookmark": "M34",
+    "original_location": {
+      "ranges": [
+        {
+          "page": 18,
+          "start_line": 19,
+          "end_line": 21
+        }
+      ],
+      "start_text": "Hochgerner H, Zeisel A, Lönnerberg P et al. Conserved properties of dentate gyrus",
+      "end_text": "Nat Neurosci 2018;21(2):290–9. https://doi.org/10.1038/s41593-017-0056-2."
+    },
+    "revised_location": {
+      "ranges": [
+        {
+          "page": 20,
+          "start_line": 20,
+          "end_line": 21
+        }
+      ],
+      "start_text": "Hie B, Bryson B, Berger B. Efficient integration of heterogeneous single-cell transcriptomes using",
+      "end_text": "Scanorama. Nat Biotechnol 2019;37:685–691. doi:10.1038/s41587-019-0113-3."
+    },
+    "original_location_text": "p. 18, lines 19–21",
+    "revised_location_text": "p. 20, lines 20–21",
+    "placement": "Added before"
+  }
+]

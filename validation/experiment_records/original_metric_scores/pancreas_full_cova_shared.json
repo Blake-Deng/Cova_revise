@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_full_cova_shared",
+  "provenance": "62a6ebf1d390520609273c3432713c3954d19c2663d5bf5ec18d42f1895be98a",
+  "cells": 11416,
+  "dimensions": 50,
+  "shared_celltypes": ["alpha", "beta", "delta", "gamma"],
+  "seconds": 44.448999999999998,
+  "iLISI": 2.0229492711321893,
+  "cLISI": 1.0175596848379744,
+  "ASW_batch": 0.48263066547092159,
+  "ASW_celltype": 0.65665760268322071
+}

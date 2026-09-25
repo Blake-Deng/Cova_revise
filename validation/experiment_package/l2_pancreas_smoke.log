@@ -1,0 +1,12 @@
+Loading required package: Matrix
+2026-09-25 16:12:08 READ_INPUT pancreas 
+2026-09-25 16:12:10 START pancreas_pre1_post1_w05 
+[1] "2026-09-25 16:12:10 CST"
+[1] "fix missing genes and combine pca loadings ..."
+[1] "fix missing genes in scale.data and get pcs ..."
+[1] "calculate target operator..."
+[1] "calculate fit operator..."
+[1] "combine pcs ..."
+[1] "2026-09-25 16:12:11 CST"
+SMOKE_COMPARISON pancreas max_abs_error 5.551115e-16 relative_error 8.097322e-16 
+2026-09-25 16:12:13 DONE pancreas_pre1_post1_w05 

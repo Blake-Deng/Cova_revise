@@ -1,0 +1,96 @@
+Cova method-flow audit
+Sun Sep  6 21:42:59 CST 2026
+
+[L2 normalization and covariance target]
+.pca_fit<-function(input_list, weight=0.5, pc_num=50 ){
+    #################################
+    if(length(weight)<length(input_list)){ weight=rep(weight[1],length(input_list))}
+    ##################################
+    print(Sys.time())
+    #reticulate::use_python("/home/toolkit/alt/bin/python3.11", required = TRUE)
+    np <- reticulate::import("numpy")
+    result=.input2fixpc( input_list, pc_num )
+    fixpc_list = result$fixpc_list
+    fixpc_list = lapply(fixpc_list,function(x){return(.l2_norm(x))})
+    #####################
+    print('calculate target operator...')
+    fixpc_cov_list = lapply( fixpc_list, cov )
+    sum_cov=Reduce( "+", fixpc_cov_list )
+    sum_n=length(fixpc_cov_list)
+    target_cov = sum_cov / sum_n
+    ########################
+    target_eig <- eigen(target_cov)
+    target_op_p1 <- np$matmul( target_eig$vectors, diag(sqrt(pmax(target_eig$values, 0))) )
+    target_op <- np$matmul(target_op_p1, t(target_eig$vectors))
+    weighted_target_op_list <- lapply(1:length(input_list), function(i){return( weight[i] * target_op )} )
+    #####################
+    print('calculate fit operator...')
+    fixop_list=lapply(1:length(input_list),function(i){.fit_op(fixpc_list[[i]],weight[i],weighted_target_op_list[[i]])})
+    #####################
+    print('combine pcs ...')
+    compc_list = lapply(1:length(fixop_list), function(i){return(np$matmul(fixpc_list[[i]], fixop_list[[i]]))})
+    compc_list= lapply(compc_list,function(x){return(.l2_norm(x))})
+    compc=do.call(rbind, compc_list)
+    batch_list=lapply(1:length(fixop_list), function(i){return( rep(paste0('batch_',i), nrow(fixpc_list[[i]])))})
+    batch=do.call(c, batch_list)
+
+[weighted whitening/recoloring operator]
+    rn_scale = rownames(scale.data)
+    rn_rot   = rownames(used_rot)
+    common_genes = intersect(rn_scale, rn_rot)
+    fix_pc =  np$matmul( t(scale.data[common_genes, , drop = FALSE]) ,  used_rot[common_genes, , drop = FALSE] ) 
+    rownames(fix_pc)=colnames(scale.data)
+    colnames(fix_pc)=colnames(used_rot)
+    return(fix_pc)
+    }
+
+
+.fit_op = function(fix_pc, weight,  weighted_target_op){
+    np <- reticulate::import("numpy")
+    this_cov = cov(fix_pc)
+    this_eig <- eigen(this_cov)
+    whitening_op_p1 <- np$matmul( this_eig$vectors , diag(1/sqrt(pmax(this_eig$values, epsilon))) )
+    whitening_op <- np$matmul( whitening_op_p1, t(this_eig$vectors) )
+    this_op_p1 <- np$matmul( this_eig$vectors , diag(sqrt(pmax(this_eig$values, 0))) )
+    this_op <- np$matmul(  this_op_p1, t(this_eig$vectors) )
+    fit_op_p1 <-  whitening_op
+    fit_op_p2 <- (1-weight)*this_op + weighted_target_op
+    fit_op <- np$matmul( fit_op_p1 , fit_op_p2 )
+    return(fit_op)    
+    }
+
+
+
+.input2fixpc<-function( input_list, pc_num=30){
+    np <- reticulate::import("numpy")
+    pcl_list=lapply(input_list, function(x){return(x$loadings)})
+    vg_list=lapply(pcl_list, function(x){return( rownames(x) )})
+    all_vg=unique( Reduce(c, vg_list) )
+    ####################
+    print('fix missing genes and combine pca loadings ...')
+    fix_pcl_list=lapply(pcl_list, .fix_pcl, all_vg)
+    pcl=do.call(cbind, fix_pcl_list)
+    pcl_irlba=irlba::irlba(pcl, nv=pc_num)
+    used_rot = sweep( pcl_irlba$u, 2, pcl_irlba$d, "*"  )
+    #####################
+
+[reference projection]
+    result$weight=weight
+    return(result)
+    }
+
+
+.pca_pred<-function( scale.data, result, weight=0.5){
+    np <- reticulate::import("numpy")
+    print(Sys.time())
+    fixpc= .fix_pc( scale.data, result$rot )
+    fixpc= .l2_norm(fixpc)
+    weighted_target_op <- weight * result$target_op
+    fitop = .fit_op(fixpc, weight, weighted_target_op)
+    predpc= np$matmul(fixpc, fitop)
+    predpc= .l2_norm( predpc )
+    ########
+    finalpc=predpc
+    print(Sys.time())
+    return(finalpc)
+    }

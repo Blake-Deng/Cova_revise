@@ -1,0 +1,20 @@
+{
+  "mode": "smoke",
+  "scenario": "full",
+  "seed": 123,
+  "dimensions": 50,
+  "cells": 2405,
+  "genes": 2000,
+  "source_sha256": "97e6dfd65553e4d10aa3ef5d904362970a75c677c31d70fabc9234191a09db8c",
+  "genes_sha256": "cc94c5b433a0d3a57be9032d6ef187153ccdfe97bedc7ff9350720d14f6d5d7f",
+  "rules": {},
+  "input_note": "Supplied counts layer retained without rounding. Some technologies have fractional values; not verified raw integer counts.",
+  "normalization": "log1p(10000 * supplied_count / selected_gene_library_size)",
+  "files": {
+    "counts.mtx": "52c31897147049eb340b83adc48d6f6532c5ebd8956dcb776440b072b78d5560",
+    "cells.txt": "4e145b397d70489e5089030c0e97f877c73b35563edefff272fca615f823004b",
+    "genes.txt": "cc94c5b433a0d3a57be9032d6ef187153ccdfe97bedc7ff9350720d14f6d5d7f",
+    "metadata.csv": "327d6a4727fcd64514ee53644b8c8b439a48984540fb4aa0e1f84d732ca912b3",
+    "input.h5ad": "2e633a7b5bc0e16b697f8d6718bd9b43347863e3903621be6f13d786f360473d"
+  }
+}

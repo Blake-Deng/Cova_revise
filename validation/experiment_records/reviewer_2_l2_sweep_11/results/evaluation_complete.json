@@ -1,0 +1,77 @@
+{
+  "completed_utc": "2026-09-12T10:01:27.500618+00:00",
+  "dimensions": 30,
+  "evaluator_sha256": "cb7eb67772ef0a4be6211291038b8c56f9dd1a22cb0cb6d9d5e958a2b54abc91",
+  "metadata": {
+    "metadata": {
+      "PBMC": {
+        "cells": 10434,
+        "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_2_l2_sweep_11/results/metadata/PBMC_metadata.csv",
+        "sha256": "be773d9e7eae5f13eee382ed76b9920a18205f725f57d6ca4d57860c77635121"
+      },
+      "pancreas": {
+        "cells": 16382,
+        "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_2_l2_sweep_11/results/metadata/pancreas_metadata.csv",
+        "sha256": "640ceda838918c217c9808fe99b4e4bd9dc21bc7db79b32f2ab0a841b73d46c4"
+      }
+    },
+    "source_files": {
+      "PBMC": {
+        "bytes": 669387,
+        "mtime_ns": 1788749553104798525,
+        "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_2_l2_ablation/pbmc_metadata.csv"
+      },
+      "pancreas": {
+        "bytes": 315955785,
+        "mtime_ns": 1788673562851267074,
+        "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/downloads/human_pancreas_norm_complexBatch.h5ad"
+      }
+    }
+  },
+  "new_embeddings": 48,
+  "notes": [
+    "Every curve point is a measured result; no interpolation was used.",
+    "This table uses the original 30-PC L2 ablation, separate from the 50-PC matched pancreas benchmark.",
+    "Weights are sensitivity settings, not independent biological replicates.",
+    "At weight 0 the covariance correction reduces approximately to identity; enabled pre/post L2 still applies.",
+    "All six metrics are scaled scIB scores with higher values preferred; these are not raw historical LISI values.",
+    "PBMC isolated-label metrics were not evaluated and remain blank.",
+    "Original 0.1/0.5/1.0 and added 0.3/0.7 scores are reused; 0.0/0.2/0.4/0.6/0.8/0.9 are newly evaluated.",
+    "Existing result provenance is audited retrospectively against CSV/checkpoint values and exported cell IDs; new checkpoints are hash-bound before evaluation."
+  ],
+  "reused_embeddings": 40,
+  "reused_sources": [
+    {
+      "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_2_l2_ablation/results/ablation_metrics.csv",
+      "rows": 24,
+      "sha256": "7cfb7bb9cfe28362814bdf8548285f3da19b48a9b1d499460d5540ae6b48089b"
+    },
+    {
+      "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_2_l2_ablation_extra/results/extra_metrics_pbmc.csv",
+      "rows": 8,
+      "sha256": "9244602a32b51d2472453579db7840499d3f99bd4080e962cd3e2f1febf333a8"
+    },
+    {
+      "path": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_2_l2_ablation_extra/results/extra_metrics_pancreas.csv",
+      "rows": 8,
+      "sha256": "ec1ff4c93db3a95d3b9d0f669f9d35aa3f6c630d7c3ca8f9a38bc16a483c30c6"
+    }
+  ],
+  "rows": 88,
+  "status": "complete",
+  "table_sha256": "9ddb9fe38a83dff526351244a218ed93a94893c6af0990773236e0c147a00d7a",
+  "weights": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "wrapper_sha256": "9198655b48e9f3386186147961933f67d61a22674c1607f3e5ae2e57838b160e"
+}

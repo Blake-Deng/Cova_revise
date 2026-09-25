@@ -1,0 +1,50 @@
+{
+  "method": "scvi",
+  "input_directory": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/input",
+  "sha256": {
+    "embedding": "9a7140537f370d15dd396de3c950c013596e6e9d1c70063a0a6af57a487ecff1",
+    "metadata": "6177735b78a58b011a95d71400caf57c6def5a9f8745c77ed94120fcf82b036a",
+    "genes": "cc94c5b433a0d3a57be9032d6ef187153ccdfe97bedc7ff9350720d14f6d5d7f",
+    "evaluator": "3ff1563b4c5d01d5884a8fd6f1eab8c0a71196fb3720f859d688592c8b4a911f",
+    "evaluation_common": "cb7eb67772ef0a4be6211291038b8c56f9dd1a22cb0cb6d9d5e958a2b54abc91"
+  },
+  "protocol": {
+    "dimensions": 50,
+    "lisi_graph_neighbors": 15,
+    "lisi_k0": 90,
+    "leiden_graph_neighbors": 90,
+    "leiden_resolutions": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0
+    ],
+    "cross_type_neighbors": 30,
+    "cross_type_metric": "euclidean",
+    "cross_type_self_excluded": true,
+    "rare_fraction_threshold": 0.01
+  },
+  "evaluation_id": "305d31b85015346d3bcf22cb02ba93a469a60e18b9156a53c30efd640cde34ae",
+  "status": "complete",
+  "cells": 13755,
+  "dimensions": 50,
+  "celltypes": 14,
+  "finished_at": "2026-09-11T07:30:37.374697+00:00",
+  "output_sha256": {
+    "metrics.json": "e51289b2efc7e85d440618d1da2f6f35e4a6031c85db477ca88348aba01d1276",
+    "per_celltype_metrics.csv": "780e63292949f33a94294c9a89b76b34732a0f3acd6b249001cbd4d7619fca22",
+    "celltype_batch_counts.csv": "f26f4858f3038b640178522abf511dfb4bc0251fddd8e870ccdb528fd0638ee9"
+  },
+  "validation": {
+    "finite_metrics": true,
+    "isolated_aggregate_agrees_with_per_type": true,
+    "exact_cell_ID_set": true,
+    "self_neighbors_excluded": true
+  }
+}

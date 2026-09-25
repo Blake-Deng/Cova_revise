@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_controlled_mnn_shared",
+  "provenance": "33ece2eafef0b751f30f48d81d2959747810b7fbd23ea8faa464e3e7ad4274af",
+  "cells": 9662,
+  "dimensions": 50,
+  "shared_celltypes": ["alpha", "beta"],
+  "seconds": 37.560000000000002,
+  "iLISI": 2.8027188717609421,
+  "cLISI": 1.0100589066519372,
+  "ASW_batch": 0.46452443960441614,
+  "ASW_celltype": 0.69463493834470758
+}

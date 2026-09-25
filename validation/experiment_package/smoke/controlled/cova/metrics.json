@@ -1,0 +1,61 @@
+{
+  "method": "cova",
+  "evaluation_id": "cff8f275e2fdb469903ea83768a8ce6a6940aa4f5de961a8d642b8467e31264d",
+  "cells": 1913,
+  "dimensions": 50,
+  "iLISI": 0.4498556480609268,
+  "cLISI": 0.9983937278061817,
+  "ASW_batch": 0.8586778888515969,
+  "ASW_celltype": 0.6553223062324887,
+  "isolated_F1": 0.8158113730929265,
+  "isolated_ASW": 0.6095020665918588,
+  "input_directory": "/tmp/cova_release_smoke_20260925/Cova-main/reviewer_work/reviewer_1b_matched_overlap/smoke/controlled/input",
+  "sha256": {
+    "embedding": "00a82740799ac0e2a29317cb717034b2ba141134b31462630ac1ffaa338b967c",
+    "metadata": "75a6ddaea0bf529fdaa77c1f5c7ec62c409e057eefc5855bf3516464f7a9dc1b",
+    "genes": "cc94c5b433a0d3a57be9032d6ef187153ccdfe97bedc7ff9350720d14f6d5d7f",
+    "evaluator": "3ff1563b4c5d01d5884a8fd6f1eab8c0a71196fb3720f859d688592c8b4a911f",
+    "evaluation_common": "cb7eb67772ef0a4be6211291038b8c56f9dd1a22cb0cb6d9d5e958a2b54abc91"
+  },
+  "protocol": {
+    "dimensions": 50,
+    "lisi_graph_neighbors": 15,
+    "lisi_k0": 90,
+    "leiden_graph_neighbors": 90,
+    "leiden_resolutions": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0
+    ],
+    "cross_type_neighbors": 30,
+    "cross_type_metric": "euclidean",
+    "cross_type_self_excluded": true,
+    "rare_fraction_threshold": 0.01
+  },
+  "shared_celltypes": [
+    "alpha",
+    "beta"
+  ],
+  "shared_cells": 680,
+  "shared_iLISI": 0.4398671533422147,
+  "shared_ASW_batch": 0.9013883920678141,
+  "shared_status": "complete",
+  "population_summary": {
+    "celltypes": 14,
+    "batch_exclusive": 2,
+    "shared_all_batches": 2,
+    "partially_overlapping": 10,
+    "rare_below_1pct": 1,
+    "scib_isolated_types": [
+      "acinar",
+      "delta"
+    ]
+  }
+}

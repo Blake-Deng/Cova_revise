@@ -1,0 +1,29 @@
+{
+  "mode": "full",
+  "pid": 355,
+  "started": "2026-09-11T14:57:12.217247",
+  "total": 16,
+  "concurrency": 12,
+  "complete": [
+    "full/scanorama",
+    "full/pca",
+    "full/cova",
+    "full/harmony",
+    "full/mnn",
+    "full/rpca",
+    "controlled/pca",
+    "controlled/harmony",
+    "controlled/scanorama",
+    "controlled/rpca",
+    "full/scvi",
+    "controlled/cova",
+    "full/cca",
+    "controlled/mnn",
+    "controlled/cca",
+    "controlled/scvi"
+  ],
+  "failed": [],
+  "state": "complete",
+  "finished": "2026-09-11T15:30:40.201375",
+  "protocol_sha256": "b85a21f5a65cf167a326d2707861d8fd3aa2f48f9a4d9304c57f3157fd8f9690"
+}

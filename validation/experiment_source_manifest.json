@@ -1,0 +1,2466 @@
+[
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/01_method_environment_check.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/01_method_environment_check.sh",
+    "sha256": "1133c2ce2617841774a51d7041a59880a996d24dd3525f19438dc2885e8531fe",
+    "bytes": 1062,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/03_validate_pancreas.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/03_validate_pancreas.py",
+    "sha256": "caf3311afe27a1f456a3bf204542dd3d29a482a9d1397395e292f4dd2683f5f3",
+    "bytes": 1098,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/analyze_celltypes.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/analyze_celltypes.py",
+    "sha256": "22cc9e9006d5ffb8e1758a1590039242c77eb7a618d6b32abbf9ed229e918e90",
+    "bytes": 4802,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/analyze_celltypes.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/analyze_celltypes.sh",
+    "sha256": "56604d0b6a89eb77a57a3aa83aac0702ebc1562ed7f9f6607c717f21e924364c",
+    "bytes": 270,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/evaluate_pancreas.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/evaluate_pancreas.py",
+    "sha256": "7d391782a9c4e54ee3ce92053d2e2d751035aecc0089c7bb0d17f678a3ddac3f",
+    "bytes": 1517,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/evaluate_pancreas.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/evaluate_pancreas.sh",
+    "sha256": "28be1e533d12940ea0c65eced590764179087c48680ed65042539496c39b76a3",
+    "bytes": 294,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/export_pancreas_for_r.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/export_pancreas_for_r.py",
+    "sha256": "4f7639eac94b67ce4223f0c0ae33da482662ac9f0e087df2230475c751d27fd3",
+    "bytes": 743,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/export_pbmc_benchmark.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/export_pbmc_benchmark.R",
+    "sha256": "7d86dc78bb54cfc5dfe913f7624fae26fbf8e83455273623f1b35206ccfb302f",
+    "bytes": 1621,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/export_r_embeddings.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/export_r_embeddings.R",
+    "sha256": "f0a2ce769859477f41f115cd00dd66e9396489e277fc0450843f208682de4fd1",
+    "bytes": 403,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/inventory.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/inventory.sh",
+    "sha256": "3999fdc6ab229f1497bb8e7b0cb90ee2f7876641b92c8ffc64005aeb0fd78c37",
+    "bytes": 1450,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/postprocess_reviewer1a.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/postprocess_reviewer1a.sh",
+    "sha256": "61ac9aa7dfd201ac67b2c37441544736f6fdec5ea8ce420dfa2f6801d3cccaea",
+    "bytes": 992,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/run_cova_pancreas.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/run_cova_pancreas.R",
+    "sha256": "04c83dc7db6b3e0f6f9d4fb26313d002a7016b12dc7cfce95a8ae6974708dea0",
+    "bytes": 2018,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/run_pbmc_benchmark.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/run_pbmc_benchmark.py",
+    "sha256": "b522589346272e3fc6e35f0ec20db5539136d60ca0ce592785e0141752abe76c",
+    "bytes": 3427,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/run_pbmc_benchmark.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/run_pbmc_benchmark.sh",
+    "sha256": "39bd55f62afa3ca994578cda87be6d4addb789300c06cf98060def80a3abc6a3",
+    "bytes": 343,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/run_pbmc_scvi.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/run_pbmc_scvi.py",
+    "sha256": "b572042edd3796f1e7ce4d62cb5464af63518e9b5dd4eae9345ef1b9520abbc8",
+    "bytes": 2501,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/run_python_methods.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/run_python_methods.py",
+    "sha256": "7cfd35c91c4e6205b73561fea765eab46a7e0453ba5081dcfd61056e1b749a65",
+    "bytes": 1886,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/run_python_methods.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/run_python_methods.sh",
+    "sha256": "3ec8a8e419b5aa2f90d16cebc33ff0c9a7b341d39d03a064ba9eee62e5861547",
+    "bytes": 465,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/run_r_baselines.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/run_r_baselines.R",
+    "sha256": "92a16c67ba47b95c713bac46b909b07a0dcc0429e963700472733cbfe4030f2c",
+    "bytes": 2111,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/run_scvi.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/run_scvi.py",
+    "sha256": "9e3ef53b59bff7c560f1a31729e3b656f368c4dc0fca59b8f02ea858728934d9",
+    "bytes": 1253,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/run_scvi.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1a_state_of_art/run_scvi.sh",
+    "sha256": "a585353a3e48b6a5ca123543d41e6657005d6b9fe701ede8712d09f39a86d665",
+    "bytes": 479,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/evaluate_method.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/evaluate_method.py",
+    "sha256": "3ff1563b4c5d01d5884a8fd6f1eab8c0a71196fb3720f859d688592c8b4a911f",
+    "bytes": 15209,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/export_features.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/export_features.R",
+    "sha256": "718b6db3539248f6166b6c2c5d9c8b4a5f9287f26104e27886a05711a5647841",
+    "bytes": 1942,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/handoff_queue.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/handoff_queue.py",
+    "sha256": "d994bf00abdd88d3a008cdc7e2a6a6fd0b9e440d64807538c84f9b64d65f1000",
+    "bytes": 2563,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/launch_tmux.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/launch_tmux.sh",
+    "sha256": "ed278ae1192ce40a97736d8665f14e1ab2efa14fb7f4ce8b385c74bc3d445e53",
+    "bytes": 1032,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/prepare_data.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/prepare_data.py",
+    "sha256": "630e6956bd22f466e3856ebcb7074ec61a38ced7bb4a73e369d4ba40862ae23f",
+    "bytes": 5495,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_detached.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_detached.sh",
+    "sha256": "b2c979a9e9ce67e2b37e3a767e7b45043cfa4a6e1fcf197a8e41ced533a62865",
+    "bytes": 217,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_python_method.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_python_method.py",
+    "sha256": "9cbf0ffe67ed4891292f23d52ddd885df137a09aa7a6324e1d56e232f8fe37df",
+    "bytes": 4456,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_queue.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_queue.py",
+    "sha256": "aa4760520d810b717f46d920bda1f9fe2abf7776d7971c5a0db1188db7eae2c7",
+    "bytes": 6286,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_queue.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_queue.sh",
+    "sha256": "6673d69ee2099516412411cc347b991237bf883dc6bcf5edf92ca46562507f91",
+    "bytes": 478,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_r_method.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_r_method.R",
+    "sha256": "951c7eb6564ee48b23b9ee3f522ec194210cbc055e120dc506d3fa4d3c4d1b68",
+    "bytes": 15331,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation/analyze_l2_effects.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation/analyze_l2_effects.py",
+    "sha256": "4b9ce18051ebb36790c52acd57857a01c1260ecae006b1b503be87de8d56ef3c",
+    "bytes": 3190,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation/analyze_l2_effects.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation/analyze_l2_effects.sh",
+    "sha256": "42c661ab50f7224798144699ed4bc9b2f28a8103ffff15e47c24051b5ea3404c",
+    "bytes": 253,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation/evaluate_l2_ablation.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation/evaluate_l2_ablation.py",
+    "sha256": "becceb35858237a0b4b229695464149f5d951169c95d22c41a8e4da412916a42",
+    "bytes": 2645,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation/evaluate_l2_ablation.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation/evaluate_l2_ablation.sh",
+    "sha256": "b01db28f09995acef442e1952a36a4ade31b3c94de7737785909aee616220b29",
+    "bytes": 475,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation/export_embeddings.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation/export_embeddings.R",
+    "sha256": "1c5547c47cc3b2d968c082628b7510ad6b05b503783439769793bc0cc588d9cc",
+    "bytes": 1066,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation/export_pbmc_meta.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation/export_pbmc_meta.R",
+    "sha256": "6054e4f126c766cd925206f46b47efcaeff3d7613ae140db339b67f4b7118f6a",
+    "bytes": 392,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation/run_l2_ablation.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation/run_l2_ablation.R",
+    "sha256": "856f31670af32ca6b1f6286730c64a5e60ba90e2980e3bdf170fdd8e1316da4b",
+    "bytes": 2384,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation/run_l2_ablation.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation/run_l2_ablation.sh",
+    "sha256": "d0e6e4e271ef4417286db986b82c7432099a8546303aaaec22cbcb19e016902c",
+    "bytes": 401,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation_extra/evaluate_extra.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation_extra/evaluate_extra.py",
+    "sha256": "925a7fc7c604339e0e7a94f716059b47947798eee93dc80ae2e3175c8bbead4d",
+    "bytes": 1998,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation_extra/run_eval_parallel.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation_extra/run_eval_parallel.sh",
+    "sha256": "8726fd96cb77654a473cb7e8cb8a411ab51d32d1354f4fe926d213294ac3c19e",
+    "bytes": 564,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_ablation_extra/run_extra.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_ablation_extra/run_extra.R",
+    "sha256": "2131b583ba091ff1979f8e053714a03ab36c83f90c11789333690e77846cac92",
+    "bytes": 2567,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_sweep_11/evaluate_sweep.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_sweep_11/evaluate_sweep.py",
+    "sha256": "9198655b48e9f3386186147961933f67d61a22674c1607f3e5ae2e57838b160e",
+    "bytes": 19771,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_sweep_11/package_results.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_sweep_11/package_results.py",
+    "sha256": "9fc7896609bdc544b8ffbf3b3d7b1d8e8be54ffec76a4ff1c999a723fdc7f597",
+    "bytes": 4912,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_sweep_11/run_pancreas_early.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_sweep_11/run_pancreas_early.sh",
+    "sha256": "662c5f7a64163daf6351c40fcddb63306dc04b4178a716af959873eafecddb24",
+    "bytes": 704,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_sweep_11/run_pipeline.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_sweep_11/run_pipeline.sh",
+    "sha256": "b2faae9f3fd142b2afbbe782f97da34faa16006ceef97cd82362b0ab1c6c911c",
+    "bytes": 1501,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_sweep_11/run_weights.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_sweep_11/run_weights.R",
+    "sha256": "0f030280fcc4ff979fe1ad74980e295ac077c4e910384679b6380f1c1808b4f3",
+    "bytes": 3475,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_3_method_clarity/audit_method_flow.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_3_method_clarity/audit_method_flow.sh",
+    "sha256": "82193f72843848eea464e9ae5d6494e271ffc3e3cac386f36b82dd48ef8d7153",
+    "bytes": 489,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_4_weight_guidance/summarize_weight_results.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_4_weight_guidance/summarize_weight_results.sh",
+    "sha256": "43597bb6aba7d3bc1ef36d2cd2e32cd6cf2ac804e1585f3ff908a822f9d9bd27",
+    "bytes": 823,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_5_rag_scope/audit_rag_outputs.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_5_rag_scope/audit_rag_outputs.sh",
+    "sha256": "c6aa9755687533ca45b008d49a413bd50d083790606973251a6edf517afbd574",
+    "bytes": 889,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_weight_sweep_11/build_presentation.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_weight_sweep_11/build_presentation.py",
+    "sha256": "3cedf422a95f6f72b8931cd1bc8ec3d4b338ec5ad6fe084ba725f960497321d5",
+    "bytes": 16410,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_weight_sweep_11/finalize.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_weight_sweep_11/finalize.py",
+    "sha256": "a46882aa69627edca49321a7bf52a7581a9fb53d22ed11e13380ad6d82d339c2",
+    "bytes": 5933,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_weight_sweep_11/render_author_curves.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_weight_sweep_11/render_author_curves.R",
+    "sha256": "5fffd01ab9885b0dc1e2f788b6eba733e0969999804d08500c7c7dae95cd2ad1",
+    "bytes": 5337,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_weight_sweep_11/run_all.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_weight_sweep_11/run_all.sh",
+    "sha256": "a147d81b5c33f92a9a1fca97af226d6a1a2c6963bbed47481e842bb1e418ceae",
+    "bytes": 1124,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_review_pack/author_templates.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_review_pack/author_templates.R",
+    "sha256": "c96ab455ef5daad66f36ca4c789c7bb3339b5a4c1c4ea2b41c4ca0454aa4c059",
+    "bytes": 2769,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_review_pack/compute_umap.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_review_pack/compute_umap.R",
+    "sha256": "5e8edbef77f83506b56ceefce0302030e17062cc34084f4388888e22a34eb153",
+    "bytes": 1054,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_review_pack/prepare.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_review_pack/prepare.py",
+    "sha256": "8f648eb7054e7a32ec4301eb2eacd3aed82d57ba4d8471bd5c3567ad2239c455",
+    "bytes": 7350,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_review_pack/redraw.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_review_pack/redraw.sh",
+    "sha256": "7d620dd960f00fe0c7614b7bec47678f066323df1a158bab5e8e95d3c6c99f40",
+    "bytes": 320,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_review_pack/render_author.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_review_pack/render_author.R",
+    "sha256": "29814aa17ad8743c5c57ed303b8b134ce7bd98af62b31c25c3fac4cc937822e7",
+    "bytes": 13013,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_review_pack/report.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_review_pack/report.py",
+    "sha256": "2babfe6bf0e2860345d70a295043a05e0915d0eba2e866cdc35126b38539cca8",
+    "bytes": 24943,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_editable_ppt/build_presentation.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_editable_ppt/build_presentation.py",
+    "sha256": "d43f8bf19380b9283469b22b8e20375786534feb2ef1a6f1725f5fa5bd788b93",
+    "bytes": 28296,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_editable_ppt/finalize.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_editable_ppt/finalize.py",
+    "sha256": "a3070b3f54c503983a7ea115926d013cd80bcd1cb12b872a4c4a986dafa0b9ab",
+    "bytes": 3554,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_editable_ppt/umap_assets.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_editable_ppt/umap_assets.R",
+    "sha256": "c19c525a481fd674073e274c848ff2e84bdb30c74973bf620fcd9a102e0ea22b",
+    "bytes": 3591,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/evaluation_common.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/evaluation_common.py",
+    "sha256": "cb7eb67772ef0a4be6211291038b8c56f9dd1a22cb0cb6d9d5e958a2b54abc91",
+    "bytes": 3922,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/evaluation_env.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/evaluation_env.sh",
+    "sha256": "6cb8552b2b24f9cb8d71b81e2015985dacb659659193b1ff83b02da507cdba5b",
+    "bytes": 653,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/verify_metric_environment.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/verify_metric_environment.py",
+    "sha256": "0a7448a7ef947abd2065ca31d80182581dd68a72b79bf487a6998ffe30c1e448",
+    "bytes": 1005,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/resume_reviewer_jobs.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/resume_reviewer_jobs.sh",
+    "sha256": "8d66633eee0d24128fbaa5ccf1c18b7a5e42bb077c91937fa58572e5507ff95c",
+    "bytes": 2909,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/install_resume_cron.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/install_resume_cron.sh",
+    "sha256": "8a39291dc886853b207970803bffa15108d11e4d1996d78048922ad7984bbca5",
+    "bytes": 325,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/cova.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/cova.R",
+    "sha256": "93b9f6948b98f91b6d9af4e0d330ed21aeff484e7716dc17f4debfb4de74071c",
+    "bytes": 7790,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step01_pbmcsca_prepare.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step01_pbmcsca_prepare.R",
+    "sha256": "e82e26ed9762f0a2630276eb5eb1e460739a74b9d17395d604568a293bbf65a9",
+    "bytes": 714,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step02_pbmcsca_otherTools.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step02_pbmcsca_otherTools.R",
+    "sha256": "499eda02061d1de1a36555cf26d787d265e2bed8eddeae752f1fb44da8481f29",
+    "bytes": 1524,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step03_pbmcsca_coval.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step03_pbmcsca_coval.R",
+    "sha256": "f757004e4ac534c2cf925eccfdbe1bde510ffe77d39a5453dbb67837810942b6",
+    "bytes": 9394,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step04_hcl_liverAndBrain.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step04_hcl_liverAndBrain.R",
+    "sha256": "6a1fa3a23626d6cf2bc5cd6269697ec6ba38423eefc4592a003dd4b383cf4ca7",
+    "bytes": 3265,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step05_hcl_liverAndBrain_coval.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step05_hcl_liverAndBrain_coval.R",
+    "sha256": "79615f3f70386a59bb02a28223467646215339fe7408c5e85bad976930ebe592",
+    "bytes": 11328,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step06_hcl_liverAndBrain_cova_add.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step06_hcl_liverAndBrain_cova_add.R",
+    "sha256": "873d6e55320cd5e907221b23e7828b7168fc0fa790264f356ff0cc5970e46d2e",
+    "bytes": 3003,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step07_ai_prepare.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step07_ai_prepare.R",
+    "sha256": "ba27c9efcafd12c612550b0e0e59d79217c6ace7826d8c0394e65a0b278d46a0",
+    "bytes": 615,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step08_ai_run.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step08_ai_run.R",
+    "sha256": "86f104e390caf0133da6d70fcd7af807098f9f61eba59bf2121422dad9d274c0",
+    "bytes": 737,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step09_ai_drawUmap.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step09_ai_drawUmap.py",
+    "sha256": "cc92df1253ab6042c2b37b18ff14356f6b9620f518b01127c98adf24a3257b44",
+    "bytes": 1312,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step10_ai_hcl_buildIndex.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step10_ai_hcl_buildIndex.R",
+    "sha256": "bf3cac2ce8405d20df933a1ea2f7b39c212c0aaaa07333f853da9c6bd4c61b29",
+    "bytes": 829,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/src/step11_ai_hcl_query.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/src/step11_ai_hcl_query.R",
+    "sha256": "6d1887f22c04dbef34ec5fa764575c178a76e19ac330f13808ddc6582d762293",
+    "bytes": 1953,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reproduce/audit.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduce/audit.R",
+    "sha256": "115f896bc503c68695ac1c76dca03a36f00d6c75caafc32006c3fc24f9f48bcd",
+    "bytes": 2551,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reproduce/diagnose_special_lisi.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduce/diagnose_special_lisi.R",
+    "sha256": "7f1b1599cd84d037572d92345c97fe2b54fe31d26fa541da8b279ebe22515bdc",
+    "bytes": 3757,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reproduce/hcl_repair.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduce/hcl_repair.R",
+    "sha256": "1716a17a02370219a8bd6e80710d05d83b8099b03fabcef44cd30e8b2e6e3ba0",
+    "bytes": 7737,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reproduce/hcl_repair.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduce/hcl_repair.sh",
+    "sha256": "86a16684a7190e14c08e4c429c6596d9168f1fcaad29c44a104dcf6c23a99a57",
+    "bytes": 1441,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reproduce/homologs.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduce/homologs.sh",
+    "sha256": "b5c9c4f32facdcbe13bcc937151421006ddba0f091aa42aa2bc08f0cd73c5184",
+    "bytes": 716,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reproduce/queue.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduce/queue.sh",
+    "sha256": "ee73df8109d07c2c017d8609abb3cd45dfb59af35817eb25b7cb7df279d079f0",
+    "bytes": 3984,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reproduce/stage.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduce/stage.R",
+    "sha256": "36bb08facc8f702632040301f7dcdfcec18471cdc7cf82964470e7fc65e7f3cd",
+    "bytes": 6313,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reproduce/trace_special_sources.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduce/trace_special_sources.py",
+    "sha256": "ce4e8a91a57a9a8b698a46c192998e040ad8354a7f2e0873c3c92ec9e8e58029",
+    "bytes": 1653,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reproduce/umap.sh",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduce/umap.sh",
+    "sha256": "4ad6f92c61bcb901ddbced3e8dbcd9d2f104b8dead773284b6e0546091f12a8a",
+    "bytes": 373,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step01_executed.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step01_executed.R",
+    "sha256": "f8ddf5ecf70815c7fc52f364e5854ece58576682392c74a404a199c09b6e3efa",
+    "bytes": 803,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step01_session_end.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step01_session_end.txt",
+    "sha256": "acaa31ef93d1555baee506809927d32d05dc0b306f1a2e53a13371761daf8039",
+    "bytes": 7526,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step01_session_start.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step01_session_start.txt",
+    "sha256": "dbb8caa08265e454b95d15b27b014901d1f68200f4cc1d71e6ba19433fb7f889",
+    "bytes": 3082,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step02_executed.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step02_executed.R",
+    "sha256": "1e029647afc9db0b1a4d5a3ab1f4da424d4ede8938651136daf15ce42d82c266",
+    "bytes": 1492,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step02_session_end.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step02_session_end.txt",
+    "sha256": "02b57e69de40902aed9ae2d2ace465339a978aee6057e1f0afeeab34c983ee3b",
+    "bytes": 5033,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step02_session_start.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step02_session_start.txt",
+    "sha256": "d50b6e2fea1c0a2b4c3d351f9955cff031ee869d7a10b57dc4a9c0b8c0cb06c2",
+    "bytes": 3000,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step03_executed.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step03_executed.R",
+    "sha256": "81ef0df94781d3c7daee3bd5cd2f8402ade147cdf6f5c0f041f49af7d28d1f44",
+    "bytes": 9638,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step03_session_end.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step03_session_end.txt",
+    "sha256": "5e7d75234f50c27040faf55fc360ac335c8c321fcab813fe80c35e7ea5de7036",
+    "bytes": 5871,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step03_session_start.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step03_session_start.txt",
+    "sha256": "d50b6e2fea1c0a2b4c3d351f9955cff031ee869d7a10b57dc4a9c0b8c0cb06c2",
+    "bytes": 3000,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step06_executed.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step06_executed.R",
+    "sha256": "69aea9b021bf069fe3af1c7b2c6808bdb2579186e91fbf4d6f918484202b644a",
+    "bytes": 3151,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step06_session_end.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step06_session_end.txt",
+    "sha256": "1d92787001c76511e306a55a27d28996834e9611b0980ce571d55601536f4d14",
+    "bytes": 3536,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step06_session_start.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step06_session_start.txt",
+    "sha256": "d50b6e2fea1c0a2b4c3d351f9955cff031ee869d7a10b57dc4a9c0b8c0cb06c2",
+    "bytes": 3000,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step07_session_end.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step07_session_end.txt",
+    "sha256": "d50b6e2fea1c0a2b4c3d351f9955cff031ee869d7a10b57dc4a9c0b8c0cb06c2",
+    "bytes": 3000,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step07_session_start.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step07_session_start.txt",
+    "sha256": "d50b6e2fea1c0a2b4c3d351f9955cff031ee869d7a10b57dc4a9c0b8c0cb06c2",
+    "bytes": 3000,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step08_session_end.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step08_session_end.txt",
+    "sha256": "d50b6e2fea1c0a2b4c3d351f9955cff031ee869d7a10b57dc4a9c0b8c0cb06c2",
+    "bytes": 3000,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step08_session_start.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step08_session_start.txt",
+    "sha256": "d50b6e2fea1c0a2b4c3d351f9955cff031ee869d7a10b57dc4a9c0b8c0cb06c2",
+    "bytes": 3000,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step10_session_end.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step10_session_end.txt",
+    "sha256": "d50b6e2fea1c0a2b4c3d351f9955cff031ee869d7a10b57dc4a9c0b8c0cb06c2",
+    "bytes": 3000,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step10_session_start.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step10_session_start.txt",
+    "sha256": "d50b6e2fea1c0a2b4c3d351f9955cff031ee869d7a10b57dc4a9c0b8c0cb06c2",
+    "bytes": 3000,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step11_session_end.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step11_session_end.txt",
+    "sha256": "39b9500373459790fbafe0fd42daadbbc54da56bbc46f3afbfef3536c6a7fc57",
+    "bytes": 3555,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reproduction/provenance/step11_session_start.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reproduction/provenance/step11_session_start.txt",
+    "sha256": "d50b6e2fea1c0a2b4c3d351f9955cff031ee869d7a10b57dc4a9c0b8c0cb06c2",
+    "bytes": 3000,
+    "role": "original reproduction provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/code/aggregate.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/original_metrics_20260920/code/aggregate.py",
+    "sha256": "b3a7b35df935a4c9f23468e74e039c96c604c8ad5dd7a5c0a9590ce2afb60d31",
+    "bytes": 10068,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/code/audit_release.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/original_metrics_20260920/code/audit_release.py",
+    "sha256": "a431b1c06638daa11c655d4a83dbdf7013b3743e9be32e150219b7d2e50db76b",
+    "bytes": 8292,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/code/prepare_documents.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/original_metrics_20260920/code/prepare_documents.py",
+    "sha256": "6149559aabbd9be98a495f44c801db44f1977eec27246486a10aea3693ca17df",
+    "bytes": 10151,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/code/render_updated_figures.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/original_metrics_20260920/code/render_updated_figures.py",
+    "sha256": "2d1576050e367bc24a82ce5fabb3c09b818314711b064947e1bd926052ca9fa4",
+    "bytes": 4037,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/code/run_scores.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/original_metrics_20260920/code/run_scores.py",
+    "sha256": "f68b10fe4d50e07f736d071450e0b99565fc92836f9eff4942722aef45e89ed0",
+    "bytes": 4795,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/original_metrics_20260920/code/score_original.R",
+    "sha256": "591b0859aaace9bb76c6508bae82cdd12db3c3eb02eede7df0058b981fa38671",
+    "bytes": 4887,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/code/update_presentation.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/original_metrics_20260920/code/update_presentation.py",
+    "sha256": "c192cbe081804283e08080ee0dcf26428849145b27a306adace399d595e44eab",
+    "bytes": 13419,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/PROTOCOL.md",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/PROTOCOL.md",
+    "sha256": "b85a21f5a65cf167a326d2707861d8fd3aa2f48f9a4d9304c57f3157fd8f9690",
+    "bytes": 4431,
+    "role": "frozen design and input provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/data/genes.txt",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/data/genes.txt",
+    "sha256": "cc94c5b433a0d3a57be9032d6ef187153ccdfe97bedc7ff9350720d14f6d5d7f",
+    "bytes": 12167,
+    "role": "frozen design and input provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/data/genes.txt.provenance.json",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/data/genes.txt.provenance.json",
+    "sha256": "437c2c1fa4d909eca9b8f3fe7bb29dcae426a8f83bd66eff63f5228ec6c76a34",
+    "bytes": 476,
+    "role": "frozen design and input provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/data/count_layer_audit.csv",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_1b_matched_overlap/data/count_layer_audit.csv",
+    "sha256": "64afa4d7cef18a01d8cec7f602befdc9b472515f683cb9bdbe92ffd0d02689ce",
+    "bytes": 296,
+    "role": "frozen design and input provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_sweep_11/source_weight_index.csv",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/reviewer_2_l2_sweep_11/source_weight_index.csv",
+    "sha256": "0a6ad1da5767bd9643d5f22270044b632cffca95c8affd61916d55eb8d2b6b9f",
+    "bytes": 1542,
+    "role": "frozen design and input provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_cca.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_cca.json",
+    "sha256": "08612496a27697274d9a30e52e163d0bfbfa53eb92268b513fe3652e26401ce4",
+    "bytes": 341,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_harmony.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_harmony.json",
+    "sha256": "23cb1892a60e7dbfc7066176bcba576a72c39110203cd7dc91e38c27b8b66909",
+    "bytes": 333,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_mnn.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_mnn.json",
+    "sha256": "ef698eec357a8a35d0d90fceb4cb734f9121f17ab81317cdb11252ee018cf72b",
+    "bytes": 341,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w00.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w00.json",
+    "sha256": "b4981a17a2acd037c004910acd86c9f4369396d1870c39c5739f0475db701d76",
+    "bytes": 351,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w01.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w01.json",
+    "sha256": "cf2fc79e8bde51d414b0baf775589223e7e85662e27b7ee01acc4fa6188dab32",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w02.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w02.json",
+    "sha256": "7054f81798a2a2bc260e02408337afafd4ae1a83c3629d5d8b69f133eeb3a875",
+    "bytes": 340,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w03.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w03.json",
+    "sha256": "94479ccddeaacfe810cef5c0988462e5a071bb1f4f5bd4c0162ceac16c35609f",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w04.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w04.json",
+    "sha256": "31c34194ec316e5ba694b4659447dbbf52f7c04b179990a2606ae119f8d5f6fd",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w05.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w05.json",
+    "sha256": "39bb8795c3d0222f4bbce0bc54fd2361da9b6d6012c81afc6798950395764bfb",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w06.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w06.json",
+    "sha256": "c57530017f96466a472e5fadeedf13d3598941223cd8fd60ced353b40860b8af",
+    "bytes": 339,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w07.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w07.json",
+    "sha256": "008383fe1b975e197d9c2000509d776bf9f55fff6b02761648cf331e6f725935",
+    "bytes": 351,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w08.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w08.json",
+    "sha256": "9c54484eeeea42759c92416144147f580bfbfa72dd631c2a8acfd6fb19792c35",
+    "bytes": 351,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w09.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w09.json",
+    "sha256": "8b60ccab49913ef4a45f3766c5652183b383cd7aba936cab300a5825a3eeaa0a",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post0_w1.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post0_w1.json",
+    "sha256": "498b1110cb26e6aedf13669dfff7cf45ded7e5aa89fcfca2ea537bcffcaed36a",
+    "bytes": 351,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w00.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w00.json",
+    "sha256": "7a64d955577ce6f1687503bb3320c3f3d8c995a7fb0fd7aa0db863ad1f05cb71",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w01.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w01.json",
+    "sha256": "0460d340b464792949ae48228dbafe1551546eb1403eae0f80d2b315de9cf7e9",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w02.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w02.json",
+    "sha256": "f499fd3acd026c44445dd97929a04555b6d56ef0f8b30499b53c9ac46b00eb49",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w03.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w03.json",
+    "sha256": "377971dafdba19b7a801a5863bf3787b5a81e3445608da162a22d8df0871f237",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w04.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w04.json",
+    "sha256": "6d6fddee1aa3c9da4188db1ce4b0aff1f1c72edfec8b6603fe796d3bcc030e17",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w05.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w05.json",
+    "sha256": "4f6e1616404abceab4ce25cbf8df1e26b76bd639dde17c91fe178c2f164447ff",
+    "bytes": 340,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w06.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w06.json",
+    "sha256": "3b86eeb9e2dd3a42eeab701a337b4a1f550f2271061ed633f3397496b20df939",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w07.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w07.json",
+    "sha256": "a4e7130e4fa7c06563ffafdf7004f718bedd7298a6e08baebae82704bb7590eb",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w08.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w08.json",
+    "sha256": "50a22618e41b9e8a8cb6158700a1a179677e6133433374a1d73f91a1fcbff2ab",
+    "bytes": 351,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w09.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w09.json",
+    "sha256": "e67aedbc475f2487d9ec90676cbff105985c54fd921bd558ae33f7e70daec20f",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre0_post1_w1.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre0_post1_w1.json",
+    "sha256": "7c9ca2b0134019aa759afff1bf964c4052b599cefd87a6e52282440caf20166c",
+    "bytes": 349,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w00.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w00.json",
+    "sha256": "ce728979b096261a3acc83c84b4e908c29805ac7183356f9f964027902a27c38",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w01.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w01.json",
+    "sha256": "7146374596f52e5cd1076c98d6d13cf4bcf1375703364d4639d97714cb8dd209",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w02.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w02.json",
+    "sha256": "ae8bcc48bdcedc817ba87e42cd72d0b13e1e2d94e0a7d1756a756e80a681820f",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w03.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w03.json",
+    "sha256": "7f047f1147c4f2672f9f6fcc24e8aa5aa65af36d9f76f536005fe966f0ada41d",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w04.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w04.json",
+    "sha256": "c68817d1188ea789702311fd355a6bed5909dbabfe0ab72901e275d4826e817a",
+    "bytes": 340,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w05.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w05.json",
+    "sha256": "7afd394e8bec92a2d55e2a92aeb3ad87d1767d148fe1bd0cb40f1f306250d2e8",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w06.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w06.json",
+    "sha256": "116aa93188deaa8fbe1da4e22ef9303ab0a34bc270d120329111e90266deca51",
+    "bytes": 339,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w07.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w07.json",
+    "sha256": "2693f80c1c0007bc6fd5dc6e47e4ae91c0f630652b4ce2ac5af28fcc348dff96",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w08.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w08.json",
+    "sha256": "1b3d3a361fbdf0af8f8bd27ec797a8484478cf417c999d7d6cf2f9c6a0f2e248",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w09.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w09.json",
+    "sha256": "d9247cc2a6d6b71f521027d6107150d901f2a54a94777ae11b9dbb6d2e0bd31d",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post0_w1.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post0_w1.json",
+    "sha256": "e4dbfe5a184146d61013a6c4bf299277f3a077715ae162ff20b8a516938e9e14",
+    "bytes": 351,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w00.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w00.json",
+    "sha256": "ab8fca2e6227268caf0bb5b4f34c3e3bdee3f9057873a7d2d3d8da891bc329d7",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w01.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w01.json",
+    "sha256": "64f73e30a5794afa816d46d854b3f5527fdb22e96cda09e4db201662475825df",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w02.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w02.json",
+    "sha256": "820abf669f90f1bd4c5db175e84b84bb1f5105f204bba96271b42bbe91ee59f4",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w03.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w03.json",
+    "sha256": "5431ffcd35919e363b3391b1e81787afb30379d2819b378ce3458695875390ef",
+    "bytes": 351,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w04.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w04.json",
+    "sha256": "92f2e84e90c2bc03b10362023147cf8288c016dee1d19b867ba4a1e42034633a",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w05.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w05.json",
+    "sha256": "1330d5c6375924978dc39376b5309d7effbef36ddff8ca2a8a8426ec3a33d6bf",
+    "bytes": 351,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w06.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w06.json",
+    "sha256": "57d9edc7365fd3295f093f0e31b86aa3a06ffa9fd45f15db0114e3bb5cfd5b19",
+    "bytes": 340,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w07.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w07.json",
+    "sha256": "52432198feb7e66aa278b07541677295b047cb8c8d79237ce0257d69caae7694",
+    "bytes": 351,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w08.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w08.json",
+    "sha256": "fa4260fa8bc860ea0a0437653a9329e4e5c7d8c3f73c1b0b9938490c970fe7fd",
+    "bytes": 351,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w09.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w09.json",
+    "sha256": "194f521ab49eb78fed10c6e610d56b9a494c977fa80a31e3ba365c11e51b718e",
+    "bytes": 352,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_pre1_post1_w1.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_pre1_post1_w1.json",
+    "sha256": "8b9279745aba21f4b393d02934e65e722edb1753b9e81bda11c88f68ce242540",
+    "bytes": 350,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_rpca.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_rpca.json",
+    "sha256": "27278697c4701350cc8129fc9980585bee6633f53181c93ee096f816b5eddfe5",
+    "bytes": 341,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_scanorama.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_scanorama.json",
+    "sha256": "88c00a667a204cffca1c5cc56f690b12f82e05b5fed1369fd7f6ae075ca5e0d9",
+    "bytes": 345,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/PBMC_scvi.json",
+    "packaged": "validation/experiment_records/original_metric_scores/PBMC_scvi.json",
+    "sha256": "4cd58cdbe746a543328435a2dc8f0afeabb44ad2dddd185fb11f0eafb307181a",
+    "bytes": 329,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_cca_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_cca_all.json",
+    "sha256": "536976e0e68df27eb9c8565fccbb41f435bb17520dc79c4ec9579bc147725803",
+    "bytes": 360,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_cca_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_cca_shared.json",
+    "sha256": "3842b10b55bf5efdc447604dcc9b850f90de043a018d08b2229b02dbfd41b7c8",
+    "bytes": 376,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_cova_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_cova_all.json",
+    "sha256": "c6cfbd1dd7bcf7b491cba34b38571f4191b84eced7040f241265f7621327a16d",
+    "bytes": 360,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_cova_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_cova_shared.json",
+    "sha256": "cb7c15193ac6427bdc1c3132b4f53cd4d9d844e83501717ef11d5158b7679078",
+    "bytes": 378,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_harmony_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_harmony_all.json",
+    "sha256": "0d615c287957333c08d97959f4d980776ce6b534acff356e66c64f95a1005bce",
+    "bytes": 364,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_harmony_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_harmony_shared.json",
+    "sha256": "6add40523f9085f9835a795d41412be8292d9264754bfbe04939e51b8412b2a8",
+    "bytes": 381,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_mnn_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_mnn_all.json",
+    "sha256": "f6652b478e4b1293482da67da8cd977acb4a4f1caaf4a6ec4bb536955ab14d55",
+    "bytes": 359,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_mnn_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_mnn_shared.json",
+    "sha256": "8b8733ca5e4f68af1e67e8fde92bb1603bac0417c95e9897bdd6a6e401089727",
+    "bytes": 377,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_pca_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_pca_all.json",
+    "sha256": "ea869bb04f4d0513ca9fee647d8f1018f4f29c5296cccc2e37a525bcdf6455e7",
+    "bytes": 360,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_pca_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_pca_shared.json",
+    "sha256": "576713e3f5646f345cea0b36c1a6cde0b2e63fcb18311c7825a5bb25d697f101",
+    "bytes": 376,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_rpca_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_rpca_all.json",
+    "sha256": "d426e3dbf44dde3e154777da21402833e66c817ceea1d7e71df513e3187e6524",
+    "bytes": 360,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_rpca_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_rpca_shared.json",
+    "sha256": "df2e5787e8a9168ce26cbd3c0639da47716b15434b5993d56a5059e6e6c79449",
+    "bytes": 376,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_scanorama_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_scanorama_all.json",
+    "sha256": "6c3a70196395571ca1ff7450f0bfecf659b51e90be731652a8628341fed19933",
+    "bytes": 365,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_scanorama_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_scanorama_shared.json",
+    "sha256": "150ab74e56db3ad47ee304aafe6643d011d345f1da3eb5739ce3a55394126f90",
+    "bytes": 383,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_scvi_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_scvi_all.json",
+    "sha256": "fdbe5b39718f6971e1a3447acb57b12c95ea55588d4c7a8743706cfa7f1188cd",
+    "bytes": 360,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_controlled_scvi_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_controlled_scvi_shared.json",
+    "sha256": "483aff9ab50e41b92444337d7390b9668a7a24d1f62b5c1ed27e95b42953c383",
+    "bytes": 366,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_cca_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_cca_all.json",
+    "sha256": "cbda95b1d0629f2ceadfd517c12d8401f13e6d59baec58b4019ca228c9239804",
+    "bytes": 354,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_cca_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_cca_shared.json",
+    "sha256": "ad96e85123a8d9e195dc88c51b0db1a3a6fe5c956a51d5945756e63d8386a52c",
+    "bytes": 390,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_cova_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_cova_all.json",
+    "sha256": "3df3381c36f106ad6f9c8a2adc3e68daf9649af201f3a45956098b53edb533ef",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_cova_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_cova_shared.json",
+    "sha256": "765d4d1c513c1f9db8ef6c64133a9e2fd1de3f573f6af48c2e56c5fb89d442d0",
+    "bytes": 391,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_harmony_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_harmony_all.json",
+    "sha256": "659b4fa7b5519f9bd179588db5d9bce9f815b0046ca704ccf27f2018d8195aac",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_harmony_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_harmony_shared.json",
+    "sha256": "65d1d09474aaa06924f9ef7816cb265da0e005a35986bb08dc3ab2e4059c8950",
+    "bytes": 394,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_mnn_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_mnn_all.json",
+    "sha256": "f6245361f7a34243da4562f56ff06126ce63cd7599d0c5c593bc83ae106188a2",
+    "bytes": 354,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_mnn_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_mnn_shared.json",
+    "sha256": "4b33155f44970dd096ab7a0988160a08386d4c29f4ca72a68a5db7965eed51bb",
+    "bytes": 390,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_pca_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_pca_all.json",
+    "sha256": "d47eada7d4d10420314825a05b6c85804632bc6f37edccd3c88369fb6acd4090",
+    "bytes": 354,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_pca_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_pca_shared.json",
+    "sha256": "5c70f1e535717d898572aee561a13f59ba1bcea50c2f6fe9dc077619779d37ca",
+    "bytes": 390,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_rpca_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_rpca_all.json",
+    "sha256": "a5488fd3afc2fd90cfb0fe44e139ded36057a83c3105b98e4be8f55f1ea87f2a",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_rpca_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_rpca_shared.json",
+    "sha256": "f0c9b745a49bf6f6e4f7bc24035534e5d07a8a32afb512d03aeb683906784c83",
+    "bytes": 379,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_scanorama_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_scanorama_all.json",
+    "sha256": "3f222f3f163f40eff6ac4fc5f80b603dc851380dc44081f3aacc2054b2fef557",
+    "bytes": 360,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_scanorama_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_scanorama_shared.json",
+    "sha256": "80c105f5e6106acf94b6bb7ab1f62e255738e2343375e6fd81603326c1a11d59",
+    "bytes": 396,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_scvi_all.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_scvi_all.json",
+    "sha256": "ef85b363980a5a94d83252e75afb1f6a5d9858e99700b562d1899410f4f3efb2",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_full_scvi_shared.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_full_scvi_shared.json",
+    "sha256": "cebe170fb3b3b918b91780af370eb6ca6f3ae984b14a7e6b6e50b10791b81c39",
+    "bytes": 391,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w00.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w00.json",
+    "sha256": "c8e798b0734d7a3cfc238a7c54830a0bd2e8c00350d693afa1e0af37abe87d20",
+    "bytes": 354,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w01.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w01.json",
+    "sha256": "b4a5fa0ddaa701149d7461623286fef59034a15fd7fc5add490984ac64a8a062",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w02.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w02.json",
+    "sha256": "0f4142ae0de90d446de01075d26453e54292c0bb6f3cecb4e147ea6e7f1ce6f5",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w03.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w03.json",
+    "sha256": "480f6158128df621d7498343c302e865230e3489f633a7c124fedbbc167ef9ce",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w04.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w04.json",
+    "sha256": "69fbd1b3ad94939032584607f9cc1f63c6f280c0253cdf58af66a71444355390",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w05.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w05.json",
+    "sha256": "655f4eb0a42689286ad2decb3bc5567ace7b0db202a397c0dbeb19b123d25387",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w06.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w06.json",
+    "sha256": "2bbfa977c69a5e49290cdd78419b29d7ce1aa713712a6649c547ff9167a06756",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w07.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w07.json",
+    "sha256": "cde4114944ece3d6115034f16428b2cdc616762502d26556219263abc164c9a8",
+    "bytes": 340,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w08.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w08.json",
+    "sha256": "7b46eb97c3f985ff0e51adb6e17235da91188b1b1e659b3bec4d32ca9d988e8b",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w09.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w09.json",
+    "sha256": "0030f5590827d885b59d4860560b0164179f0064e11afa5328fa9428aa0a989c",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post0_w1.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post0_w1.json",
+    "sha256": "1ba954202bdd0a4c9ff7fb9da89a18fd1018bec3224dd27aa8d361bc1a655589",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w00.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w00.json",
+    "sha256": "5aa1b9793eaf71ab943cd5af725e9a0ab88b8626ec19f540f4bcfe9fb50a1105",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w01.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w01.json",
+    "sha256": "2b76421cc0a47fb41a03bae94293854ee093f9cc0b93e1f0f06c077223cab675",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w02.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w02.json",
+    "sha256": "659fe1be96b78912f7f9248a33d360b7173ab7587bb78a76e7b62e78a3d0ccb7",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w03.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w03.json",
+    "sha256": "69cc996859725210840cf86fa74c20c81c998be2aa5d7d2f322f3a9a30a7cf63",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w04.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w04.json",
+    "sha256": "5431b78a0c1a82f9d2bd7ff89c660f54334d738a318ec266db25ab5de288ebd1",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w05.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w05.json",
+    "sha256": "37ad1e744b6588d3c45e80afdb1587a68563caf2d8f3ed33d3f193648c30b0d3",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w06.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w06.json",
+    "sha256": "7458e80b1db93af8b26946d47c18c0b8ede8597f694ba3fd6cc08b7a718f77a2",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w07.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w07.json",
+    "sha256": "8dce1de3c3fd8f109e941b0fb6279bdcedfcd1521f0f7caecdf4003be097c145",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w08.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w08.json",
+    "sha256": "35c67eef96d0118b77ec2331da1a85a9d4022e3e7b0ccbab56ab4f0951e429a7",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w09.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w09.json",
+    "sha256": "542f128a1d24635f1e045d7784ea74fee8b000d73a8a78033a764a60c50356f8",
+    "bytes": 344,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre0_post1_w1.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre0_post1_w1.json",
+    "sha256": "84700873ec4fb9e0b6755fa32fba36278a053c9bea15db9796685b8f543cc87f",
+    "bytes": 354,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w00.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w00.json",
+    "sha256": "bff6eea68e4ba64cabd7a4daf319eef981d73aa9932c7199bf413618eefe016b",
+    "bytes": 353,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w01.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w01.json",
+    "sha256": "95b425d98a860aaede9c94e0ad90a102879fe45c1a53943b6411ad324aea7c28",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w02.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w02.json",
+    "sha256": "d3f6b3503e57660d0390f733f39b774d3bdf2dd8ffcfb9ba67219148f562a693",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w03.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w03.json",
+    "sha256": "0f3337233065cd7e4b9acda4ca79e9519a67bfa48c5dbf7ea1c8324145757fc0",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w04.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w04.json",
+    "sha256": "d1dafe4cdb8e5eaafed91679700a709f94bc45dc1a2c4c45bbc14ea00e8bb7ae",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w05.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w05.json",
+    "sha256": "84998123b0d8aaf2041c3ec96b6ff460e37049e1f6892c4a60c661d14a878fa8",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w06.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w06.json",
+    "sha256": "8c67fb032c11b3bdc0fc3566782e504ba6873fb7f84b7f265f8bbc6442bdd5fa",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w07.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w07.json",
+    "sha256": "c2117856468d613e3f53ab6c6eeba14f27225826d7d781157a16ecf575346150",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w08.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w08.json",
+    "sha256": "80e991f7fdf753ccd598fe3e63cfe69148e2f635d2b0ae3efad26972dd9473d9",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w09.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w09.json",
+    "sha256": "edbd636ceff8cc4299b49fbc7b7737a604adb926a22b8f563d45bf1f5a28a87b",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post0_w1.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post0_w1.json",
+    "sha256": "e3c360e9e96b9de2b800dd3fbe85dfec06b503118d56be4b9fec6637efc9c5f9",
+    "bytes": 353,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w00.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w00.json",
+    "sha256": "37af512a7dfdbe0ffac299feec6819855f206f90d2db217ea5564fc3ef1cd27c",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w01.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w01.json",
+    "sha256": "fc826b40f80688ece108b11789d18fdb8fae7ad9b5aa59b97be653f68db8f976",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w02.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w02.json",
+    "sha256": "29b4470ba92eedd52e163e4772d573d9cd26d3eabbe5ed971e5c8c258d369e70",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w03.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w03.json",
+    "sha256": "4ed63b4d820cddb73971d7c51d080b8a8559b46d8d820af144d21f53d366c984",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w04.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w04.json",
+    "sha256": "a19fdf062af80c6b9d36ce7c8897eb34462d873a5dd4ceb5aacce19dcf4ff529",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w05.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w05.json",
+    "sha256": "7c92f1b8067a2c62f13eeee95c1d4ad4e6e6b91d772c8b7213508621cac5a58b",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w06.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w06.json",
+    "sha256": "7d0b5f66bfffe9b292888260e9ecdbe276e8b55fbd68fff0c558625875c853a9",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w07.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w07.json",
+    "sha256": "4df342942a52b58d8245d448ffd767c6bad2f5bc573a1614028b168b34779d8f",
+    "bytes": 343,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w08.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w08.json",
+    "sha256": "0ef7147d60c4bf9e05f5906e4a7ac1839447ca52857e229aa1ce7d602dc3a6fe",
+    "bytes": 356,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w09.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w09.json",
+    "sha256": "8658502daef837225bdf228c4202dfa12a2e58951b6f506df285580009341bec",
+    "bytes": 355,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/results/pancreas_pre1_post1_w1.json",
+    "packaged": "validation/experiment_records/original_metric_scores/pancreas_pre1_post1_w1.json",
+    "sha256": "3b30d252043e32dbd1f0ed77e53df9992dc6f34ba1e979c75eff9b9ef607f722",
+    "bytes": 342,
+    "role": "saved final-metric checkpoint"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/validation/R_sessionInfo.txt",
+    "packaged": "validation/experiment_records/original_metric_evaluation/R_sessionInfo.txt",
+    "sha256": "d1d56e76bdd4001f14cd987f10b843412e07f0b1db9fc63eef7cb9e5c2c31dac",
+    "bytes": 5399,
+    "role": "recorded validation"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/validation/ScoreASW_function.txt",
+    "packaged": "validation/experiment_records/original_metric_evaluation/ScoreASW_function.txt",
+    "sha256": "0d9e041919961a3384cb4019503d83f9cc419a4e38fbbfba2b852f9313956f47",
+    "bytes": 4052,
+    "role": "recorded validation"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/validation/batch_status.json",
+    "packaged": "validation/experiment_records/original_metric_evaluation/batch_status.json",
+    "sha256": "a9ea1dceec33e76e65201774b55a6717399086cc0099b0b534271b3250b7966a",
+    "bytes": 58,
+    "role": "recorded validation"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/validation/compute_lisi_function.txt",
+    "packaged": "validation/experiment_records/original_metric_evaluation/compute_lisi_function.txt",
+    "sha256": "78f451e0b49f62216ad1b36b38e68a3285af01e7e33d68eec545b7a788345126",
+    "bytes": 1124,
+    "role": "recorded validation"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/validation/initial_header_format_failures.json",
+    "packaged": "validation/experiment_records/original_metric_evaluation/initial_header_format_failures.json",
+    "sha256": "30b70469dec31db3114340d3ab7f8e68aed1e7b8d0e24b4eeae3b154d47e9858",
+    "bytes": 4128,
+    "role": "recorded validation"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/validation/original_evaluateMethod.R",
+    "packaged": "validation/experiment_records/original_metric_evaluation/original_evaluateMethod.R",
+    "sha256": "2718ea61782b4a560bbe478e69d25a6e1326b227dd5e3e6f6e9febd4d854c7a7",
+    "bytes": 879,
+    "role": "recorded validation"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/validation/smoke.json",
+    "packaged": "validation/experiment_records/original_metric_evaluation/smoke.json",
+    "sha256": "73f9433a75041594b381dc3a53197064466b35fd0ca0b264be74e298934b97b6",
+    "bytes": 661,
+    "role": "recorded validation"
+  },
+  {
+    "source": "Cova-main/reviewer_work/original_metrics_20260920/input_manifest.json",
+    "packaged": "validation/experiment_records/original_metric_evaluation/input_manifest.json",
+    "sha256": "63bbbbe2433fd3b4e6c6c64f51cfe2999941cc6f10e36106ba1e627ef0317c72",
+    "bytes": 134316,
+    "role": "126-job input provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/03_pancreas_manifest.json",
+    "packaged": "validation/experiment_records/reviewer_1a_state_of_art/03_pancreas_manifest.json",
+    "sha256": "97d965c24cfb29d2ebcf54043b90e181d5340696992ce9eed29ee256aa79d255",
+    "bytes": 921,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/results/python_environment.json",
+    "packaged": "validation/experiment_records/reviewer_1a_state_of_art/results/python_environment.json",
+    "sha256": "fd6f0df6ba4364a99119416b4ee3bf05113817408857c78f4d1f661b9f43d17c",
+    "bytes": 667,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/results/scvi_environment.json",
+    "packaged": "validation/experiment_records/reviewer_1a_state_of_art/results/scvi_environment.json",
+    "sha256": "b040f13b069b2ee84d2aded16d498851add5bc03c0dfefedf1b71cd61d6729b1",
+    "bytes": 246,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/pbmc/input/R_session.txt",
+    "packaged": "validation/experiment_records/reviewer_1a_state_of_art/pbmc/input/R_session.txt",
+    "sha256": "f06683a15a9acef2c419622a4bb86dd4af969a6b224f796502b2206536a7561b",
+    "bytes": 3028,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/complete.json",
+    "sha256": "d943a54f61a9b229e54c507c52abc9117c376c8a596a95e3d4aa423e88c8b8e7",
+    "bytes": 635,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/aggregate_metrics.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/aggregate_metrics.csv",
+    "sha256": "19db3f6edd91fbe223b1bf168a068083833e4b29de045318954561153ebd8181",
+    "bytes": 6032,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/per_celltype_metrics.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/per_celltype_metrics.csv",
+    "sha256": "6c04ffe5eddef1a3bf3e2b30fcc0020b8c2b7a141d79b054374dbef7c4f060cd",
+    "bytes": 53788,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_sweep_11/results/ablation_metrics_11_weights.csv",
+    "packaged": "validation/experiment_records/reviewer_2_l2_sweep_11/results/ablation_metrics_11_weights.csv",
+    "sha256": "9ddb9fe38a83dff526351244a218ed93a94893c6af0990773236e0c147a00d7a",
+    "bytes": 13974,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_sweep_11/results/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_2_l2_sweep_11/results/evaluation_complete.json",
+    "sha256": "923f6fee05eeda6c76d6edfe6016fd8795d731d959f60cce037af73d8b1bdc5d",
+    "bytes": 3330,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_2_l2_sweep_11/results/embedding_input_manifest.json",
+    "packaged": "validation/experiment_records/reviewer_2_l2_sweep_11/results/embedding_input_manifest.json",
+    "sha256": "5e7144c4adc93549edea4f9c9d4370d132f2c3b23085fd065d205760451710a7",
+    "bytes": 885,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_3_method_clarity/method_flow_audit.txt",
+    "packaged": "validation/experiment_records/reviewer_3_method_clarity/method_flow_audit.txt",
+    "sha256": "4b45fc85ce2def1d2d8a8a70deeb4a26ec38e432c8eba3dd70fcbf60bc64d68e",
+    "bytes": 3855,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_4_weight_guidance/weight_guidance_audit.txt",
+    "packaged": "validation/experiment_records/reviewer_4_weight_guidance/weight_guidance_audit.txt",
+    "sha256": "3789f1fe2e3ed512ea87246c6f8c3b16ffd9ed6107d00f19e630a2d0d384671f",
+    "bytes": 8529,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_5_rag_scope/rag_reproduction_audit.txt",
+    "packaged": "validation/experiment_records/reviewer_5_rag_scope/rag_reproduction_audit.txt",
+    "sha256": "8889ed41b4fce6e39d17cf5be278a2e2341837318190bc7362204316ace67b2a",
+    "bytes": 1444,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/metric_environment_check.log",
+    "packaged": "validation/experiment_records/metric_environment_check.log",
+    "sha256": "48defc172110534007986414605a1513affc0dc0e21fd704ace5e8d8900c71d4",
+    "bytes": 4332,
+    "role": "historical record; aggregate scIB scores superseded"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/input/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/input/celltype_batch_counts.csv",
+    "sha256": "67227fae029165bb0d11308af7986ab1f3f9863f1320a9d1d8580cd72440eedc",
+    "bytes": 579,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/input/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/input/complete.json",
+    "sha256": "32e6679a7b54c197a82f55341d1d2c7a1c3cef1cafa1f2f08aa35d43efb72117",
+    "bytes": 971,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/cca/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/cca/celltype_batch_counts.csv",
+    "sha256": "67227fae029165bb0d11308af7986ab1f3f9863f1320a9d1d8580cd72440eedc",
+    "bytes": 579,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/cca/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/cca/complete.json",
+    "sha256": "3be0b86b544f79a5f7a57bd5612f1be49609bbfe8542fdab1307d90673cd0889",
+    "bytes": 3400,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/cca/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/cca/evaluation_complete.json",
+    "sha256": "348227b31457b28b0354a8af860b6dc51fe9b56e7a3002b3c465a41852c26473",
+    "bytes": 1727,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/cca/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/cca/pca_feature_ids.json",
+    "sha256": "e9956d8571b19ae9efd51f13e315f13f0a4e8fd7efe11634149021bd733249c6",
+    "bytes": 18184,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/cca/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/cca/sessionInfo.txt",
+    "sha256": "065ca3984997b53398874d0b99746fc23ad7822f869f287da918e5dfb56d0ae0",
+    "bytes": 3211,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/cova/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/cova/celltype_batch_counts.csv",
+    "sha256": "67227fae029165bb0d11308af7986ab1f3f9863f1320a9d1d8580cd72440eedc",
+    "bytes": 579,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/cova/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/cova/complete.json",
+    "sha256": "937d741ea10e41a376d4ca1d005176e1c8f463de2a297e921438c9d7294a0df1",
+    "bytes": 3223,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/cova/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/cova/evaluation_complete.json",
+    "sha256": "af11b6cb9b494989a5a43b6bea659e23618b4bcc576893bbdf61f35902604452",
+    "bytes": 1728,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/cova/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/cova/pca_feature_ids.json",
+    "sha256": "dd30c9e79aa277ca0b6f6cfe06c316246f088edf2640384dd966bca7a558737a",
+    "bytes": 161288,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/cova/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/cova/sessionInfo.txt",
+    "sha256": "3ef7fcf3c422b545bec748dd25228ef6e55561c641155b52c219845d3af6a409",
+    "bytes": 3224,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/harmony/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/harmony/celltype_batch_counts.csv",
+    "sha256": "67227fae029165bb0d11308af7986ab1f3f9863f1320a9d1d8580cd72440eedc",
+    "bytes": 579,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/harmony/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/harmony/complete.json",
+    "sha256": "bf6bfe292c3bfebb47643a9b99562a29153e4a8bab5f993197b574190a4792de",
+    "bytes": 2971,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/harmony/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/harmony/evaluation_complete.json",
+    "sha256": "e3f9b1b8a89d7fec5f86a420b5420c8c72479e4986f2915964a99ab450666dcf",
+    "bytes": 1731,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/harmony/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/harmony/pca_feature_ids.json",
+    "sha256": "e9956d8571b19ae9efd51f13e315f13f0a4e8fd7efe11634149021bd733249c6",
+    "bytes": 18184,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/harmony/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/harmony/sessionInfo.txt",
+    "sha256": "fa9b5f3215b32898a9605f9d8594d002729a8305e3c32115a6064841f67f7807",
+    "bytes": 3265,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/mnn/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/mnn/celltype_batch_counts.csv",
+    "sha256": "67227fae029165bb0d11308af7986ab1f3f9863f1320a9d1d8580cd72440eedc",
+    "bytes": 579,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/mnn/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/mnn/complete.json",
+    "sha256": "e187dad27ef5a1288c00560ec6736fc24797d297cff4fd35f7e38d7f83e5870f",
+    "bytes": 2986,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/mnn/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/mnn/evaluation_complete.json",
+    "sha256": "b55be01dfd10ef513c573899bf5edf77370255b35ac04110914b8c710c6b70a2",
+    "bytes": 1727,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/mnn/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/mnn/pca_feature_ids.json",
+    "sha256": "e9956d8571b19ae9efd51f13e315f13f0a4e8fd7efe11634149021bd733249c6",
+    "bytes": 18184,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/mnn/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/mnn/sessionInfo.txt",
+    "sha256": "e58dadbb9aa7444a2b58c4c994bbc8c9c0dc20384dffd24b2c9f8e3f4f7c6eed",
+    "bytes": 4667,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/pca/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/pca/celltype_batch_counts.csv",
+    "sha256": "67227fae029165bb0d11308af7986ab1f3f9863f1320a9d1d8580cd72440eedc",
+    "bytes": 579,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/pca/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/pca/complete.json",
+    "sha256": "17b73f6418e3a7dd03267863bf1be250e45baa139da41466a880b29100ba4d4a",
+    "bytes": 2981,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/pca/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/pca/evaluation_complete.json",
+    "sha256": "dd42daa2dd08800a537842983086ad19224c0da8c1000fb682733c0fe47d312b",
+    "bytes": 1727,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/pca/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/pca/pca_feature_ids.json",
+    "sha256": "e9956d8571b19ae9efd51f13e315f13f0a4e8fd7efe11634149021bd733249c6",
+    "bytes": 18184,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/pca/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/pca/sessionInfo.txt",
+    "sha256": "9b6c74630fa5062648f96b2e3fdac5e75dcca702fae8b02dc03ccdaefee5b475",
+    "bytes": 3213,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/rpca/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/rpca/celltype_batch_counts.csv",
+    "sha256": "67227fae029165bb0d11308af7986ab1f3f9863f1320a9d1d8580cd72440eedc",
+    "bytes": 579,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/rpca/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/rpca/complete.json",
+    "sha256": "66c278fd9ad7d18f0d2f7d8bdba893034476e5cc52fade76fad0cf7865d150a2",
+    "bytes": 3436,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/rpca/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/rpca/evaluation_complete.json",
+    "sha256": "71f6aa1c4fd19c1e04893b74cc24ced17906d26976b37ce8be31c4281cce51ad",
+    "bytes": 1728,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/rpca/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/rpca/pca_feature_ids.json",
+    "sha256": "e9956d8571b19ae9efd51f13e315f13f0a4e8fd7efe11634149021bd733249c6",
+    "bytes": 18184,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/rpca/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/rpca/sessionInfo.txt",
+    "sha256": "065ca3984997b53398874d0b99746fc23ad7822f869f287da918e5dfb56d0ae0",
+    "bytes": 3211,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/scanorama/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/scanorama/celltype_batch_counts.csv",
+    "sha256": "67227fae029165bb0d11308af7986ab1f3f9863f1320a9d1d8580cd72440eedc",
+    "bytes": 579,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/scanorama/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/scanorama/complete.json",
+    "sha256": "cdfc55985b1313ef12ea74c8cf564c29b45c47a70c61429778dc5f27581b29c2",
+    "bytes": 441,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/scanorama/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/scanorama/evaluation_complete.json",
+    "sha256": "8a7a8ab99057318cd7c54c51a53c12d0b738cc0271892411962c6a112b3dff28",
+    "bytes": 1733,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/scvi/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/scvi/celltype_batch_counts.csv",
+    "sha256": "67227fae029165bb0d11308af7986ab1f3f9863f1320a9d1d8580cd72440eedc",
+    "bytes": 579,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/scvi/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/scvi/complete.json",
+    "sha256": "1d44a548b621f81f7d169ad4ee862a8904ee491d42609f3677178c8899c34f4e",
+    "bytes": 556,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/methods/scvi/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/full/methods/scvi/evaluation_complete.json",
+    "sha256": "72c1e099ef353c9fe428a49cbf642dbcfa4d58d4e2ffd7ff84be520dcdb055c1",
+    "bytes": 1728,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/input/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/input/celltype_batch_counts.csv",
+    "sha256": "f26f4858f3038b640178522abf511dfb4bc0251fddd8e870ccdb528fd0638ee9",
+    "bytes": 552,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/input/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/input/complete.json",
+    "sha256": "f6c904afe01b6424240bc1188a1d3716ac9e1b85fd71f268a8704a8ed5b0b58a",
+    "bytes": 1161,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/cca/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/cca/celltype_batch_counts.csv",
+    "sha256": "f26f4858f3038b640178522abf511dfb4bc0251fddd8e870ccdb528fd0638ee9",
+    "bytes": 552,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/cca/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/cca/complete.json",
+    "sha256": "f6a61f91687cf457c6d3004e1b6f7615be080cd22fb6cf05a93c8feaa46c921d",
+    "bytes": 3411,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/cca/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/cca/evaluation_complete.json",
+    "sha256": "397e1ac50f163165bac2d298b2147e33162bf907ee982ab3c808b003cb913e07",
+    "bytes": 1733,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/cca/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/cca/pca_feature_ids.json",
+    "sha256": "e9956d8571b19ae9efd51f13e315f13f0a4e8fd7efe11634149021bd733249c6",
+    "bytes": 18184,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/cca/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/cca/sessionInfo.txt",
+    "sha256": "065ca3984997b53398874d0b99746fc23ad7822f869f287da918e5dfb56d0ae0",
+    "bytes": 3211,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/cova/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/cova/celltype_batch_counts.csv",
+    "sha256": "f26f4858f3038b640178522abf511dfb4bc0251fddd8e870ccdb528fd0638ee9",
+    "bytes": 552,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/cova/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/cova/complete.json",
+    "sha256": "39562148f3052b7cb2db2fbdd7f8fe9aacc8b842d0e1d259880f1634d06514f8",
+    "bytes": 3234,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/cova/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/cova/evaluation_complete.json",
+    "sha256": "773c078cb11a75367fb7053796db123059b464d671bd2396c0340227efb16546",
+    "bytes": 1734,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/cova/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/cova/pca_feature_ids.json",
+    "sha256": "753f27c1c9c861744a4890b4461875b202ccb127065d6c2e6db9917da8d97e1c",
+    "bytes": 160801,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/cova/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/cova/sessionInfo.txt",
+    "sha256": "3ef7fcf3c422b545bec748dd25228ef6e55561c641155b52c219845d3af6a409",
+    "bytes": 3224,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/harmony/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/harmony/celltype_batch_counts.csv",
+    "sha256": "f26f4858f3038b640178522abf511dfb4bc0251fddd8e870ccdb528fd0638ee9",
+    "bytes": 552,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/harmony/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/harmony/complete.json",
+    "sha256": "39f906e81c35444fc2c20463250059629c078a7bcc8110cd587daf0c653053c6",
+    "bytes": 2982,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/harmony/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/harmony/evaluation_complete.json",
+    "sha256": "81660d9b323fd4d6818f8ba9feb52e3e214fada65968ac8abcfed19ccb0528cd",
+    "bytes": 1737,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/harmony/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/harmony/pca_feature_ids.json",
+    "sha256": "e9956d8571b19ae9efd51f13e315f13f0a4e8fd7efe11634149021bd733249c6",
+    "bytes": 18184,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/harmony/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/harmony/sessionInfo.txt",
+    "sha256": "fa9b5f3215b32898a9605f9d8594d002729a8305e3c32115a6064841f67f7807",
+    "bytes": 3265,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/mnn/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/mnn/celltype_batch_counts.csv",
+    "sha256": "f26f4858f3038b640178522abf511dfb4bc0251fddd8e870ccdb528fd0638ee9",
+    "bytes": 552,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/mnn/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/mnn/complete.json",
+    "sha256": "fec2eebc9f070af1e8b1bc09e255493d9e02acd415bd799e3ec39c3f91cf8dc8",
+    "bytes": 2997,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/mnn/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/mnn/evaluation_complete.json",
+    "sha256": "26a51cbb7ab314b18b5e7f158c87cd235df86eeb97b8b56bab3be55eb3a613be",
+    "bytes": 1733,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/mnn/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/mnn/pca_feature_ids.json",
+    "sha256": "e9956d8571b19ae9efd51f13e315f13f0a4e8fd7efe11634149021bd733249c6",
+    "bytes": 18184,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/mnn/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/mnn/sessionInfo.txt",
+    "sha256": "e58dadbb9aa7444a2b58c4c994bbc8c9c0dc20384dffd24b2c9f8e3f4f7c6eed",
+    "bytes": 4667,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/pca/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/pca/celltype_batch_counts.csv",
+    "sha256": "f26f4858f3038b640178522abf511dfb4bc0251fddd8e870ccdb528fd0638ee9",
+    "bytes": 552,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/pca/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/pca/complete.json",
+    "sha256": "d2a861c23caad9f5ee7e10ba8ca1e67e017efaabe12813b79260db0c626e8240",
+    "bytes": 2974,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/pca/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/pca/evaluation_complete.json",
+    "sha256": "fef84ab05fd67aabc084cbf751bbb5409c8b6eef899916dd174cd28dec1b6601",
+    "bytes": 1733,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/pca/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/pca/pca_feature_ids.json",
+    "sha256": "e9956d8571b19ae9efd51f13e315f13f0a4e8fd7efe11634149021bd733249c6",
+    "bytes": 18184,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/pca/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/pca/sessionInfo.txt",
+    "sha256": "9b6c74630fa5062648f96b2e3fdac5e75dcca702fae8b02dc03ccdaefee5b475",
+    "bytes": 3213,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/rpca/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/rpca/celltype_batch_counts.csv",
+    "sha256": "f26f4858f3038b640178522abf511dfb4bc0251fddd8e870ccdb528fd0638ee9",
+    "bytes": 552,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/rpca/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/rpca/complete.json",
+    "sha256": "426ae6159a031cbb128476b4ab3679f5b4a1753a0c38ae54b9ed6d43f0d451aa",
+    "bytes": 3447,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/rpca/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/rpca/evaluation_complete.json",
+    "sha256": "27fe0ebf2f1f504cffdea5f0434f66ceeebadf600ceec0891172b45b3b6ebc40",
+    "bytes": 1734,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/rpca/pca_feature_ids.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/rpca/pca_feature_ids.json",
+    "sha256": "e9956d8571b19ae9efd51f13e315f13f0a4e8fd7efe11634149021bd733249c6",
+    "bytes": 18184,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/rpca/sessionInfo.txt",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/rpca/sessionInfo.txt",
+    "sha256": "065ca3984997b53398874d0b99746fc23ad7822f869f287da918e5dfb56d0ae0",
+    "bytes": 3211,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/scanorama/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/scanorama/celltype_batch_counts.csv",
+    "sha256": "f26f4858f3038b640178522abf511dfb4bc0251fddd8e870ccdb528fd0638ee9",
+    "bytes": 552,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/scanorama/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/scanorama/complete.json",
+    "sha256": "d721d941a35aba55a378d9bec0e7cc7aab3896fe5f883a72c7d2f6120052d230",
+    "bytes": 441,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/scanorama/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/scanorama/evaluation_complete.json",
+    "sha256": "8cafaa096744a7f0b64f1a4ff10dbe881b5a723c6168af693aaae4ada097adf6",
+    "bytes": 1739,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/scvi/celltype_batch_counts.csv",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/scvi/celltype_batch_counts.csv",
+    "sha256": "f26f4858f3038b640178522abf511dfb4bc0251fddd8e870ccdb528fd0638ee9",
+    "bytes": 552,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/scvi/complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/scvi/complete.json",
+    "sha256": "d1c3c72ae9b884be2ab037a73854a5e5aaab6b35f2954fc11bf2f2ab74f50441",
+    "bytes": 555,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/controlled/methods/scvi/evaluation_complete.json",
+    "packaged": "validation/experiment_records/reviewer_1b_matched_overlap/full/controlled/methods/scvi/evaluation_complete.json",
+    "sha256": "2b07a5949a85280d7a0ad073af8a418575491627766340fa928c6bc7b20e0bdc",
+    "bytes": 1734,
+    "role": "fitting/evaluation provenance"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_revision_v2/umap_assets.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_revision_v2/umap_assets.R",
+    "sha256": "77577026c567785019af6101d0929a835ed9b98eb54c8a9c3c967c0a5175feee",
+    "bytes": 5522,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_revision_v2/render_matched_author.R",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_revision_v2/render_matched_author.R",
+    "sha256": "c42b2f31d8caf4c82d61521d0fd341cbc322c57a8dbc1b35646b4ee9e854b388",
+    "bytes": 6416,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_combined_last3_20260913/combine.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_combined_last3_20260913/combine.py",
+    "sha256": "7cb6d08abb7929f2a573cfde6faa8becf0f44b0c6f4edf19e65da6b847074ac4",
+    "bytes": 8571,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_combined_last3_20260913/figure2.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_combined_last3_20260913/figure2.py",
+    "sha256": "575357dfe2dbb8f75f540ee9d7cebf0f0bbed14bee9e3156ea543b9d38c8153b",
+    "bytes": 12808,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_combined_last3_20260913/figure3.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_combined_last3_20260913/figure3.py",
+    "sha256": "b9b02cf4449a5283483ce6691ee7035800c9dd477f2e0d086fbf6f91bb7dfbe4",
+    "bytes": 15796,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/build_combined_last3_20260913/vertical_labels.py",
+    "packaged": "code/experiments/server_snapshot/Cova-main/reviewer_work/build_combined_last3_20260913/vertical_labels.py",
+    "sha256": "39794d669a00d0679e118a36f1670b4fef1d18d6330031ff95f2ce23f3faf733",
+    "bytes": 3708,
+    "role": "executed source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/python_packages/scib/knn_graph/knn_graph.cpp",
+    "packaged": "code/experiments/compatibility/knn_graph.cpp",
+    "sha256": "38020fba2ee89d816f8443afe7991d5769ae1513222e3a71a45c7d4ff1267828",
+    "bytes": 14207,
+    "role": "scIB local compatibility source"
+  },
+  {
+    "source": "Cova-main/reviewer_work/reviewer_1a_state_of_art/python_packages/scib-1.1.7.dist-info/LICENSE.txt",
+    "packaged": "code/experiments/compatibility/LICENSE.txt",
+    "sha256": "ab3690355247a300731de735959896c1aad4a55f5cec7173b6348a83bc461608",
+    "bytes": 1052,
+    "role": "third-party license"
+  }
+]

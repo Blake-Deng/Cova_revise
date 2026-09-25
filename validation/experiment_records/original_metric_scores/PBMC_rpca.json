@@ -1,0 +1,12 @@
+{
+  "id": "PBMC_rpca",
+  "provenance": "277c9423c263151e984bce0843125095e8192438102d0058cdfdc9ec7857ea28",
+  "cells": 10434,
+  "dimensions": 30,
+  "shared_celltypes": [],
+  "seconds": 37.145000000000003,
+  "iLISI": 3.341614226941553,
+  "cLISI": 1.2011857070354215,
+  "ASW_batch": 0.44302957781682578,
+  "ASW_celltype": 0.63458394912340887
+}

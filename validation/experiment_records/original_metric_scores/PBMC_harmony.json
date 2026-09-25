@@ -1,0 +1,12 @@
+{
+  "id": "PBMC_harmony",
+  "provenance": "3fea234db0d83228ddf65058f909deffd6af6b0c624dd2849c4be6287d17c0ff",
+  "cells": 10434,
+  "dimensions": 30,
+  "shared_celltypes": [],
+  "seconds": 36.997,
+  "iLISI": 2.7749703553482412,
+  "cLISI": 1.1834394939164761,
+  "ASW_batch": 0.46500904493823775,
+  "ASW_celltype": 0.62574199676511699
+}

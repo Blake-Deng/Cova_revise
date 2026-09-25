@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_full_mnn_shared",
+  "provenance": "dc66c4c34e5895165006ac6c406f7c46bcee821a462c2bc8ac876b15c854a537",
+  "cells": 11416,
+  "dimensions": 50,
+  "shared_celltypes": ["alpha", "beta", "delta", "gamma"],
+  "seconds": 50.100000000000001,
+  "iLISI": 2.8078060994133445,
+  "cLISI": 1.0176722733491543,
+  "ASW_batch": 0.47341517341261152,
+  "ASW_celltype": 0.64851661654989323
+}

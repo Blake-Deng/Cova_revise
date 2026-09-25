@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_controlled_scvi_all",
+  "provenance": "be5a8411dbbdd440e963bffde98778717ab21c968b663b0702613b1c24b91777",
+  "cells": 13755,
+  "dimensions": 50,
+  "shared_celltypes": [],
+  "seconds": 65.754000000000005,
+  "iLISI": 2.120015183877189,
+  "cLISI": 1.0462280243130644,
+  "ASW_batch": 0.47507192055418096,
+  "ASW_celltype": 0.55631348996246022
+}

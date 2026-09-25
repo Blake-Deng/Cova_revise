@@ -1,0 +1,12 @@
+{
+  "id": "PBMC_scanorama",
+  "provenance": "ae0e2024092ecc3ab5418dc2f1d9b19e80759acb6e63fa8ea15687418811e559",
+  "cells": 10434,
+  "dimensions": 30,
+  "shared_celltypes": [],
+  "seconds": 37.508000000000003,
+  "iLISI": 2.3019470850528583,
+  "cLISI": 1.1759895499705677,
+  "ASW_batch": 0.45508354384455901,
+  "ASW_celltype": 0.606325777575214
+}

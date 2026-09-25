@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "figure2_runtime_methods": 7,
+  "runtime_seconds": {
+    "Cova": 2.0,
+    "Scanorama": 15.813219710253179,
+    "Harmony": 36.0,
+    "fastMNN": 75.0,
+    "RPCA": 195.0,
+    "CCA": 474.0,
+    "scVI": 563.3349117892794
+  },
+  "same_server": true,
+  "separate_sessions_explicit": true,
+  "new_runtime_records": [
+    "Scanorama",
+    "scVI"
+  ],
+  "editable_runtime_shapes": true,
+  "figure2_png_pixels": [
+    4500,
+    6500
+  ],
+  "figure2_umap_layers_unchanged": 14,
+  "other_main_figures_unchanged": true,
+  "reviewer_quotes_preserved": 22,
+  "yellow_response_location_paragraphs": 9,
+  "verified_manuscript_locations": 34,
+  "purple_reference_spans": 33,
+  "main_pages": 26,
+  "response_pages": 12,
+  "supplementary_pages": 14,
+  "figure2_pages": 1
+}

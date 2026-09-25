@@ -1,0 +1,13 @@
+{
+  "method": "scanorama",
+  "epochs": null,
+  "dimensions": 50,
+  "seed": 123,
+  "input_sha256": "6f595b053fed006c901af445009b31aa15b5e50c61f0e140b24d762b8ae1129c",
+  "worker_sha256": "9cbf0ffe67ed4891292f23d52ddd885df137a09aa7a6324e1d56e232f8fe37df",
+  "version": "1.7.4",
+  "cells": 1913,
+  "genes": 2000,
+  "seconds_this_run": 3.423314862884581,
+  "embedding_sha256": "ad2c0fd71d75ed7e89c0ca7cff6af83eaf0271077d7b5febfa130833deb6f217"
+}

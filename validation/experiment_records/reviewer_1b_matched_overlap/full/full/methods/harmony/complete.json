@@ -1,0 +1,82 @@
+{
+  "status": "complete",
+  "method": "harmony",
+  "scenario": "full",
+  "input_directory": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1b_matched_overlap/full/full/input",
+  "configuration": {
+    "seed": 123,
+    "dimensions": 50,
+    "cova_weight": 0.1
+  },
+  "started_at": "2026-09-11T14:43:20+0800",
+  "finished_at": "2026-09-11T14:45:04+0800",
+  "elapsed_seconds": 104.231585741043,
+  "preprocessing_seconds": 20.338,
+  "integration_seconds": 61.338,
+  "cells": 16382,
+  "genes": 2000,
+  "dimensions": 50,
+  "input_sha256": {
+    "counts.mtx": "fc9f09e24bae8a5dc65cb79a9eb7fd85b67c27a4b3ad9f9105862e0b84cdc083",
+    "genes.txt": "cc94c5b433a0d3a57be9032d6ef187153ccdfe97bedc7ff9350720d14f6d5d7f",
+    "cells.txt": "c216ec25e67d5c29b67e49ce0aac44b062d5c5af090a2e0c325ba2eb13f412ab",
+    "metadata.csv": "0666a5ed517bc124aa2bb4fe1f2d9427e65adbd8feff7be1cb6b8d20a6eb12d7"
+  },
+  "source_sha256": {
+    "worker": "951c7eb6564ee48b23b9ee3f522ec194210cbc055e120dc506d3fa4d3c4d1b68"
+  },
+  "embedding_sha256": "a02fd4630cd3443e6e14635d7e5ab356564b270e56c74be2b651f0c4ee987db9",
+  "parameters": {
+    "seed": 123,
+    "input_genes": 2000,
+    "supplied_features": "all genes.txt entries",
+    "feature_selection": "none",
+    "celltype_used_for_fitting": false,
+    "batch_key": "tech",
+    "normalization": "LogNormalize",
+    "normalization_scale_factor": 10000,
+    "scale_center": true,
+    "scale_scale": true,
+    "scale_max": 10,
+    "pca_dimensions": 50,
+    "output_dimensions": 50,
+    "input_fractional_nonzero_entries": 1876811,
+    "input_values_rounded": false,
+    "batch_order": ["celseq", "celseq2", "fluidigmc1", "smartseq2", "inDrop1", "inDrop2", "inDrop3", "inDrop4", "smarter"],
+    "batch_sizes": {
+      "celseq": 1004,
+      "celseq2": 2285,
+      "fluidigmc1": 638,
+      "smartseq2": 2394,
+      "inDrop1": 1937,
+      "inDrop2": 1724,
+      "inDrop3": 3605,
+      "inDrop4": 1303,
+      "smarter": 1492
+    },
+    "preprocessing_note": "Library-size normalization uses the supplied 2000-gene matrix. Method-specific scaling and correction follow the installed method APIs.",
+    "scaling_scope": "pooled scale.data; RPCA additionally scales within batch internally",
+    "harmony_npcs": 50,
+    "harmony_do_pca": false
+  },
+  "versions": {
+    "Seurat": "5.2.1",
+    "SeuratObject": "5.0.2",
+    "SeuratWrappers": "0.4.0",
+    "harmony": "1.2.4",
+    "batchelor": "1.14.1",
+    "Matrix": "1.6.4",
+    "irlba": "2.3.7",
+    "reticulate": "1.46.0",
+    "jsonlite": "1.9.1",
+    "digest": "0.6.37"
+  },
+  "validation": {
+    "finite": true,
+    "exact_dimensions": true,
+    "exact_input_cell_order": true,
+    "csv_readback": true,
+    "no_celltype_labels_for_fitting": true
+  },
+  "notes": "PCA may omit zero-variance genes internally; supplied features never change. The actual PCA loading features are recorded in pca_feature_ids.json. Integration APIs can apply their standard method-specific transforms."
+}

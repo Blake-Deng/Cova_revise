@@ -1,0 +1,43 @@
+2026-09-07T10:51:38 START {'method': 'smoke'} cells=300 dimensions=8
+2026-09-07T10:51:38 METRIC {'method': 'smoke'} iLISI
+2026-09-07 10:52:01.775820: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-09-07 10:52:01.781124: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:32] Could not find cuda drivers on your machine, GPU will not be used.
+2026-09-07 10:52:01.796216: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1788749521.820362   15756 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1788749521.827658   15756 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1788749521.847382   15756 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1788749521.847410   15756 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1788749521.847416   15756 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1788749521.847421   15756 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-09-07T10:52:10 SAVED {'method': 'smoke'} iLISI=0.88917751
+2026-09-07T10:52:10 METRIC {'method': 'smoke'} cLISI
+2026-09-07T10:52:10 SAVED {'method': 'smoke'} cLISI=0.48169541
+2026-09-07T10:52:10 METRIC {'method': 'smoke'} ASW_batch
+2026-09-07T10:52:10 SAVED {'method': 'smoke'} ASW_batch=0.97027419
+2026-09-07T10:52:10 METRIC {'method': 'smoke'} ASW_celltype
+2026-09-07T10:52:10 SAVED {'method': 'smoke'} ASW_celltype=0.53051961
+2026-09-07T10:52:10 METRIC {'method': 'smoke'} isolated_F1
+/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/python_packages/scib/metrics/isolated_labels.py:311: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  batch_per_lab = tmp.groupby(label_key).agg({batch_key: "count"})
+Cluster for iso_label_0.2 with leiden
+/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/python_packages/scib/metrics/clustering.py:96: FutureWarning: In the future, the default backend for leiden will be igraph instead of leidenalg.
+
+ To achieve the future defaults please pass: flavor="igraph" and n_iterations=2.  directed must also be False to work with igraph's implementation.
+  cluster_function(adata, resolution=res, key_added=resolution_key, **kwargs)
+Cluster for iso_label_0.4 with leiden
+Cluster for iso_label_0.6 with leiden
+Cluster for iso_label_0.8 with leiden
+Cluster for iso_label_1.0 with leiden
+Cluster for iso_label_1.2 with leiden
+Cluster for iso_label_1.4 with leiden
+Cluster for iso_label_1.6 with leiden
+Cluster for iso_label_1.8 with leiden
+Cluster for iso_label_2.0 with leiden
+2026-09-07T10:52:14 SAVED {'method': 'smoke'} isolated_F1=0.61261261
+2026-09-07T10:52:14 METRIC {'method': 'smoke'} isolated_ASW
+/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/python_packages/scib/metrics/isolated_labels.py:311: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  batch_per_lab = tmp.groupby(label_key).agg({batch_key: "count"})
+2026-09-07T10:52:14 SAVED {'method': 'smoke'} isolated_ASW=0.54744561
+2026-09-07T10:52:14 SKIP completed {'method': 'smoke'}
+2026-09-07T10:52:14 PASS: all six scIB metrics and checkpoint resume

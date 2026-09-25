@@ -1,0 +1,12 @@
+Seed set to 123
+/home/toolkit/tools/saw-8.2.2/anaconda_3.10/lib/python3.10/site-packages/scvi/data/fields/_base_field.py:63: UserWarning: adata.layers[counts] does not contain unnormalized count data. Are you sure this is what you want?
+  self.validate_field(adata)
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+/home/toolkit/tools/saw-8.2.2/anaconda_3.10/lib/python3.10/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:424: The 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=47` in the `DataLoader` to improve performance.
+/home/toolkit/tools/saw-8.2.2/anaconda_3.10/lib/python3.10/site-packages/lightning/pytorch/loops/fit_loop.py:298: The number of training batches (8) is smaller than the logging interval Trainer(log_every_n_steps=10). Set a lower value for log_every_n_steps if you want to see logs for the training epoch.
+SCVI_EPOCH 1/2
+SCVI_EPOCH 2/2
+`Trainer.fit` stopped: `max_epochs=2` reached.
+METHOD_COMPLETE scvi 1913 50

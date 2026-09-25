@@ -1,0 +1,2 @@
+"dataset","cells","dimensions","max_abs_error","relative_error","status","reference"
+"PBMC",10434,30,1.37112543541207e-14,3.47452418814149e-15,"PASS","/tmp/cova_release_smoke_20260925/Cova-main/reviewer_work/reviewer_2_l2_ablation/results/PBMC_pre1_post1_w05.emb.csv"

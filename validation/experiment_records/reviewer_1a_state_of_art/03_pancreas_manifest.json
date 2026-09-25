@@ -1,0 +1,48 @@
+{
+  "file": "human_pancreas_norm_complexBatch.h5ad",
+  "sha256": "97e6dfd65553e4d10aa3ef5d904362970a75c677c31d70fabc9234191a09db8c",
+  "shape": [
+    16382,
+    19093
+  ],
+  "obs_columns": [
+    "tech",
+    "celltype",
+    "size_factors"
+  ],
+  "batch_column": "tech",
+  "label_column": "celltype",
+  "n_batches": 9,
+  "n_celltypes": 14,
+  "batch_counts": {
+    "celseq": 1004,
+    "celseq2": 2285,
+    "fluidigmc1": 638,
+    "inDrop1": 1937,
+    "inDrop2": 1724,
+    "inDrop3": 3605,
+    "inDrop4": 1303,
+    "smarter": 1492,
+    "smartseq2": 2394
+  },
+  "celltype_counts": {
+    "acinar": 1669,
+    "activated_stellate": 464,
+    "alpha": 5493,
+    "beta": 4169,
+    "delta": 1055,
+    "ductal": 2142,
+    "endothelial": 313,
+    "epsilon": 32,
+    "gamma": 699,
+    "macrophage": 79,
+    "mast": 42,
+    "quiescent_stellate": 193,
+    "schwann": 25,
+    "t_cell": 7
+  },
+  "layers": [
+    "counts"
+  ],
+  "obsm": []
+}

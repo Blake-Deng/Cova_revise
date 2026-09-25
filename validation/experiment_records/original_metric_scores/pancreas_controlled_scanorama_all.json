@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_controlled_scanorama_all",
+  "provenance": "fd379d89964f19b33be91633efa38b618de374af05d09faaf73e4507171862fb",
+  "cells": 13755,
+  "dimensions": 50,
+  "shared_celltypes": [],
+  "seconds": 52.475000000000001,
+  "iLISI": 2.017654027580174,
+  "cLISI": 1.0361764816195582,
+  "ASW_batch": 0.47017726823329697,
+  "ASW_celltype": 0.60839468918080908
+}

@@ -1,0 +1,9 @@
+{
+  "source": "/home/dt2024/dt2024020307/Feng_bioinformatics/Cova-main/reviewer_work/reviewer_1a_state_of_art/results/pancreas_prepared_seurat.rds",
+  "source_sha256": "7911e0dc0f4c4b0138f51b5c644bb06bcd83c3718c7d4a0818080fb2b22fa722",
+  "genes_sha256": "cc94c5b433a0d3a57be9032d6ef187153ccdfe97bedc7ff9350720d14f6d5d7f",
+  "features": 2000,
+  "assay": "RNA",
+  "selection": "Exact stored VariableFeatures from original prepared object; no reselection",
+  "Seurat": "5.2.1"
+}

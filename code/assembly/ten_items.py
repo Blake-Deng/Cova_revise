@@ -185,7 +185,7 @@ def build():
         else:textbox(s,6.62,10.56,.55,.16,str(page),8)
     pagemap['FS2']=pagemap['FS2A']+pagemap['FS2B'];pagemap['FS4']=pagemap['FS4A']+pagemap['FS4B']
     textbox(index,.32,.22,6.86,.55,'Supplementary information: 6 figures and 4 tables',15,True)
-    textbox(index,.33,.95,6.84,.73,'Ten numbered items. Figures S2 and S4 each span two pages. Each table occupies one page. Main figures are not repeated. Complete records and code: https://github.com/Blake-Deng/Cova_revise (Repository Tables D01–D22).',10)
+    textbox(index,.33,.95,6.84,.73,'Ten numbered items. Figures S2 and S4 each span two pages. Each table occupies one page. Main figures are not repeated. Complete records and code accompany this revision in Cova_GitHub_20260921.zip.',10)
     y=1.94
     textbox(index,.33,y,6.8,.25,'Reviewer comment → core evidence → complete records',11,True);y+=.45
     for comment,core,data in INDEX:

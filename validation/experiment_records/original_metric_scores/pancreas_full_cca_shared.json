@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_full_cca_shared",
+  "provenance": "da6059f98decf5af3a47ca9c161cfda13b33868ed7199229c9e2908d5cd0ecce",
+  "cells": 11416,
+  "dimensions": 50,
+  "shared_celltypes": ["alpha", "beta", "delta", "gamma"],
+  "seconds": 52.646000000000001,
+  "iLISI": 2.9169602202414477,
+  "cLISI": 1.0337345285279587,
+  "ASW_batch": 0.45020387229010272,
+  "ASW_celltype": 0.65722816974044007
+}

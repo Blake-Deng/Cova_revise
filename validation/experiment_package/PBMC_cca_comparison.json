@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "absolute_differences": {
+    "iLISI": 0.0,
+    "cLISI": 0.0,
+    "ASW_batch": 0.0,
+    "ASW_celltype": 0.0
+  }
+}

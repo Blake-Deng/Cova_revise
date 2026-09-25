@@ -1,0 +1,1 @@
+{"embedding": "/tmp/cova_release_smoke_20260925/Cova-main/reviewer_work/reviewer_1b_matched_overlap/smoke/controlled/methods/cova/embedding.csv", "metadata": "/tmp/cova_release_smoke_20260925/Cova-main/reviewer_work/reviewer_1b_matched_overlap/smoke/controlled/input/metadata.csv", "batch_column": "tech", "type_column": "celltype", "cells": 1913, "dimensions": 50, "subset": "all"}

@@ -1,0 +1,91 @@
+{
+  "source": "archived recorded evaluations",
+  "fitting_performed_by_this_command": false,
+  "status": "passed",
+  "tables": [
+    {
+      "file": "l2_all_88_embeddings.csv",
+      "rows": 88,
+      "numeric_cells_checked": 880,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "pancreas_per_celltype_all_224.csv",
+      "rows": 224,
+      "numeric_cells_checked": 1792,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "pbmc_7_methods.csv",
+      "rows": 7,
+      "numeric_cells_checked": 42,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "pancreas_full_8_methods.csv",
+      "rows": 8,
+      "numeric_cells_checked": 88,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "pancreas_controlled_8_methods.csv",
+      "rows": 8,
+      "numeric_cells_checked": 88,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "l2_signed_contrasts_110.csv",
+      "rows": 110,
+      "numeric_cells_checked": 660,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "l2_effects_11_weights_recomputed.csv",
+      "rows": 10,
+      "numeric_cells_checked": 70,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "l2_both_steps_11_weight_sensitivity.csv",
+      "rows": 22,
+      "numeric_cells_checked": 220,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "exclusive_acinar_delta_diagnostics.csv",
+      "rows": 16,
+      "numeric_cells_checked": 128,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "rare_celltype_f1_all_methods_full.csv",
+      "rows": 5,
+      "numeric_cells_checked": 50,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "population_composition.csv",
+      "rows": 14,
+      "numeric_cells_checked": 84,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    },
+    {
+      "file": "pancreas_retention_rules.csv",
+      "rows": 3,
+      "numeric_cells_checked": 15,
+      "maximum_absolute_difference": 0.0,
+      "matches_delivered_tables": true
+    }
+  ]
+}

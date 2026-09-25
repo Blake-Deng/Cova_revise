@@ -1,0 +1,82 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 1420,
+    "sha256": "76c949c009b7cba36222b91dca0f10a617be484d0b7f30992c6f0b8746d307ac"
+  },
+  {
+    "path": "figure_correspondence.csv",
+    "bytes": 2040,
+    "sha256": "2e7c463da63e3838d9b74f5a0d1abb45b43ae8d455d286ebc5398ea3db1b5fc7"
+  },
+  {
+    "path": "manuscript/Cova_revised_clean.docx",
+    "bytes": 14890697,
+    "sha256": "e6f74d69678d755d64ba44065f9e412e0c57d31758786d725ffcdb8a7c9cfd23"
+  },
+  {
+    "path": "manuscript/Cova_revised_clean.pdf",
+    "bytes": 14934289,
+    "sha256": "51b1a156ac6febd89b5304bec483375a02df22011f76b6298deacef54619df08"
+  },
+  {
+    "path": "manuscript/Cova_revised_highlighted.docx",
+    "bytes": 14890770,
+    "sha256": "8238ada0126d7328d54f1baf13941649703976a3b87cf4d997f4591bf7f4ac75"
+  },
+  {
+    "path": "manuscript/Cova_revised_highlighted.pdf",
+    "bytes": 14937429,
+    "sha256": "6a7623b7410798434a1acdeb3949ee4bfd30556ad45326b138139b6bddd8c96b"
+  },
+  {
+    "path": "manuscript/Figure_2_runtime7_600dpi.png",
+    "bytes": 2680843,
+    "sha256": "8fd1c77b69df9edca7ae698f6b497174440e904f12d885485c7f43286d987529"
+  },
+  {
+    "path": "manuscript/Figure_2_runtime7_editable.pdf",
+    "bytes": 1200554,
+    "sha256": "7fa0c0cdb409a2399b48e9a6f8f4555e682bcf6d1035d8d414f4ee9b959f3bb9"
+  },
+  {
+    "path": "manuscript/Figure_2_runtime7_editable.pptx",
+    "bytes": 1739643,
+    "sha256": "ccb4af1e283033b5ce17294e493ec98fd8d0c37ab1b120cfdca6a4995904dba3"
+  },
+  {
+    "path": "manuscript/Main_figures.pdf",
+    "bytes": 5939628,
+    "sha256": "97f94c20d97e62619df861ad2c51fe87c6e98356d356f096123e8c3030dbbccb"
+  },
+  {
+    "path": "manuscript/Main_figures_editable.pptx",
+    "bytes": 12028697,
+    "sha256": "883956f7b071670923a51e67ee232276b6a5c5a6b0bf332146de2a7cf6c69115"
+  },
+  {
+    "path": "response/Cova_Response_to_Reviewers.docx",
+    "bytes": 5261474,
+    "sha256": "b21f38547af234e0f51dd1077b79d1e108af7734438eb24d17e59152d858b68a"
+  },
+  {
+    "path": "response/Cova_Response_to_Reviewers.pdf",
+    "bytes": 5345070,
+    "sha256": "a8863f96ad1d0fc1ef8c1c057eee9987bdfe9a7bb8b2295acb697cace2f5ec15"
+  },
+  {
+    "path": "suppl/Cova_Supplementary_Figures_and_Tables.docx",
+    "bytes": 9114575,
+    "sha256": "fbee3e6557ef0fd91d7b4700c6573d3cb30c56beaadcc801f99f297434783685"
+  },
+  {
+    "path": "suppl/Cova_Supplementary_Figures_and_Tables.pdf",
+    "bytes": 9867429,
+    "sha256": "260deed648def3411094556726d386694cb9ce5deb96a0c94fdb8745f0fcc053"
+  },
+  {
+    "path": "suppl/Cova_Supplementary_Figures_and_Tables.pptx",
+    "bytes": 2638860,
+    "sha256": "03947115bc653c125de0033867cb7cd06c8bc1fbc639f6421dd7a151ab07a208"
+  }
+]

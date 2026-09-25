@@ -1,0 +1,97 @@
+{
+  "release": "/home/dt2024/dt2024020307/Feng_bioinformatics/1/Cova_GitHub_20260925_complete_experiments",
+  "external_inputs_linked": true,
+  "path_adaptations": [
+    {
+      "file": "Cova-main/cova.R",
+      "original_sha256": "93b9f6948b98f91b6d9af4e0d330ed21aeff484e7716dc17f4debfb4de74071c",
+      "staged_sha256": "ad28a5084e9344643a9eeca2faf6b1b94eba69e589d1eb0bacaef02c99c6a16a",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/reproduce/hcl_repair.R",
+      "original_sha256": "1716a17a02370219a8bd6e80710d05d83b8099b03fabcef44cd30e8b2e6e3ba0",
+      "staged_sha256": "3187eaf1cc937137609211e3f51c8bc389225886ad03835b38e60ef51b5271cd",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/reproduce/stage.R",
+      "original_sha256": "36bb08facc8f702632040301f7dcdfcec18471cdc7cf82964470e7fc65e7f3cd",
+      "staged_sha256": "fe316dd407c3309275c1fdb1be1b6cd1d5baa5d236ef4de05603dde1f1f250d9",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/reviewer_work/original_metrics_20260920/code/run_scores.py",
+      "original_sha256": "f68b10fe4d50e07f736d071450e0b99565fc92836f9eff4942722aef45e89ed0",
+      "staged_sha256": "4337895e9899e8981dd493b1f086b62df159f9585b9ed1b4da03cba6085f0241",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/reviewer_work/reviewer_1a_state_of_art/run_pbmc_benchmark.py",
+      "original_sha256": "b522589346272e3fc6e35f0ec20db5539136d60ca0ce592785e0141752abe76c",
+      "staged_sha256": "d770de9691c2c6a1a90b627905de4bf7b0d99acd1adc9dbc02df5f08dd39aec8",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_queue.py",
+      "original_sha256": "aa4760520d810b717f46d920bda1f9fe2abf7776d7971c5a0db1188db7eae2c7",
+      "staged_sha256": "914230524a724f7fa12d9ef3a991c8e50fd152c2afc11b2d4503f819bfa24647",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/reviewer_work/reviewer_1b_matched_overlap/run_r_method.R",
+      "original_sha256": "951c7eb6564ee48b23b9ee3f522ec194210cbc055e120dc506d3fa4d3c4d1b68",
+      "staged_sha256": "a280318ab2eafd3c678c569ffd21f43a594dbcad8c1127decbcbf5c9d2e0944e",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/src/step01_pbmcsca_prepare.R",
+      "original_sha256": "e82e26ed9762f0a2630276eb5eb1e460739a74b9d17395d604568a293bbf65a9",
+      "staged_sha256": "a1a549258b7eb394fef12c15fc518ed7e83e9e6d79f090f7617d9937d409af33",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/src/step02_pbmcsca_otherTools.R",
+      "original_sha256": "499eda02061d1de1a36555cf26d787d265e2bed8eddeae752f1fb44da8481f29",
+      "staged_sha256": "5b8f2dee8d1c65341e08c8b037c63800e472ec7e25410760975af404c303adc7",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/src/step03_pbmcsca_coval.R",
+      "original_sha256": "f757004e4ac534c2cf925eccfdbe1bde510ffe77d39a5453dbb67837810942b6",
+      "staged_sha256": "02aa1dd834547a33a92be21a8c0a09a372f2bc849f86518f5d03720586001698",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/src/step04_hcl_liverAndBrain.R",
+      "original_sha256": "6a1fa3a23626d6cf2bc5cd6269697ec6ba38423eefc4592a003dd4b383cf4ca7",
+      "staged_sha256": "0c9820612e7e211da989ea914c829b31a30bc1eae51b59abee9607bae4bcfa33",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/src/step05_hcl_liverAndBrain_coval.R",
+      "original_sha256": "79615f3f70386a59bb02a28223467646215339fe7408c5e85bad976930ebe592",
+      "staged_sha256": "ff82c50c106f4320b0f4063af13eba19adcfbb1be34537eabefe69d2068c8bec",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/src/step06_hcl_liverAndBrain_cova_add.R",
+      "original_sha256": "873d6e55320cd5e907221b23e7828b7168fc0fa790264f356ff0cc5970e46d2e",
+      "staged_sha256": "40446646c56f2572c3a7409316ab44a6fe6eeb7ee395969797c1af96e28b0ee5",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/src/step08_ai_run.R",
+      "original_sha256": "86f104e390caf0133da6d70fcd7af807098f9f61eba59bf2121422dad9d274c0",
+      "staged_sha256": "bc419eb8823eed6291d7a50c0be104adc2a32186828f718457a8f4bf2b5bf55b",
+      "changes": "interpreter/reference-path configuration only"
+    },
+    {
+      "file": "Cova-main/src/step11_ai_hcl_query.R",
+      "original_sha256": "6d1887f22c04dbef34ec5fa764575c178a76e19ac330f13808ddc6582d762293",
+      "staged_sha256": "3cc74922e70ce5c190cd6104eb52bcb162eb7a0f246352819668f626d403ff9e",
+      "changes": "interpreter/reference-path configuration only"
+    }
+  ],
+  "scientific_protocol": "Unchanged archived fitting scripts; final scoring is a separate stage."
+}

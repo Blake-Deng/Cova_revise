@@ -1,0 +1,1 @@
+The workspace_*.py files record the document build and validation on the authors’ server. Their absolute source paths are historical provenance. Portable figure/data commands are documented in the root README and were executed successfully.

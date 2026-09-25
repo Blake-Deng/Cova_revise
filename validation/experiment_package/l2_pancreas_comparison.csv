@@ -1,0 +1,2 @@
+"dataset","cells","dimensions","max_abs_error","relative_error","status","reference"
+"pancreas",16382,30,5.55111512312578e-16,8.09732189609603e-16,"PASS","/tmp/cova_release_smoke_20260925/Cova-main/reviewer_work/reviewer_2_l2_ablation/results/pancreas_pre1_post1_w05.emb.csv"

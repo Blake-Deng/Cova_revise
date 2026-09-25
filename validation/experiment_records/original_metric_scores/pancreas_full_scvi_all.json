@@ -1,0 +1,12 @@
+{
+  "id": "pancreas_full_scvi_all",
+  "provenance": "1e9578028863b69f269bc6d6416797813b646c514315d5e4b5c34eb6eaa5ac06",
+  "cells": 16382,
+  "dimensions": 50,
+  "shared_celltypes": [],
+  "seconds": 83.527000000000001,
+  "iLISI": 2.1953668122105383,
+  "cLISI": 1.0526912025350219,
+  "ASW_batch": 0.47110786990815229,
+  "ASW_celltype": 0.56568462830363908
+}

@@ -1,0 +1,12 @@
+{
+  "id": "PBMC_scvi",
+  "provenance": "79000204e0518d3df292ed2f4fad5f4492898140620333b25d5b581f2ff778a0",
+  "cells": 10434,
+  "dimensions": 30,
+  "shared_celltypes": [],
+  "seconds": 45.628,
+  "iLISI": 2.3499240199364557,
+  "cLISI": 1.1848968978234555,
+  "ASW_batch": 0.47542983556923141,
+  "ASW_celltype": 0.5717371874124072
+}
